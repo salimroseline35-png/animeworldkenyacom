@@ -9,11 +9,16 @@ export function SiteFooter() {
           <p className="text-sm opacity-80">Your friendly corner for finding the next great anime.</p>
         </div>
         <p className="text-xs opacity-70">
-          Anime info &amp; artwork from{" "}
+          Anime info &amp; artwork from{' '}
           <a href="https://anilist.co" target="_blank" rel="noreferrer" className="underline">
             AniList
           </a>
         </p>
+        <div style={{display:'flex', gap:16, fontSize:14}}>
+          <a href="/about" className="underline">About</a>
+          <a href="/contact" className="underline">Contact</a>
+          <a href="/privacy" className="underline">Privacy</a>
+        </div>
       </div>
     </footer>
   );
