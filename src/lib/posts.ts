@@ -410,4 +410,23 @@ export const posts: Post[] = [
     imageAlt: "Jujutsu Kaisen Season 3",
     videoUrl: "https://www.youtube.com/watch?v=pkKu9h5wY8g",
   },
-];
+];export function getPost(slug: string) {
+  return posts.find((p) => p.slug === slug);
+}
+
+export function postExcerpt(post: any) {
+  return post.intro || post.body?.slice(0, 160) + "..." || "";
+}
+
+export function formatPostDate(date?: string) {
+  if (!date) return "";
+  try {
+    return new Date(date).toLocaleDateString("en-US", {
+      year: "numeric",
+      month: "long",
+      day: "numeric",
+    });
+  } catch {
+    return date;
+  }
+}
