@@ -429,4 +429,4 @@ export function formatPostDate(date?: string) {
   } catch {
     return date;
   }
-}
+}export const latestPosts = posts.slice(0, 6);
