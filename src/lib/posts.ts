@@ -10,7 +10,16 @@ export interface Post {
 }
 
 export const posts: Post[] = [
-  {
+    {
+    slug: "saddest-anime-deaths-kenya",
+    title: "Top 5 Saddest Anime Deaths That Made Kenyans Cry",
+    intro: "From Naruto to Demon Slayer, these 5 deaths broke our hearts. Number 1 still hurts.",
+    body: "Kenyans don't just watch anime, we FEEL it. We cried in our beds, in matatus, in class. Here are the 5 deaths that broke Kenya: 5. Rengoku - Demon Slayer. He smiled even while dying. Set your heart ablaze. 4. Ace - One Piece. Luffy screaming ACE still hurts today. He died protecting his little brother. 3. Jiraiya - Naruto. The Pervy Sage died alone, smiling, thinking of Naruto. 2. Itachi Uchiha - Naruto. We hated him, then we cried for him. He killed his clan to save his brother. 1. Jiraiya - Because he died believing Naruto would change the world. And he did. Who made YOU cry the most? Share this with that friend who cried watching Naruto!",
+    tags: ["Naruto", "One Piece", "Top 5"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Saddest Anime Deaths",
+    videoUrl: "https://www.youtube.com/watch?v=QczJqDq5Q0",
+  },{
     slug: "demon-slayer-mugen-train",
     title: "Demon Slayer: Mugen Train - Why It Broke Records in Kenya",
     intro: "Mugen Train became the highest-grossing anime film ever. Here is why Kenyan fans loved it.",
