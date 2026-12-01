@@ -720,6 +720,7 @@ export const posts: Post[] = [
     imageAlt: "Anime in Kenya",
     videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
   },
+];
 
 export function getPost(slug: string) {
   return posts.find((p) => p.slug === slug);
