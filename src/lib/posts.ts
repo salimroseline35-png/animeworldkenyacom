@@ -1320,6 +1320,106 @@ export const posts: Post[] = [
     imageAlt: "Eldoret Anime Fans",
     videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
   },
+  {
+    slug: "naruto-jiraiya-death-saddest",
+    title: "Naruto - Jiraiya's Death Is Still The Saddest Death In Anime!",
+    intro: "Pervy Sage died smiling - and we all cried!",
+    body: "Jiraiya died fighting Pain to protect Konoha. His last words were about Naruto and his book. 'The Tale of Naruto Uzumaki' - he believed in Naruto until the end. Every Naruto fan cried when Jiraiya died. RIP Pervy Sage!",
+    tags: ["Naruto"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Jiraiya Naruto",
+    videoUrl: "https://www.youtube.com/embed/1dy7xEfW-2E"
+  },
+  {
+    slug: "one-piece-ace-death",
+    title: "One Piece - Ace's Death Broke Every One Piece Fan!",
+    intro: "Ace died protecting Luffy - and Luffy screamed!",
+    body: "Ace died in front of Luffy at Marineford. Luffy screamed, we screamed, everyone screamed. Ace's death changed One Piece forever. But Ace's spirit lives on in Luffy. 'Thank you for loving me' - Ace, we will never forget you!",
+    tags: ["One Piece"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Ace Death One Piece",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "demon-slayer-rengoku-flame-hashira",
+    title: "Demon Slayer - Rengoku Is The Flame Hashira We All Love!",
+    intro: "Set your heart ablaze! Rengoku never gave up!",
+    body: "Rengoku fought Akaza even when he was losing. He protected Tanjiro and everyone on the train. 'Set your heart ablaze!' - Rengoku's words still motivate us today. Rengoku is the best Hashira, no debate!",
+    tags: ["Demon Slayer"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Rengoku Demon Slayer",
+    videoUrl: "https://www.youtube.com/embed/VQGCKyvzIMs"
+  },
+  {
+    slug: "attack-on-titan-levi-strongest",
+    title: "Attack On Titan - Levi Is Humanity's Strongest Soldier!",
+    intro: "Levi vs Beast Titan - the most satisfying fight ever!",
+    body: "Levi is short, but he is the most dangerous man in Attack on Titan! He destroyed the Beast Titan alone! Levi doesn't talk much, but when he fights, everyone watches. Levi is the GOAT!",
+    tags: ["Attack on Titan"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Levi Attack on Titan",
+    videoUrl: "https://www.youtube.com/embed/MGRm4IzK1SQ"
+  },
+  {
+    slug: "sukuna-vs-mahoraga-jjk",
+    title: "Jujutsu Kaisen - Sukuna vs Mahoraga Was INSANE!",
+    intro: "Sukuna used Mahoraga's own power against him!",
+    body: "Sukuna vs Mahoraga in Shibuya - one of the best fights in JJK! Sukuna is so smart, he adapted to Mahoraga and destroyed him with his own technique. Sukuna is evil, but you have to respect his brain!",
+    tags: ["Jujutsu Kaisen"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Sukuna vs Mahoraga",
+    videoUrl: "https://www.youtube.com/embed/pkKu9h5e6zE"
+  },
+  {
+    slug: "solo-leveling-beru-ant-king",
+    title: "Solo Leveling - Beru The Ant King Is The Funniest Shadow!",
+    intro: "Beru went from villain to Jinwoo's biggest fanboy!",
+    body: "Beru was the scary Ant King who killed hunters on Jeju Island. Now he is Jinwoo's loyal shadow who says 'My Liege!' and is obsessed with Jinwoo! Beru is funny, loyal, and strong! Who else loves Beru?",
+    tags: ["Solo Leveling"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Beru Solo Leveling",
+    videoUrl: "https://www.youtube.com/embed/XvD0L7yq7L0"
+  },
+  {
+    slug: "anime-sleep-schedule-kenya",
+    title: "Anime Fans In Kenya Have The Worst Sleep Schedule - True?",
+    intro: "It's 3am, you said 'one more episode' 5 episodes ago!",
+    body: "Be honest! You said 'one more episode' at 11pm, now it's 3am and you're still watching! Kenyan anime fans stay up late because new episodes drop late, and we can't wait! Tag that friend who always says 'last episode' but never stops!",
+    tags: ["Kenya", "Funny"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Anime Sleep Schedule",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
+  {
+    slug: "best-anime-movies-ghibli",
+    title: "Best Anime Movies Ever - Studio Ghibli Is Pure Magic!",
+    intro: "Spirited Away, Totoro, Howl's Moving Castle - masterpieces!",
+    body: "Studio Ghibli movies are not just movies - they are magic! Spirited Away, My Neighbor Totoro, Howl's Moving Castle, Ponyo - these movies make you feel like a kid again. If you have never watched Ghibli, start with Spirited Away tonight!",
+    tags: ["Studio Ghibli", "Movies"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Studio Ghibli",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
+  {
+    slug: "dragon-ball-vegeta-pride",
+    title: "Dragon Ball - Vegeta Went From Villain To Best Dad!",
+    intro: "Vegeta's pride made him a villain, then made him a hero!",
+    body: "Vegeta started as a villain who wanted to destroy Earth. Now he is a dad who would die for Bulma and Trunks! Vegeta's character change is the best in Dragon Ball. Prince of all Saiyans - respect!",
+    tags: ["Dragon Ball"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Vegeta Dragon Ball",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "my-website-120-posts-celebration",
+    title: "120 POSTS! Eldoret's Biggest Anime Blog Keeps Growing!",
+    intro: "120 posts! No one in Eldoret can stop us now!",
+    body: "We did it again! 120 posts! From 0 to 120 - thank you Kenya, thank you Eldoret! Next stop: 150 posts, then 200! If you are reading this, share it to 1 friend and help us grow! Eldoret Anime is here to stay!",
+    tags: ["Eldoret", "Milestone", "Kenya"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "120 Posts Celebration",
+    videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
+  },
 ];
 
 export function getPost(slug: string) {
