@@ -920,6 +920,106 @@ export const posts: Post[] = [
     imageAlt: "Top 10 Anime 2026",
     videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
   },
+  {
+    slug: "frieren-elf-magic-emotional",
+    title: "Frieren - The Anime That Made Everyone Cry About Time",
+    intro: "Frieren lived 1000 years but learned what love is too late!",
+    body: "Frieren is an elf who watched her friends grow old and die. She didn't understand human feelings until it was too late. This anime will make you call your best friend and say 'I miss you'. It's beautiful and sad at the same time.",
+    tags: ["Frieren"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Frieren",
+    videoUrl: "https://www.youtube.com/embed/8Okj8vF2Rz4"
+  },
+  {
+    slug: "kaiju-no8-kafka-funny",
+    title: "Kaiju No. 8 - Kafka Is 32 And Still Chasing His Dream!",
+    intro: "Too old to be a hero? Kafka says NO!",
+    body: "Kafka is 32 years old, cleaning up kaiju guts, while young kids become heroes. But he never gave up! He turned into Kaiju No. 8 and proved age doesn't matter. If you feel too old or too late, Kafka is your motivation!",
+    tags: ["Kaiju No 8"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Kaiju No 8 Kafka",
+    videoUrl: "https://www.youtube.com/embed/7b4Xk6Z2mZ0"
+  },
+  {
+    slug: "mashle-magic-muscles",
+    title: "Mashle - No Magic? Just Use Muscles! The Funniest Anime!",
+    intro: "Mash has ZERO magic but beats everyone with cream puffs!",
+    body: "In a world where everyone has magic, Mash has none. So he just punches everything! He loves cream puffs more than fighting. Mashle is the funniest anime right now - if you need to laugh, watch this!",
+    tags: ["Mashle"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Mashle",
+    videoUrl: "https://www.youtube.com/embed/4uO1pM7YkX0"
+  },
+  {
+    slug: "black-clover-asta-never-give-up",
+    title: "Black Clover - Asta Has No Magic But Never Gives Up!",
+    intro: "Born with no magic, but will become Wizard King!",
+    body: "Asta was born with ZERO magic in a world where magic is everything. Everyone laughed at him. But he trained his body and got a 5-leaf grimoire! Asta proves hard work beats talent. Never give up - Asta is watching you!",
+    tags: ["Black Clover"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Black Clover Asta",
+    videoUrl: "https://www.youtube.com/embed/3f3W8j1q2Z0"
+  },
+  {
+    slug: "fairy-tail-natsu-friendship",
+    title: "Fairy Tail - Natsu Proves Friendship Is The Strongest Power!",
+    intro: "Fairy Tail is family! Natsu will burn anyone who hurts them!",
+    body: "Natsu, Lucy, Gray, Erza, Happy - Fairy Tail is not a guild, it's a family! Natsu gets stronger when his friends are in danger. That's the power of friendship. If you love emotional anime, Fairy Tail is for you!",
+    tags: ["Fairy Tail"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Fairy Tail Natsu",
+    videoUrl: "https://www.youtube.com/embed/6kP2V0I4iZQ"
+  },
+  {
+    slug: "re-zero-subaru-suffering",
+    title: "Re:Zero - Subaru Dies Again And Again To Save Everyone",
+    intro: "Subaru dies 100 times so his friends can live!",
+    body: "Subaru can go back in time when he dies. But he feels EVERY death - the pain, the fear. He still keeps going to save Emilia and Rem. Subaru is the most suffering MC in anime. Respect him!",
+    tags: ["Re:Zero"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Re Zero Subaru",
+    videoUrl: "https://www.youtube.com/embed/0kYvLzK0Q0E"
+  },
+  {
+    slug: "dandadan-turbo-granny-funny",
+    title: "Dandadan - The Craziest Anime Of 2026! Aliens + Ghosts!",
+    intro: "Aliens, ghosts, Turbo Granny - Dandadan has everything!",
+    body: "Momo believes in ghosts, Okarun believes in aliens - and they are BOTH right! Dandadan is crazy, funny, romantic and action-packed all at once. Turbo Granny is the funniest villain ever! Watch it now!",
+    tags: ["Dandadan"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Dandadan",
+    videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
+  },
+  {
+    slug: "dragon-ball-super-goku-ultra-instinct",
+    title: "Dragon Ball Super - Goku Ultra Instinct Is Pure Aura!",
+    intro: "When Goku went silver hair, the whole world screamed!",
+    body: "Goku vs Jiren - Ultra Instinct! When Goku's hair turned silver, every anime fan in Kenya went crazy! Ultra Instinct is the most beautiful transformation ever. Goku is still the GOAT after 30+ years!",
+    tags: ["Dragon Ball"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Goku Ultra Instinct",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "one-piece-gear-5-luffy-joyboy",
+    title: "One Piece - Gear 5 Luffy Is The Most Fun Power Ever!",
+    intro: "Luffy turned into a cartoon god! Gear 5 broke the internet!",
+    body: "Gear 5 Luffy is not serious - he is FUNNY! He turns the ground into rubber, laughs while fighting, and becomes Joy Boy! When Gear 5 came out, the whole internet broke. One Piece is PEAK!",
+    tags: ["One Piece"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Gear 5 Luffy",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "anime-vs-cartoons-difference",
+    title: "Anime Is NOT Cartoons - Here's The Real Difference!",
+    intro: "Stop telling us anime is for kids! Here's why you're wrong!",
+    body: "Cartoons are made for kids. Anime is made for EVERYONE - kids, teens, adults! Anime has death, love, war, betrayal, deep stories. Attack on Titan, Death Note, Vinland Saga are NOT for kids! Next time someone says anime is cartoons, send them this post!",
+    tags: ["Anime Facts"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Anime vs Cartoons",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
 ];
 
 export function getPost(slug: string) {
