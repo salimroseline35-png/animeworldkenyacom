@@ -720,6 +720,106 @@ export const posts: Post[] = [
     imageAlt: "Anime in Kenya",
     videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
   },
+    {
+    slug: "naruto-vs-sasuke-final-fight",
+    title: "Naruto vs Sasuke Final Fight - The Best Fight In Anime History",
+    intro: "Two best friends, one final valley, tears everywhere!",
+    body: "Naruto vs Sasuke at the Valley of the End is not just a fight, it's about friendship, pain, and never giving up on your brother. They both lost an arm but finally understood each other. No fight will ever beat this.",
+    tags: ["Naruto"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Naruto vs Sasuke",
+    videoUrl: "https://www.youtube.com/embed/1dyV3pOQ5y0"
+  },
+  {
+    slug: "jujutsu-kaisen-yuji-sukuna",
+    title: "Yuji Itadori - The MC Who Suffered The Most",
+    intro: "Yuji lost everyone, but still smiled and kept fighting!",
+    body: "Yuji lost his grandpa, Junpei, Nanami, Nobara... Sukuna destroyed his life. But he never became evil. Yuji is the strongest MC because his heart never broke. Respect to Yuji!",
+    tags: ["Jujutsu Kaisen"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Yuji Itadori",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "one-piece-sanji-vs-zoro",
+    title: "One Piece - Zoro vs Sanji, Who Would Really Win?",
+    intro: "Swords vs Kicks! The Straw Hat debate that never ends!",
+    body: "Zoro has 3 swords and Conqueror's Haki. Sanji has Ifrit Jambe and super speed. Fans in Kenya fight about this every day. Who do you think wins? Comment ZORO or SANJI below!",
+    tags: ["One Piece"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Zoro vs Sanji",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "demon-slayer-tanjiro-kind",
+    title: "Demon Slayer - Why Tanjiro Is The Kindest MC Ever",
+    intro: "He cries for his enemies! No other MC does that!",
+    body: "Tanjiro fights demons but feels sad when they die. He understands their pain. That's why we love him. He is strong AND kind. Tanjiro proves you don't need to be rude to be powerful.",
+    tags: ["Demon Slayer"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Tanjiro",
+    videoUrl: "https://www.youtube.com/embed/ATJYac_dORw"
+  },
+  {
+    slug: "attack-on-titan-levi-strongest",
+    title: "Attack On Titan - Levi Is The Strongest Soldier Ever",
+    intro: "Humanity's Strongest Soldier - Levi Ackerman!",
+    body: "Levi killed the Beast Titan alone, fought Kenny, and survived everything. He is short but he is a monster in battle. When Levi spins with his blades, it's over for any Titan. Levi is a legend!",
+    tags: ["Attack on Titan"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Levi Ackerman",
+    videoUrl: "https://www.youtube.com/embed/MGRm4IzK1SQ"
+  },
+  {
+    slug: "dragon-ball-vegeta-pride",
+    title: "Dragon Ball - Vegeta's Pride Is What Makes Him Great",
+    intro: "From villain to hero, Vegeta's journey is the best!",
+    body: "Vegeta started as a villain who destroyed planets. Now he fights to protect his family and Bulma. His pride never let him quit. Every Kenyan who loves Vegeta knows - Prince of all Saiyans forever!",
+    tags: ["Dragon Ball"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Vegeta",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "my-hero-academia-bakugo-best",
+    title: "My Hero Academia - Bakugo Went From Bully To Hero",
+    intro: "Bakugo's apology to Deku made everyone cry!",
+    body: "Bakugo used to bully Deku. But he changed, worked hard, and became a true hero. His apology was one of the best moments in MHA. People can change - Bakugo proved it!",
+    tags: ["My Hero Academia"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Bakugo",
+    videoUrl: "https://www.youtube.com/embed/D5fLx2v8yTU"
+  },
+  {
+    slug: "solo-leveling-shadows-army",
+    title: "Solo Leveling - Jinwoo's Shadow Army Is Too OP",
+    intro: "Arise! Jinwoo's shadows are an army of monsters!",
+    body: "Jinwoo can turn his enemies into his shadows. Igris, Beru, Tusk - his army is unstoppable. Imagine having an army that never dies and always obeys you. Jinwoo is the Shadow Monarch for a reason!",
+    tags: ["Solo Leveling"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Solo Leveling Shadow Army",
+    videoUrl: "https://www.youtube.com/embed/YvGSK8mI0YQ"
+  },
+  {
+    slug: "best-anime-villains-ranked",
+    title: "Top 5 Best Anime Villains Of All Time - Ranked!",
+    intro: "Madara, Sukuna, Frieza, Aizen, Pain - Who is #1?",
+    body: "1. Madara - Aura king. 2. Sukuna - King of Curses. 3. Frieza - Destroyed planets for fun. 4. Aizen - Planned everything. 5. Pain - Made Naruto cry. Who is your #1 villain? Comment below!",
+    tags: ["Top 5", "Villains"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Best Anime Villains",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
+  {
+    slug: "anime-motivational-quotes",
+    title: "10 Anime Quotes That Will Motivate You In Kenya",
+    intro: "When life is hard, anime gives us strength!",
+    body: "1. 'Never give up' - Naruto. 2. 'I will become the Pirate King' - Luffy. 3. 'Plus Ultra' - All Might. 4. 'Arise' - Jinwoo. Anime is not just cartoons, it's motivation for real life. Save this for when you feel like quitting!",
+    tags: ["Motivation", "Kenya"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Anime Motivation",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
 ];
 
 export function getPost(slug: string) {
