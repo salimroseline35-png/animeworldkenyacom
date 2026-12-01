@@ -1420,6 +1420,106 @@ export const posts: Post[] = [
     imageAlt: "120 Posts Celebration",
     videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
   },
+  {
+    slug: "bleach-ichigo-bankai",
+    title: "Bleach - Ichigo's Bankai Is Still Iconic After 20 Years!",
+    intro: "Ichigo went from normal student to Soul Reaper in one day!",
+    body: "Ichigo Kurosaki was a normal high school boy until he met Rukia. Now he has Zangetsu, Bankai, Hollow powers - everything! Ichigo's first Bankai vs Byakuya is still one of the best fights ever! Bleach is BACK!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Ichigo Bleach Bankai",
+    videoUrl: "https://www.youtube.com/embed/kx0nBaCAsF0"
+  },
+  {
+    slug: "death-note-light-vs-l",
+    title: "Death Note - Light vs L Is The Smartest Battle Ever!",
+    intro: "Light writes a name, L knows - who is smarter?",
+    body: "Light Yagami has the Death Note - write a name, they die. L is the detective trying to catch him. Their mind games are insane! Light vs L is like chess but with lives! Who do YOU think is smarter?",
+    tags: ["Death Note"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Light vs L Death Note",
+    videoUrl: "https://www.youtube.com/embed/6kP2V0I4iZQ"
+  },
+  {
+    slug: "hunter-x-hunter-gon-killua",
+    title: "Hunter x Hunter - Gon And Killua Friendship Is Real!",
+    intro: "Gon and Killua - best friends who would do anything!",
+    body: "Gon is cheerful and strong. Killua is cool and deadly. Together they are unstoppable! Their friendship is the heart of Hunter x Hunter. Killua took a bullet for Gon - that's real friendship!",
+    tags: ["Hunter x Hunter"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Gon and Killua",
+    videoUrl: "https://www.youtube.com/embed/1Z9Jv0h2Z0E"
+  },
+  {
+    slug: "vinland-saga-thorfinn-change",
+    title: "Vinland Saga - Thorfinn Went From Revenge To Peace!",
+    intro: "Thorfinn wanted revenge, then he wanted peace - powerful!",
+    body: "Thorfinn started as a boy who only wanted to kill Askeladd. After years of pain, he learned that revenge doesn't heal you. Vinland Saga teaches us that true strength is not fighting - it's forgiving. Deepest anime ever!",
+    tags: ["Vinland Saga"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Vinland Saga Thorfinn",
+    videoUrl: "https://www.youtube.com/embed/13nO9DgN7W8"
+  },
+  {
+    slug: "chainsaw-man-denji-dreams",
+    title: "Chainsaw Man - Denji Just Wants A Normal Life!",
+    intro: "Denji wants bread, a girlfriend, and a normal life!",
+    body: "Denji was poor, in debt, eating bread with jam. Then he became Chainsaw Man! But he still just wants simple things - food, friends, love. Chainsaw Man is crazy, funny, and sad all at once!",
+    tags: ["Chainsaw Man"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Chainsaw Man Denji",
+    videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
+  },
+  {
+    slug: "spy-x-family-anya-funny",
+    title: "Spy x Family - Anya Is The Cutest Anime Character Ever!",
+    intro: "Anya's face says everything - waku waku!",
+    body: "Anya can read minds, loves peanuts, and makes the funniest faces! Spy x Family is the most wholesome anime - a spy, an assassin, and a psychic kid pretending to be a family! Anya forger is a national treasure!",
+    tags: ["Spy x Family", "Funny"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Anya Spy x Family",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "pokemon-ash-pikachu-legend",
+    title: "Pokemon - Ash And Pikachu Are Legends Forever!",
+    intro: "Ash started in 1997 and finally became Pokemon Master!",
+    body: "Ash Ketchum traveled for 25 years with Pikachu! He lost many times, but never gave up. Finally he became World Champion! Every Kenyan kid grew up watching Pokemon on TV. Ash and Pikachu are childhood!",
+    tags: ["Pokemon", "Nostalgia"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Ash and Pikachu Pokemon",
+    videoUrl: "https://www.youtube.com/embed/0kYvLzK0Q0E"
+  },
+  {
+    slug: "anime-exams-distraction",
+    title: "Anime During Exams - Every Kenyan Student Knows This Pain!",
+    intro: "You said you will study, but One Piece said no!",
+    body: "Exams tomorrow, but you are watching anime at 2am! Every Kenyan student has done this - 'I will study after one episode' - then you watch 10 episodes! Tag that friend who fails exams because of anime! Study first, anime second!",
+    tags: ["Kenya", "Funny", "Students"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Anime During Exams",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
+  {
+    slug: "one-piece-sanji-cook-fighter",
+    title: "One Piece - Sanji Is The Cook Who Can Kick Anyone!",
+    intro: "Sanji cooks for his crew, and kicks enemies for fun!",
+    body: "Sanji is the Straw Hat cook - he feeds everyone, even enemies! But don't mess with him - his kicks are deadly! Sanji loves Nami, loves food, and loves his crew. Sanji's loyalty is underrated!",
+    tags: ["One Piece"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Sanji One Piece",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "130-posts-eldoret-king",
+    title: "130 POSTS! Eldoret Anime King Is Still On Top!",
+    intro: "130 posts and still going - this is just the start!",
+    body: "130 posts! Can you believe it? We started with nothing. Now we are the biggest anime blog in Eldoret! Thank you to every reader in Eldoret, Nairobi, Kisumu, Mombasa - all of Kenya! Next: 150! Share this post!",
+    tags: ["Eldoret", "Milestone", "Kenya"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "130 Posts Celebration",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
 ];
 
 export function getPost(slug: string) {
