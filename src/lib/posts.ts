@@ -2120,6 +2120,106 @@ export const posts: Post[] = [
     imageAlt: "180 Posts Celebration",
     videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
   },
+  {
+    slug: "naruto-obito-sad-villain",
+    title: "Naruto - Obito Is The Saddest Villain In Anime!",
+    intro: "Obito was a good kid who lost everything!",
+    body: "Obito Uchiha was a kind kid who loved Rin. When Rin died, Obito broke and became a villain! He started a war because of love and pain! Obito's story is sad - he was just a kid who lost his best friend!",
+    tags: ["Naruto", "Villains"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Obito Naruto",
+    videoUrl: "https://www.youtube.com/embed/1dy7xEfW-2E"
+  },
+  {
+    slug: "one-piece-jinbe-fishman-hero",
+    title: "One Piece - Jinbe Is The Most Respected Straw Hat!",
+    intro: "Jinbe left Big Mom to join Luffy - pure loyalty!",
+    body: "Jinbe is a Fish-Man, a former Warlord, and the helmsman of the Straw Hats! He left Big Mom's crew to join Luffy because he believes in him! Jinbe is wise, strong, and respected by everyone! Jinbe is a real one!",
+    tags: ["One Piece"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Jinbe One Piece",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "demon-slayer-giyu-water-hashira",
+    title: "Demon Slayer - Giyu Is The Lonely Water Hashira!",
+    intro: "Giyu is quiet, lonely, but the strongest Hashira?",
+    body: "Giyu Tomioka is the Water Hashira - quiet, lonely, and sad. He lost his friend Sabito and feels guilty. But Giyu is one of the strongest Hashira! Giyu saved Tanjiro and Nezuko - he changed their lives!",
+    tags: ["Demon Slayer"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Giyu Demon Slayer",
+    videoUrl: "https://www.youtube.com/embed/VQGCKyvzIMs"
+  },
+  {
+    slug: "dragon-ball-gohan-beast",
+    title: "Dragon Ball - Gohan Beast Is The New Strongest!",
+    intro: "Gohan Beast destroyed Cell Max - Gohan is BACK!",
+    body: "Gohan was the strongest as a kid, then he became a scholar. But in Dragon Ball Super: Super Hero, Gohan unlocked BEAST form and destroyed Cell Max! Gohan Beast is now one of the strongest! Gohan fans, we won!",
+    tags: ["Dragon Ball"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Gohan Beast Dragon Ball",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "jujutsu-kaisen-sukuna-vs-gojo-final",
+    title: "Jujutsu Kaisen - Gojo vs Sukuna Is The Fight Of The Century!",
+    intro: "Strongest sorcerer vs King of Curses - who wins?",
+    body: "Gojo vs Sukuna in Shinjuku - the fight everyone waited 5 years for! Gojo used Unlimited Void, Sukuna used Mahoraga! This fight broke the internet! No spoilers, but this fight is PEAK JJK!",
+    tags: ["Jujutsu Kaisen"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Gojo vs Sukuna",
+    videoUrl: "https://www.youtube.com/embed/pkKu9h5e6zE"
+  },
+  {
+    slug: "solo-leveling-jinwoo-dad-mystery",
+    title: "Solo Leveling - What Happened To Jinwoo's Dad?",
+    intro: "Jinwoo's dad disappeared for 10 years - mystery!",
+    body: "Jinwoo's dad Sung Il-Hwan disappeared for 10 years and came back super strong! Where was he? What happened? Jinwoo's dad mystery is one of the biggest in Solo Leveling! No spoilers - watch it!",
+    tags: ["Solo Leveling"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Jinwoo Dad Solo Leveling",
+    videoUrl: "https://www.youtube.com/embed/XvD0L7yq7L0"
+  },
+  {
+    slug: "anime-first-time-kenya",
+    title: "Your First Anime - What Was YOUR First Anime In Kenya?",
+    intro: "Naruto on KTN? Pokemon on Citizen? Dragon Ball?",
+    body: "Every Kenyan anime fan remembers their first anime! Was it Naruto on KTN? Pokemon on Citizen TV? Dragon Ball Z? Avatar? What was YOUR first anime? Comment below and let's go down memory lane!",
+    tags: ["Kenya", "Nostalgia", "Community"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "First Anime Kenya",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
+  {
+    slug: "attack-on-titan-historia-queen",
+    title: "Attack On Titan - Historia Went From Nobody To Queen!",
+    intro: "Historia was bullied, then became Queen of Paradis!",
+    body: "Historia Reiss was bullied, called useless, and wanted to die. Then she became Queen of Paradis! Historia's story is about finding your own worth! Historia is the queen we all love!",
+    tags: ["Attack on Titan"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Historia Attack on Titan",
+    videoUrl: "https://www.youtube.com/embed/MGRm4IzK1SQ"
+  },
+  {
+    slug: "best-anime-rivalries-ever",
+    title: "Best Anime Rivalries Ever - Naruto vs Sasuke Is #1?",
+    intro: "Naruto vs Sasuke, Goku vs Vegeta, Deku vs Bakugo!",
+    body: "1. Naruto vs Sasuke 2. Goku vs Vegeta 3. Luffy vs Zoro 4. Deku vs Bakugo 5. Yuji vs Sukuna! Rivalries make anime better! Which rivalry is YOUR favorite? Rivalries push characters to be better!",
+    tags: ["Top 10", "Anime"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Best Anime Rivalries",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
+  {
+    slug: "190-posts-one-step-away",
+    title: "190 POSTS! One Step Away From 200 - Let's Go!",
+    intro: "190 posts! 10 more to 200 - we are SO close!",
+    body: "190 posts! Just 10 more to 200! Thank you Eldoret! Thank you Kenya! The finish line is right there! Share this post and let's hit 200 together!",
+    tags: ["Eldoret", "Milestone", "Kenya"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "190 Posts Celebration",
+    videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
+  },
 ];
 
 export function getPost(slug: string) {
