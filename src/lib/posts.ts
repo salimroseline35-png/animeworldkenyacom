@@ -1820,6 +1820,106 @@ export const posts: Post[] = [
     imageAlt: "160 Posts Celebration",
     videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
   },
+  {
+    slug: "naruto-madara-aura-king",
+    title: "Naruto - Madara Is The King Of Aura - No One Comes Close!",
+    intro: "Madara dropped 2 meteors and said 'What a drag'!",
+    body: "Madara Uchiha is the definition of aura! He fought the whole ninja army alone, dropped meteors, and smiled! Madara vs Guy is legendary! When Madara appears, everyone goes silent! AURA KING!",
+    tags: ["Naruto", "Villains"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Madara Naruto",
+    videoUrl: "https://www.youtube.com/embed/1dy7xEfW-2E"
+  },
+  {
+    slug: "one-piece-brook-skeleton-music",
+    title: "One Piece - Brook Is A Skeleton Who Plays Music!",
+    intro: "Brook died, came back as a skeleton, and joined Luffy!",
+    body: "Brook is a skeleton who plays violin, tells skull jokes, and asks to see your panties! But he is also loyal, brave, and his music heals the crew! Brook's story is sad and beautiful! Yohohoho!",
+    tags: ["One Piece"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Brook One Piece",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "demon-slayer-zenitsu-sleep-fighter",
+    title: "Demon Slayer - Zenitsu Is Strongest When He's Asleep!",
+    intro: "Zenitsu is scared, crying, then sleeps and becomes a beast!",
+    body: "Zenitsu is scared of everything, cries all the time, but when he falls asleep he becomes a Thunder Breathing monster! Zenitsu vs the Spider Demon is one of the best fights! Zenitsu is proof that scared people can be strong!",
+    tags: ["Demon Slayer"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Zenitsu Demon Slayer",
+    videoUrl: "https://www.youtube.com/embed/VQGCKyvzIMs"
+  },
+  {
+    slug: "dragon-ball-frieza-funniest-villain",
+    title: "Dragon Ball - Frieza Is Evil But Hilarious!",
+    intro: "Frieza destroyed planets but his jokes are funny!",
+    body: "Frieza is the most evil villain in Dragon Ball - he destroyed Planet Vegeta, killed Krillin, and laughed! But Frieza is also funny - his insults, his Golden form, his fear of Monkeys! Frieza is iconic!",
+    tags: ["Dragon Ball", "Villains"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Frieza Dragon Ball",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "jujutsu-kaisen-todo-best-friend",
+    title: "Jujutsu Kaisen - Todo Is The Best Best Friend Ever!",
+    intro: "Todo: 'What kind of woman is your type?' - BEST FRIEND!",
+    body: "Todo Aoi asks everyone 'What is your type?' and if you answer well, you are his best friend! Todo saved Yuji many times, clapped his hands, and fought for his brother! Todo is the best bro in JJK!",
+    tags: ["Jujutsu Kaisen"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Todo Jujutsu Kaisen",
+    videoUrl: "https://www.youtube.com/embed/pkKu9h5e6zE"
+  },
+  {
+    slug: "solo-leveling-jeju-island-arc",
+    title: "Solo Leveling - Jeju Island Arc Is The Best Arc Ever!",
+    intro: "Jinwoo vs Ant King on Jeju Island - PEAK FICTION!",
+    body: "Jeju Island arc is Solo Leveling at its peak! Hunters vs Ants, Jinwoo arriving late, Beru vs Jinwoo - every episode is goosebumps! If you haven't watched Jeju Island arc, what are you waiting for?!",
+    tags: ["Solo Leveling"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Jeju Island Solo Leveling",
+    videoUrl: "https://www.youtube.com/embed/XvD0L7yq7L0"
+  },
+  {
+    slug: "anime-cosplay-kenya",
+    title: "Anime Cosplay In Kenya Is Getting Better Every Year!",
+    intro: "Kenyan cosplayers are talented - from Naruto to Nezuko!",
+    body: "Kenyan cosplayers are amazing! They make costumes with little money but big creativity! From Nairobi Comic Con to small events in Eldoret, cosplay is growing! Have you ever cosplayed? Who would you cosplay as?",
+    tags: ["Kenya", "Cosplay", "Community"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Anime Cosplay Kenya",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
+  {
+    slug: "attack-on-titan-eren-mikasa-scene",
+    title: "Attack On Titan - The Scarf Scene That Broke Everyone!",
+    intro: "Eren wrapped Mikasa's scarf and said 'See you later'!",
+    body: "Eren wrapped the scarf around Mikasa and changed her life. Years later, Mikasa says 'See you later, Eren' - the saddest line in anime! Eren and Mikasa's story is love, pain, and sacrifice!",
+    tags: ["Attack on Titan"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Eren Mikasa Scarf",
+    videoUrl: "https://www.youtube.com/embed/MGRm4IzK1SQ"
+  },
+  {
+    slug: "best-anime-soundtracks",
+    title: "Best Anime Soundtracks That Give You Goosebumps!",
+    intro: "Naruto, Attack on Titan, Demon Slayer - music is power!",
+    body: "1. Attack on Titan - Rumbling 2. Naruto - Sadness and Sorrow 3. Demon Slayer - Gurenge 4. One Piece - We Are! 5. Solo Leveling - Level Up! Anime music hits different! Which soundtrack is YOUR favorite?",
+    tags: ["Music", "Top 10"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Best Anime Soundtracks",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
+  {
+    slug: "170-posts-eldoret-unstoppable",
+    title: "170 POSTS! Eldoret Anime Blog Is Still UNSTOPPABLE!",
+    intro: "170 posts! 30 more to 200 - almost there!",
+    body: "170 posts! We are 30 away from 200! Thank you to everyone in Eldoret and Kenya who reads this blog! Keep sharing! 200 is coming!",
+    tags: ["Eldoret", "Milestone", "Kenya"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "170 Posts Celebration",
+    videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
+  },
 ];
 
 export function getPost(slug: string) {
