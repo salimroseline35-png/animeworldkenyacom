@@ -1620,6 +1620,106 @@ export const posts: Post[] = [
     imageAlt: "140 Posts Celebration",
     videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
   },
+  {
+    slug: "naruto-kakashi-coolest-teacher",
+    title: "Naruto - Kakashi Is The Coolest Teacher Ever!",
+    intro: "Kakashi is always late, always reading, always cool!",
+    body: "Kakashi Hatake is the Copy Ninja with 1000 jutsus! He is always late because he says he got lost on the path of life. But when he fights, everyone watches! Kakashi is the best teacher - he believed in Team 7!",
+    tags: ["Naruto"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Kakashi Naruto",
+    videoUrl: "https://www.youtube.com/embed/1dy7xEfW-2E"
+  },
+  {
+    slug: "one-piece-robin-history",
+    title: "One Piece - Robin's 'I Want To Live!' Made Us All Cry!",
+    intro: "Robin said 'I want to live!' and Luffy saved her!",
+    body: "Robin was alone for 20 years, hunted by the world. At Enies Lobby, she finally screamed 'I WANT TO LIVE!' and Luffy said 'Then let's go!' That moment is the most emotional in One Piece. Robin found her family!",
+    tags: ["One Piece"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Robin One Piece",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "demon-slayer-tanjiro-kindness",
+    title: "Demon Slayer - Tanjiro Is Too Kind For This World!",
+    intro: "Tanjiro cries for demons he kills - that's true kindness!",
+    body: "Tanjiro kills demons, but he cries for them. He understands their pain, their past. He is not just strong - he is kind. In a world full of hate, Tanjiro chooses kindness. We need more Tanjiros in Kenya!",
+    tags: ["Demon Slayer"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Tanjiro Demon Slayer",
+    videoUrl: "https://www.youtube.com/embed/VQGCKyvzIMs"
+  },
+  {
+    slug: "my-hero-academia-bakugo-change",
+    title: "My Hero Academia - Bakugo Went From Bully To Hero!",
+    intro: "Bakugo bullied Deku, then became his best rival!",
+    body: "Bakugo started as a bully who told Deku to give up. But he changed! He learned to respect Deku, to work as a team, to be a real hero! Bakugo's change is one of the best in anime! Bakugo is GOAT!",
+    tags: ["My Hero Academia"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Bakugo My Hero Academia",
+    videoUrl: "https://www.youtube.com/embed/DkFJEuE5Q1U"
+  },
+  {
+    slug: "solo-leveling-jinwoo-vs-igris",
+    title: "Solo Leveling - Jinwoo vs Igris Was The Fight That Made Us Fans!",
+    intro: "Jinwoo was bleeding, but he never gave up against Igris!",
+    body: "Jinwoo vs Igris in the castle - Jinwoo was weak, bleeding, almost dead. But he kept getting up! That fight proved Jinwoo is not just strong - he has heart! That fight made Solo Leveling famous!",
+    tags: ["Solo Leveling"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Jinwoo vs Igris",
+    videoUrl: "https://www.youtube.com/embed/XvD0L7yq7L0"
+  },
+  {
+    slug: "anime-data-bundles-kenya",
+    title: "Anime Fans In Kenya - Data Bundles Are Our Biggest Enemy!",
+    intro: "You want to watch One Piece, but Safaricom says no!",
+    body: "Every Kenyan anime fan knows this pain - you have 100MB left, but One Piece episode is 200MB! You have to choose: watch anime or save bundles for WhatsApp? Data bundles are the real villain in Kenya! Tag someone who always runs out of bundles!",
+    tags: ["Kenya", "Funny"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Anime Data Bundles Kenya",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
+  {
+    slug: "dragon-ball-broly-legendary",
+    title: "Dragon Ball - Broly Is The Legendary Super Saiyan!",
+    intro: "Broly's power is so big, even Goku was scared!",
+    body: "Broly is the Legendary Super Saiyan - his power has no limit! He fought Goku, Vegeta, AND Gogeta! Broly is pure rage and power! The new Broly movie made everyone love him again. Broly is a beast!",
+    tags: ["Dragon Ball"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Broly Dragon Ball",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "jujutsu-kaisen-megumi-shadow",
+    title: "Jujutsu Kaisen - Megumi's Shadow Powers Are So Cool!",
+    intro: "Megumi summons shadows - and Mahoraga is the strongest!",
+    body: "Megumi Fushiguro uses Ten Shadows Technique - he summons Divine Dogs, Nue, Toad, and Mahoraga! Megumi is quiet, but when he fights, he is deadly! Megumi vs Sukuna is one of the saddest moments in JJK!",
+    tags: ["Jujutsu Kaisen"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Megumi Jujutsu Kaisen",
+    videoUrl: "https://www.youtube.com/embed/pkKu9h5e6zE"
+  },
+  {
+    slug: "attack-on-titan-armin-smartest",
+    title: "Attack On Titan - Armin Is The Smartest Character In AOT!",
+    intro: "Armin has no muscles, but his brain saved everyone!",
+    body: "Armin is small, weak, and scared - but his brain is genius! He planned the attack on Liberio, he outsmarted everyone! Armin proves you don't need muscles to be a hero - you need brains! Armin is underrated!",
+    tags: ["Attack on Titan"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Armin Attack on Titan",
+    videoUrl: "https://www.youtube.com/embed/MGRm4IzK1SQ"
+  },
+  {
+    slug: "150-posts-eldoret-legend",
+    title: "150 POSTS! Eldoret Anime Blog Is Now A LEGEND!",
+    intro: "150 posts! From 0 to 150 - we are legends!",
+    body: "150 POSTS! Can you believe it? From a small idea in Eldoret to 150 posts! Thank you to every single reader! You made this happen! Next stop: 200 posts! If you are reading this, you are part of Eldoret history! Share this!",
+    tags: ["Eldoret", "Milestone", "Kenya", "Legend"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "150 Posts Celebration",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
 ];
 
 export function getPost(slug: string) {
