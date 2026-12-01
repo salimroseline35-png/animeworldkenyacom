@@ -820,6 +820,106 @@ export const posts: Post[] = [
     imageAlt: "Anime Motivation",
     videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
   },
+    {
+    slug: "chainsaw-man-denji-power",
+    title: "Chainsaw Man - Denji Just Wants A Normal Life",
+    intro: "Denji sold his eye, his kidney... all for a normal life!",
+    body: "Denji started with nothing, in debt, eating bread with jam. He just wanted a girlfriend and good food. Then he became Chainsaw Man. Denji is the most real MC ever - he is not trying to save the world, he just wants to live!",
+    tags: ["Chainsaw Man"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Chainsaw Man Denji",
+    videoUrl: "https://www.youtube.com/embed/q15CRdEERI0"
+  },
+  {
+    slug: "tokyo-revengers-takemichi",
+    title: "Tokyo Revengers - Takemichi Cried But Never Gave Up",
+    intro: "He kept going back in time to save his friends!",
+    body: "Takemichi is not the strongest, but he has the biggest heart. He kept getting beaten up but he kept standing up for Mikey and Draken. That's real loyalty. Would you go back in time to save your friends?",
+    tags: ["Tokyo Revengers"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Tokyo Revengers",
+    videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
+  },
+  {
+    slug: "one-punch-man-saitama-bored",
+    title: "One Punch Man - Saitama Is TOO Strong And Bored!",
+    intro: "One punch and it's over! That's his problem!",
+    body: "Saitama can defeat anyone with ONE punch. So now he is bored. He just wants a real fight. But that's what makes him funny - the strongest hero in the world just wants to buy groceries on sale!",
+    tags: ["One Punch Man"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Saitama One Punch Man",
+    videoUrl: "https://www.youtube.com/embed/Poo5lqoWSGw"
+  },
+  {
+    slug: "death-note-light-vs-l",
+    title: "Death Note - Light vs L Is The Smartest Battle Ever",
+    intro: "Two geniuses, one Death Note, no one can blink!",
+    body: "Light Yagami vs L is the best mind game in anime. No fighting, just brains! Light writes names, L watches everything. Who is smarter? Every Kenyan who watched Death Note still argues about this!",
+    tags: ["Death Note"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Death Note Light vs L",
+    videoUrl: "https://www.youtube.com/embed/NlJZ-YgAt-c"
+  },
+  {
+    slug: "spy-x-family-anya-best",
+    title: "Spy x Family - Anya Is The Cutest Anime Character Ever!",
+    intro: "Waku Waku! Anya stole our hearts!",
+    body: "Anya can read minds, loves peanuts, and makes the funniest faces. Spy x Family is perfect for everyone - even your mum will love Anya! If you have not watched it, start today!",
+    tags: ["Spy x Family"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Anya Spy x Family",
+    videoUrl: "https://www.youtube.com/embed/Cc-9QjJJ0LQ"
+  },
+  {
+    slug: "bleach-ichigo-bankai",
+    title: "Bleach - Ichigo's Bankai Is Still Iconic After 20 Years!",
+    intro: "Bankai! Tensa Zangetsu! Goosebumps every time!",
+    body: "Ichigo went from a normal student to a Soul Reaper. His Bankai is one of the most iconic moments in anime history. Bleach is back and better than ever - if you stopped watching, come back now!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Bleach Ichigo",
+    videoUrl: "https://www.youtube.com/embed/0kYvLzK0Q0E"
+  },
+  {
+    slug: "hunter-x-hunter-gon-killua",
+    title: "Hunter x Hunter - Gon And Killua Friendship Is The Best",
+    intro: "Gon and Killua - best duo in anime!",
+    body: "Gon is innocent and brave, Killua is smart and loyal. Together they are unstoppable. The Chimera Ant arc made everyone cry. Hunter x Hunter is a masterpiece - if you have not watched it, you are missing out!",
+    tags: ["Hunter x Hunter"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Gon and Killua",
+    videoUrl: "https://www.youtube.com/embed/d6kBeJjTGnY"
+  },
+  {
+    slug: "vinland-saga-thorfinn-change",
+    title: "Vinland Saga - Thorfinn Went From Revenge To Peace",
+    intro: "From killer to farmer - the best character change!",
+    body: "Thorfinn wanted revenge for his father. He killed many people. Then he realized violence only makes more violence. His journey to become a peaceful man is one of the deepest stories in anime. Real men choose peace!",
+    tags: ["Vinland Saga"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Vinland Saga Thorfinn",
+    videoUrl: "https://www.youtube.com/embed/6kP2V0I4iZQ"
+  },
+  {
+    slug: "kenya-anime-community",
+    title: "Anime In Kenya Is Growing FAST - And We Are Part Of It!",
+    intro: "From Nairobi to Eldoret, anime fans are everywhere!",
+    body: "Anime in Kenya is no longer small! We have conventions, cosplay, TikTok creators, and websites like this one! Whether you watch in Eldoret, Nairobi, Mombasa or Kisumu - you are not alone. We are a family! Tag your anime friend!",
+    tags: ["Kenya", "Community"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Anime in Kenya",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
+  {
+    slug: "top-10-anime-to-watch-2026",
+    title: "Top 10 Anime You MUST Watch In 2026 - Save This List!",
+    intro: "If you only watch 10 anime this year, watch these!",
+    body: "1. Solo Leveling 2. Jujutsu Kaisen 3. Demon Slayer 4. One Piece 5. Naruto 6. Attack on Titan 7. Chainsaw Man 8. Frieren 9. Vinland Saga 10. Death Note. Save this post and send it to a friend who says 'I don't know what to watch!'",
+    tags: ["Top 10", "2026"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Top 10 Anime 2026",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
 ];
 
 export function getPost(slug: string) {
