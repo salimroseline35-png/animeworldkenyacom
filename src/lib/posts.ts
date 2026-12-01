@@ -2020,6 +2020,106 @@ export const posts: Post[] = [
     imageAlt: "170 Posts Celebration",
     videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
   },
+  {
+    slug: "naruto-gaara-lonely-to-loved",
+    title: "Naruto - Gaara Went From Monster To Kazekage!",
+    intro: "Gaara was hated, lonely, and angry - then Naruto saved him!",
+    body: "Gaara was a monster with a demon inside him. Everyone feared him, no one loved him. Then Naruto showed him love exists! Gaara became Kazekage and protected his village! Gaara's story is proof that love changes people!",
+    tags: ["Naruto"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Gaara Naruto",
+    videoUrl: "https://www.youtube.com/embed/1dy7xEfW-2E"
+  },
+  {
+    slug: "one-piece-franky-super",
+    title: "One Piece - Franky Is SUPER! The Cyborg Shipwright!",
+    intro: "Franky built the Thousand Sunny - and he's a cyborg!",
+    body: "Franky is a cyborg who built the Thousand Sunny! He says SUPER! all the time, drinks cola, and fights with his robot body! Franky is funny, strong, and loyal! Franky is SUPER!",
+    tags: ["One Piece"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Franky One Piece",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "demon-slayer-muzan-evil-king",
+    title: "Demon Slayer - Muzan Is The Most Evil Demon King!",
+    intro: "Muzan killed Tanjiro's family - pure evil!",
+    body: "Muzan Kibutsuji is the Demon King - he killed Tanjiro's family, turned Nezuko into a demon, and has lived for 1000 years! Muzan is cruel, selfish, and afraid of dying! But his final fight is legendary!",
+    tags: ["Demon Slayer", "Villains"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Muzan Demon Slayer",
+    videoUrl: "https://www.youtube.com/embed/VQGCKyvzIMs"
+  },
+  {
+    slug: "dragon-ball-trunks-future",
+    title: "Dragon Ball - Future Trunks Is The Saddest Hero!",
+    intro: "Trunks came from the future to save everyone!",
+    body: "Future Trunks came from a future where everyone died! Androids killed Goku, Vegeta, everyone! Trunks traveled back in time to save them! Trunks is brave, sad, and strong! Trunks vs Frieza is iconic!",
+    tags: ["Dragon Ball"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Future Trunks Dragon Ball",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "jujutsu-kaisen-gojo-sealed",
+    title: "Jujutsu Kaisen - Gojo Getting Sealed Broke The Internet!",
+    intro: "Gojo was sealed in Shibuya - fans couldn't believe it!",
+    body: "Gojo Satoru - the strongest sorcerer - got sealed in the Prison Realm in Shibuya! Fans were shocked! Without Gojo, JJK became darker! Gojo's return was the most hyped moment ever! Gojo is the GOAT!",
+    tags: ["Jujutsu Kaisen"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Gojo Sealed Jujutsu Kaisen",
+    videoUrl: "https://www.youtube.com/embed/pkKu9h5e6zE"
+  },
+  {
+    slug: "solo-leveling-jinwoo-shadow-army",
+    title: "Solo Leveling - Jinwoo's Shadow Army Is UNSTOPPABLE!",
+    intro: "Igris, Beru, Tusk - Jinwoo's army is too strong!",
+    body: "Jinwoo's Shadow Army - Igris the knight, Beru the ant, Tusk the orc - they are an army that never dies! Jinwoo can summon them anytime! Who is YOUR favorite shadow? Mine is Beru!",
+    tags: ["Solo Leveling"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Jinwoo Shadow Army",
+    videoUrl: "https://www.youtube.com/embed/XvD0L7yq7L0"
+  },
+  {
+    slug: "anime-memes-kenya-funniest",
+    title: "Funniest Anime Memes In Kenya - You Will Laugh!",
+    intro: "Kenyan anime memes are the funniest on the internet!",
+    body: "Kenyan anime memes mix anime + Kenyan life - 'When your mum calls you and Luffy is fighting Kaido', 'When bundles finish during a fight' - Kenyan memes are undefeated! Tag a friend who always sends anime memes!",
+    tags: ["Kenya", "Funny", "Memes"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Anime Memes Kenya",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
+  {
+    slug: "attack-on-titan-reiner-sad-story",
+    title: "Attack On Titan - Reiner's Story Is The Saddest In AOT!",
+    intro: "Reiner wanted to die - his story is heartbreaking!",
+    body: "Reiner Braun is the Armored Titan - but he is also a broken man! He betrayed his friends, lived two lives, and wanted to die! Reiner's story shows war destroys everyone - even the 'villains'!",
+    tags: ["Attack on Titan"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Reiner Attack on Titan",
+    videoUrl: "https://www.youtube.com/embed/MGRm4IzK1SQ"
+  },
+  {
+    slug: "best-anime-teachers",
+    title: "Best Anime Teachers - Kakashi, Gojo, All Might - Who Wins?",
+    intro: "Kakashi, Gojo, All Might, Koro-sensei - best teacher?",
+    body: "1. Kakashi - cool and late 2. Gojo - funny and strong 3. All Might - symbol of peace 4. Koro-sensei - fastest teacher 5. Jiraiya - pervy sage! Who is YOUR best anime teacher? Comment!",
+    tags: ["Top 10", "Anime"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Best Anime Teachers",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
+  {
+    slug: "180-posts-almost-200",
+    title: "180 POSTS! Almost At 200 - 20 More To Go!",
+    intro: "180 posts! 20 more to 200 - we can see the finish line!",
+    body: "180 posts! We are 20 away from 200! Thank you Eldoret! Thank you Kenya! Keep sharing! 200 is SO close!",
+    tags: ["Eldoret", "Milestone", "Kenya"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "180 Posts Celebration",
+    videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
+  },
 ];
 
 export function getPost(slug: string) {
