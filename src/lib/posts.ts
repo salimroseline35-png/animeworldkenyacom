@@ -1720,6 +1720,106 @@ export const posts: Post[] = [
     imageAlt: "150 Posts Celebration",
     videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
   },
+  {
+    slug: "naruto-sakura-underrated",
+    title: "Naruto - Sakura Is Actually Strong - Stop Hating Her!",
+    intro: "Sakura went from useless to one of the strongest!",
+    body: "Everyone says Sakura is useless - but they are WRONG! Sakura trained with Tsunade, became a medical ninja, punched Kaguya, saved Naruto and Sasuke many times! Sakura is strong, smart, and loyal! Give Sakura respect!",
+    tags: ["Naruto"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Sakura Naruto",
+    videoUrl: "https://www.youtube.com/embed/1dy7xEfW-2E"
+  },
+  {
+    slug: "one-piece-chopper-doctor",
+    title: "One Piece - Chopper Is The Cutest Doctor Ever!",
+    intro: "Chopper is a reindeer who became a doctor - and a pirate!",
+    body: "Chopper was bullied for having a blue nose. Then Dr. Hiluluk saved him, and Chopper became a doctor! Now he heals the Straw Hats! Chopper is cute, funny, and brave! Everyone wants to hug Chopper!",
+    tags: ["One Piece"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Chopper One Piece",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "demon-slayer-inosuke-wild",
+    title: "Demon Slayer - Inosuke Is The Wildest Character Ever!",
+    intro: "Inosuke wears a boar head and screams at everything!",
+    body: "Inosuke was raised by boars, fights with two swords, screams all the time, and is scared of nothing! But inside, he is soft and cares about his friends! Inosuke is the funniest character in Demon Slayer!",
+    tags: ["Demon Slayer"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Inosuke Demon Slayer",
+    videoUrl: "https://www.youtube.com/embed/VQGCKyvzIMs"
+  },
+  {
+    slug: "goku-black-evil-goku",
+    title: "Dragon Ball Super - Goku Black Is The Scariest Villain!",
+    intro: "Evil Goku with a pink transformation? Terrifying!",
+    body: "Goku Black looks like Goku, but he is evil! He stole Goku's body and destroyed the world! His Rose transformation is beautiful but deadly! Goku Black arc is one of the best in Dragon Ball Super!",
+    tags: ["Dragon Ball"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Goku Black Dragon Ball",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "jujutsu-kaisen-nobara-badass",
+    title: "Jujutsu Kaisen - Nobara Is The Baddest Girl In JJK!",
+    intro: "Nobara fights with nails and a hammer - and no fear!",
+    body: "Nobara Kugisaki is not scared of anything! She fights curses with a hammer and nails, and she looks good doing it! Nobara is funny, brave, and loyal! JJK is not the same without Nobara!",
+    tags: ["Jujutsu Kaisen"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Nobara Jujutsu Kaisen",
+    videoUrl: "https://www.youtube.com/embed/pkKu9h5e6zE"
+  },
+  {
+    slug: "solo-leveling-sung-jinwoo-system",
+    title: "Solo Leveling - What If YOU Got The System Like Jinwoo?",
+    intro: "Imagine waking up with quests and level ups in real life!",
+    body: "Jinwoo got a System that gives him quests, rewards, and level ups! Imagine if YOU got the System - do 100 push-ups, get stronger! Finish homework, level up! What quest would you want first? Comment below!",
+    tags: ["Solo Leveling"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Solo Leveling System",
+    videoUrl: "https://www.youtube.com/embed/XvD0L7yq7L0"
+  },
+  {
+    slug: "anime-tiktok-kenya-growing",
+    title: "Anime TikTok In Kenya Is EXPLODING - Are You On It?",
+    intro: "Kenyan anime TikTok is growing fast - join the wave!",
+    body: "Kenyan anime creators on TikTok are blowing up! Edits, cosplays, debates, memes - Kenyan anime TikTok is the best! If you make anime TikToks, tag this blog! Let's support each other! Follow Kenyan anime creators!",
+    tags: ["Kenya", "TikTok", "Community"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Anime TikTok Kenya",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
+  {
+    slug: "attack-on-titan-sasha-potato-girl",
+    title: "Attack On Titan - Sasha Potato Girl Will Always Be Loved!",
+    intro: "Sasha stole a potato, stole our hearts!",
+    body: "Sasha Braus stole a potato and ate it during training! She was funny, hungry, and brave! When Sasha died, every AOT fan cried! Sasha, we will never forget you! Potato Girl forever!",
+    tags: ["Attack on Titan"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Sasha Attack on Titan",
+    videoUrl: "https://www.youtube.com/embed/MGRm4IzK1SQ"
+  },
+  {
+    slug: "my-hero-academia-todoroki-family",
+    title: "My Hero Academia - Todoroki's Family Story Is So Sad!",
+    intro: "Todoroki's dad hurt him, but he still became a hero!",
+    body: "Todoroki's dad Endeavor was abusive. Todoroki hated his fire power because it came from his dad. But Deku helped him accept himself! Todoroki's story shows you can heal from family pain and become stronger!",
+    tags: ["My Hero Academia"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Todoroki My Hero Academia",
+    videoUrl: "https://www.youtube.com/embed/DkFJEuE5Q1U"
+  },
+  {
+    slug: "160-posts-road-to-200",
+    title: "160 POSTS! Road To 200 Is On - Let's Go!",
+    intro: "160 posts! 40 more to 200 - we can do it!",
+    body: "160 posts! We are 40 posts away from 200! Thank you Eldoret, thank you Kenya! Keep reading, keep sharing, keep supporting! We are the biggest anime blog in Eldoret and we are going for 200!",
+    tags: ["Eldoret", "Milestone", "Kenya"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "160 Posts Celebration",
+    videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
+  },
 ];
 
 export function getPost(slug: string) {
