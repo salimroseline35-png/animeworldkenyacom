@@ -1520,6 +1520,106 @@ export const posts: Post[] = [
     imageAlt: "130 Posts Celebration",
     videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
   },
+  {
+    slug: "naruto-itachi-vs-sasuke-brothers",
+    title: "Naruto - Itachi vs Sasuke - The Fight That Broke Us!",
+    intro: "Brother vs brother - Itachi let Sasuke win!",
+    body: "Itachi vs Sasuke was not a real fight - Itachi was sick, blind, and holding back! He let Sasuke win because he loved him. When Sasuke found out the truth, he cried. Itachi's love for Sasuke is the saddest love in Naruto!",
+    tags: ["Naruto"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Itachi vs Sasuke",
+    videoUrl: "https://www.youtube.com/embed/1dy7xEfW-2E"
+  },
+  {
+    slug: "demon-slayer-nezuko-cute-strong",
+    title: "Demon Slayer - Nezuko Is Cute AND Strong!",
+    intro: "Nezuko sleeps, kicks demons, and protects Tanjiro!",
+    body: "Nezuko is a demon but she never eats humans! She sleeps instead, kicks demons with her legs, and protects her brother Tanjiro! Nezuko in her box is iconic! Everyone loves Nezuko - she is the best demon sister ever!",
+    tags: ["Demon Slayer"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Nezuko Demon Slayer",
+    videoUrl: "https://www.youtube.com/embed/VQGCKyvzIMs"
+  },
+  {
+    slug: "goku-vs-vegeta-rivalry",
+    title: "Dragon Ball - Goku vs Vegeta Is The Original Rivalry!",
+    intro: "Goku and Vegeta - rivals who became best friends!",
+    body: "Goku and Vegeta fought to the death, then became rivals, then became friends, then became family! Their rivalry made them both stronger. Goku pushes Vegeta, Vegeta pushes Goku. That's why Dragon Ball is timeless!",
+    tags: ["Dragon Ball"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Goku vs Vegeta",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "one-piece-nami-navigator",
+    title: "One Piece - Nami Is The Smartest Straw Hat!",
+    intro: "Nami can steal, navigate, and beat anyone with her Clima-Tact!",
+    body: "Nami started as a thief who stole from pirates. Now she is the navigator of the Straw Hats! Without Nami, Luffy would be lost at sea! Nami is smart, brave, and she loves money - just like us! Nami is queen!",
+    tags: ["One Piece"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Nami One Piece",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "jujutsu-kaisen-yuji-kind-heart",
+    title: "Jujutsu Kaisen - Yuji Has The Kindest Heart In Anime!",
+    intro: "Yuji ate Sukuna's finger to save his friends - pure heart!",
+    body: "Yuji Itadori is not the strongest, but he has the biggest heart! He ate a cursed finger to save Megumi, even though it could kill him. Yuji keeps smiling even when life is hard. We need more people like Yuji!",
+    tags: ["Jujutsu Kaisen"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Yuji Jujutsu Kaisen",
+    videoUrl: "https://www.youtube.com/embed/pkKu9h5e6zE"
+  },
+  {
+    slug: "solo-leveling-igris-knight",
+    title: "Solo Leveling - Igris Is The Most Loyal Shadow Knight!",
+    intro: "Igris bowed to Jinwoo - the most respectful moment!",
+    body: "Igris was the Blood-Red Commander who fought Jinwoo to the death. After losing, he bowed and became Jinwoo's loyal knight! Igris never betrays Jinwoo. Loyalty like Igris is rare! Igris is the best shadow!",
+    tags: ["Solo Leveling"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Igris Solo Leveling",
+    videoUrl: "https://www.youtube.com/embed/XvD0L7yq7L0"
+  },
+  {
+    slug: "anime-parents-dont-understand",
+    title: "When Your Kenyan Parents Don't Understand Anime - Relatable!",
+    intro: "Mum: 'You are still watching cartoons at your age?'",
+    body: "Mum: 'Why are you shouting at your phone?' You: 'Luffy is fighting Kaido mum, this is serious!' Kenyan parents think anime is cartoons for kids. One day they will understand! Tag your mum if she has ever shouted at you for watching anime!",
+    tags: ["Kenya", "Funny"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Parents Don't Understand Anime",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
+  {
+    slug: "best-anime-quotes-motivation",
+    title: "Best Anime Quotes That Will Motivate You Today!",
+    intro: "Naruto, Luffy, Goku - their words still hit hard!",
+    body: "1. Naruto: 'Never give up!' 2. Luffy: 'I will become King of the Pirates!' 3. Goku: 'I am the hope of the universe!' 4. Tanjiro: 'Be kind!' 5. Deku: 'Anyone can be a hero!' Which quote is YOUR favorite? Save this post!",
+    tags: ["Quotes", "Motivation"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Best Anime Quotes",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
+  {
+    slug: "attack-on-titan-mikasa-love",
+    title: "Attack On Titan - Mikasa Loved Eren Till The Very End!",
+    intro: "Mikasa's love for Eren was the strongest in AOT!",
+    body: "Mikasa protected Eren since they were kids. She loved him, even when he became a villain. Her final scene with Eren made everyone cry. Mikasa is the strongest, most loyal character in Attack on Titan!",
+    tags: ["Attack on Titan"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Mikasa Attack on Titan",
+    videoUrl: "https://www.youtube.com/embed/MGRm4IzK1SQ"
+  },
+  {
+    slug: "140-posts-unstoppable-eldoret",
+    title: "140 POSTS! Eldoret Anime Blog Is UNSTOPPABLE!",
+    intro: "140 posts! We are not stopping - 150 is next!",
+    body: "140 posts! From Eldoret to the world! Thank you for reading, sharing, and supporting! We are the biggest anime blog in Eldoret and we are just getting started! Share this to your anime group and let's hit 150 together!",
+    tags: ["Eldoret", "Milestone", "Kenya"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "140 Posts Celebration",
+    videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
+  },
 ];
 
 export function getPost(slug: string) {
