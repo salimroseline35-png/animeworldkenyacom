@@ -2320,6 +2320,106 @@ export const posts: Post[] = [
     imageAlt: "200 Posts History Made",
     videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
   },
+  {
+    slug: "dragon-ball-krillin-strongest-human",
+    title: "Dragon Ball - Krillin Is The Strongest Human On Earth!",
+    intro: "Everyone laughs at Krillin, but he is the strongest human!",
+    body: "Krillin dies a lot, yes. But Krillin is the strongest HUMAN in Dragon Ball! He fought Vegeta, Frieza, Cell, Buu - and he never ran! Krillin has Destructo Disc that can cut anyone! Krillin married Android 18 and became a dad! Respect Krillin!",
+    tags: ["Dragon Ball"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Krillin Dragon Ball",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "dragon-ball-cell-perfect-villain",
+    title: "Dragon Ball - Cell Is The Perfect Villain - Literally!",
+    intro: "Cell has DNA of all fighters - he is perfect!",
+    body: "Cell was made from DNA of Goku, Vegeta, Piccolo, Frieza and everyone! He is Perfect Cell! He held a tournament to prove he is the best! Gohan had to go Super Saiyan 2 to beat him! Cell Games is still one of the best arcs ever!",
+    tags: ["Dragon Ball", "Villains"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Cell Dragon Ball",
+    videoUrl: "https://www.youtube.com/embed/6kP2V0I4iZQ"
+  },
+  {
+    slug: "dragon-ball-majin-buu-pink-monster",
+    title: "Dragon Ball - Majin Buu Went From Evil To Best Friend!",
+    intro: "Buu destroyed planets, then became friends with a dog!",
+    body: "Majin Buu started as a pink monster who destroyed everything! Then he met Mr. Satan and a dog, and he became GOOD! Buu is funny, hungry, and strong! Fat Buu is the cutest villain ever! Buu's change is the best in Dragon Ball!",
+    tags: ["Dragon Ball"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Majin Buu Dragon Ball",
+    videoUrl: "https://www.youtube.com/embed/1Z9Jv0h2Z0E"
+  },
+  {
+    slug: "dragon-ball-beerus-god-destruction",
+    title: "Dragon Ball Super - Beerus Is The God Who Loves Food!",
+    intro: "Beerus can destroy a planet with a finger - but loves ice cream!",
+    body: "Beerus is the God of Destruction - he can destroy planets easily! But Beerus loves food! He came to Earth for pudding! Beerus vs Goku was the start of Dragon Ball Super! Beerus is scary, lazy, and hilarious!",
+    tags: ["Dragon Ball Super"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Beerus Dragon Ball Super",
+    videoUrl: "https://www.youtube.com/embed/13nO9DgN7W8"
+  },
+  {
+    slug: "dragon-ball-whis-strongest-angel",
+    title: "Dragon Ball Super - Whis Is Stronger Than Beerus!",
+    intro: "Whis trains Beerus and Goku - he is the real boss!",
+    body: "Whis is Beerus' angel - and he is STRONGER than Beerus! Whis can rewind time, travel fast, and knock out Beerus with one chop! Whis trains Goku and Vegeta! Whis loves food and is always calm! Whis is the real GOAT!",
+    tags: ["Dragon Ball Super"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Whis Dragon Ball Super",
+    videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
+  },
+  {
+    slug: "dragon-ball-android-18-strongest-woman",
+    title: "Dragon Ball - Android 18 Is The Strongest Woman In Dragon Ball!",
+    intro: "Android 18 beat Vegeta and married Krillin - queen!",
+    body: "Android 18 was made to kill Goku, but she beat Vegeta first! She is strong, cool, and funny! She married Krillin and had a daughter! Android 18 is the strongest woman in Dragon Ball! 18 is a queen!",
+    tags: ["Dragon Ball"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Android 18 Dragon Ball",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "dragon-ball-bulma-smartest-woman",
+    title: "Dragon Ball - Bulma Is The Smartest Woman In Dragon Ball!",
+    intro: "Without Bulma, there is NO Dragon Ball story!",
+    body: "Bulma found Goku, invented the Dragon Radar, built time machines, fixed Vegeta! Without Bulma, Goku would still be in the forest! Bulma is smart, rich, brave, and the mother of Trunks! Bulma is the real hero of Dragon Ball!",
+    tags: ["Dragon Ball"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Bulma Dragon Ball",
+    videoUrl: "https://www.youtube.com/embed/0kYvLzK0Q0E"
+  },
+  {
+    slug: "dragon-ball-gotenks-fusion-kids",
+    title: "Dragon Ball - Gotenks Is The Funniest Fusion Ever!",
+    intro: "Goten + Trunks = Gotenks - a kid who is too cocky!",
+    body: "Goten and Trunks fused into Gotenks - a kid who thinks he is the strongest! Gotenks has Ghost Kamikaze Attack, Super Saiyan 3, and too much confidence! Gotenks vs Buu is hilarious! Gotenks is the funniest fusion!",
+    tags: ["Dragon Ball"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Gotenks Dragon Ball",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
+  {
+    slug: "dragon-ball-tournament-of-power-best",
+    title: "Dragon Ball Super - Tournament Of Power Is The Best Tournament!",
+    intro: "80 fighters, 8 universes, 1 winner - pure hype!",
+    body: "Tournament of Power - 80 fighters from 8 universes fight to survive! If your universe loses, it gets erased! Goku unlocked Ultra Instinct, Vegeta went Beyond Blue, Frieza helped! Tournament of Power is PEAK Dragon Ball Super!",
+    tags: ["Dragon Ball Super"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Tournament of Power Dragon Ball",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "dragon-ball-jiren-strongest-mortal",
+    title: "Dragon Ball Super - Jiren Is Stronger Than A God!",
+    intro: "Jiren is so strong, even Beerus is scared of him!",
+    body: "Jiren is from Universe 11 - he is stronger than his God of Destruction! Jiren beat Goku Blue easily! Goku had to unlock Ultra Instinct to fight him! Jiren vs Goku is one of the best fights in anime history!",
+    tags: ["Dragon Ball Super"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Jiren Dragon Ball Super",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
 ];
 
 export function getPost(slug: string) {
