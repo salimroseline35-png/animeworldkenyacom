@@ -518,6 +518,106 @@ export const posts: Post[] = [
     imageAlt: "Jujutsu Kaisen Season 3",
     videoUrl: "https://www.youtube.com/watch?v=pkKu9h5wY8g",
   },
+  {
+    slug: "gojo-vs-sukuna-rematch",
+    title: "Gojo vs Sukuna - Who Was Actually Stronger?",
+    intro: "The fight that broke Jujutsu Kaisen! Was Gojo robbed?",
+    body: "Gojo had Infinity, Six Eyes, and Hollow Purple. Sukuna had Mahoraga and the World Slash. Gojo was winning until that one slash changed everything. Many fans say Gojo was stronger, Sukuna was just smarter. What do you think?",
+    tags: ["Jujutsu Kaisen"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Gojo vs Sukuna",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "solo-leveling-season-2-hype",
+    title: "Solo Leveling Season 2 Is Insane - Jinwoo Goes Beast Mode",
+    intro: "From E-Rank to Shadow Monarch, Jinwoo is unstoppable!",
+    body: "Solo Leveling Season 2 gave us the Ant King fight, the Jeju Island arc, and Jinwoo's coolest moments ever. The animation is cinema level. If you haven't watched it, you are missing the best anime of the year.",
+    tags: ["Solo Leveling"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Solo Leveling",
+    videoUrl: "https://www.youtube.com/embed/YvGSK8mI0YQ"
+  },
+  {
+    slug: "demon-slayer-infinity-castle",
+    title: "Demon Slayer Infinity Castle - The Movie That Made Everyone Cry",
+    intro: "Tanjiro vs Akaza, Shinobu's sacrifice, and Zenitsu's glow-up!",
+    body: "Infinity Castle is not just a movie, it's an emotional war. Akaza's backstory broke us. Zenitsu finally became that guy. And the animation? Ufotable went crazy. This is why Demon Slayer is king.",
+    tags: ["Demon Slayer"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Demon Slayer",
+    videoUrl: "https://www.youtube.com/embed/ATJYac_dORw"
+  },
+  {
+    slug: "one-piece-gear-5-explained",
+    title: "Luffy Gear 5 Explained - Why It's The Most Broken Power Ever",
+    intro: "Toon Force in One Piece? Luffy is now a cartoon god!",
+    body: "Gear 5 lets Luffy turn the ground into rubber, grab lightning, and laugh while fighting Kaido. It's not just a power-up, it's Joy Boy's power. No other anime has a form this fun and this broken.",
+    tags: ["One Piece"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Luffy Gear 5",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "attack-on-titan-eren-right",
+    title: "Was Eren Right? Attack On Titan Ending Still Divides Fans",
+    intro: "Hero or villain? The AOT ending still has fans fighting!",
+    body: "Eren did the Rumbling to protect his friends, but killed millions. Some say he had no choice, others say he became the monster he hated. Years later, we are still arguing. Was Eren right?",
+    tags: ["Attack on Titan"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Attack on Titan",
+    videoUrl: "https://www.youtube.com/embed/MGRm4IzK1SQ"
+  },
+  {
+    slug: "naruto-baryon-mode-vs-isshiki",
+    title: "Naruto Baryon Mode - The Form That Cost Everything",
+    intro: "Naruto's strongest form lasted only 5 minutes!",
+    body: "Baryon Mode burned Kurama's life to give Naruto god-level power. He beat Isshiki, the strongest villain ever, but lost his best friend forever. It was the most emotional power-up in all of Naruto.",
+    tags: ["Naruto"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Naruto Baryon Mode",
+    videoUrl: "https://www.youtube.com/embed/bL3M2k5tT0E"
+  },
+  {
+    slug: "dragon-ball-super-goku-ultra-instinct",
+    title: "Goku Ultra Instinct - Still The Coolest Form In Anime?",
+    intro: "Silver hair, auto-dodge, pure aura. Ultra Instinct is iconic!",
+    body: "When Goku first went Ultra Instinct against Jiren, the whole world stopped. No thinking, just reacting. Even after Gear 5 and Baryon Mode, Ultra Instinct still hits different.",
+    tags: ["Dragon Ball"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Goku Ultra Instinct",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "chainsaw-man-season-2",
+    title: "Chainsaw Man - Why Denji Is The Most Real MC Ever",
+    intro: "He doesn't want to save the world, he just wants a normal life!",
+    body: "Denji is not like Naruto or Luffy. He just wants food, money, and to be happy. That's why Kenyans love him - he is real. Chainsaw Man is chaotic, funny, and sad all at once.",
+    tags: ["Chainsaw Man"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Chainsaw Man",
+    videoUrl: "https://www.youtube.com/embed/jK2H9f1sE1M"
+  },
+  {
+    slug: "my-hero-academia-final-war",
+    title: "My Hero Academia Final War - Deku vs Shigaraki Broke Us",
+    intro: "Deku gave everything to save Shigaraki!",
+    body: "The final war was not just punches, it was about saving a broken kid. Deku vs Shigaraki showed that heroes don't just beat villains, they try to save them. The ending made us all cry.",
+    tags: ["My Hero Academia"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "My Hero Academia",
+    videoUrl: "https://www.youtube.com/embed/D5fLx2v8yTU"
+  },
+  {
+    slug: "best-anime-2026-watch",
+    title: "Top 10 Anime To Watch In 2026 - Don't Miss These!",
+    intro: "New season, new bangers! Here is your 2026 watchlist!",
+    body: "Solo Leveling, Jujutsu Kaisen, Demon Slayer Infinity Castle, One Piece Egghead, Chainsaw Man Reze Arc, Frieren, Kaiju No.8, and more! 2026 is the best year for anime fans in Kenya. Save this list!",
+    tags: ["Top 10", "Kenya"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Best Anime 2026",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
 ];export function getPost(slug: string) {
   return posts.find((p) => p.slug === slug);
 }
