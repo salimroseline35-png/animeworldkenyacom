@@ -1120,6 +1120,106 @@ export const posts: Post[] = [
     imageAlt: "Kenyan Anime Fans",
     videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
   },
+  {
+    slug: "bleach-vs-naruto-vs-one-piece-big-three",
+    title: "Big Three - Bleach vs Naruto vs One Piece - Who Wins?",
+    intro: "The Big Three ruled anime - but who is the KING?",
+    body: "Bleach, Naruto, One Piece - the Big Three! Naruto has the best story, Bleach has the best style, One Piece has the best world. Every Kenyan has their favorite. Mine? One Piece. What's YOURS? Fight in the comments!",
+    tags: ["Big Three"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Big Three Anime",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
+  {
+    slug: "sung-jinwoo-vs-gojo-who-wins",
+    title: "Sung Jinwoo vs Gojo - Who Would REALLY Win? Let's Settle It!",
+    intro: "Shadow Monarch vs The Strongest Sorcerer - FIGHT!",
+    body: "Jinwoo has an army of shadows and can level up forever. Gojo has Infinity and Domain Expansion. If they fought, who wins? Jinwoo fans say Jinwoo, Gojo fans say Gojo. My answer? It would break the whole world! Who do YOU pick?",
+    tags: ["Vs Battle"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Jinwoo vs Gojo",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
+  {
+    slug: "anime-characters-kenyan-names",
+    title: "If Anime Characters Had Kenyan Names - This Is Too Funny!",
+    intro: "Naruto = Baraka? Luffy = Kipchoge? You have to see this!",
+    body: "If Naruto was Kenyan, his name would be Baraka. Luffy would be Kiprop. Gojo would be Otieno. Sasuke would be Kamau - always angry! Goku would be Wafula - always hungry! Tag a friend and give them an anime Kenyan name!",
+    tags: ["Kenya", "Funny"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Anime Kenyan Names",
+    videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
+  },
+  {
+    slug: "best-anime-fights-all-time",
+    title: "Best Anime Fights Of All Time - You Watched These 10 Times!",
+    intro: "Naruto vs Sasuke, Goku vs Jiren, Luffy vs Kaido - GOAT fights!",
+    body: "1. Naruto vs Sasuke 2. Goku vs Jiren 3. Luffy vs Kaido 4. Gojo vs Sukuna 5. Tanjiro vs Rui. These fights gave us goosebumps! Which fight did YOU rewatch the most? Mine is Gojo vs Sukuna - I watched it 5 times!",
+    tags: ["Top 10", "Fights"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Best Anime Fights",
+    videoUrl: "https://www.youtube.com/embed/MGRm4IzK1SQ"
+  },
+  {
+    slug: "luffy-gear-5-vs-naruto-baryon-mode",
+    title: "Luffy Gear 5 vs Naruto Baryon Mode - Who Has Better Power?",
+    intro: "Joy Boy vs Baryon Mode - two legendary powers!",
+    body: "Luffy Gear 5 turns everything into cartoons and fun. Naruto Baryon Mode is serious, powerful, but costs Kurama's life. One is funny, one is sad. Both are legendary! Which power would YOU want?",
+    tags: ["Vs Battle"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Gear 5 vs Baryon Mode",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "anime-teaches-life-lessons",
+    title: "Anime Teaches Better Life Lessons Than School - Real Talk!",
+    intro: "Naruto taught us never give up. Luffy taught us loyalty!",
+    body: "Naruto taught us never give up. Luffy taught us protect your friends. Tanjiro taught us be kind. Goku taught us keep training. Deku taught us anyone can be a hero. Anime is not just entertainment - it's life lessons! What did anime teach YOU?",
+    tags: ["Life Lessons"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Anime Life Lessons",
+    videoUrl: "https://www.youtube.com/embed/6kP2V0I4iZQ"
+  },
+  {
+    slug: "itachi-uchiha-true-hero",
+    title: "Itachi Uchiha - The True Hero Who Everyone Hated!",
+    intro: "Itachi killed his clan to save the village - and let Sasuke hate him!",
+    body: "Itachi is the most misunderstood character ever. He killed his own clan to stop a war, and let his little brother Sasuke hate him so Sasuke would become strong. He loved Sasuke more than anything. Itachi is a TRUE hero!",
+    tags: ["Naruto"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Itachi Uchiha",
+    videoUrl: "https://www.youtube.com/embed/1dy7xEfW-2E"
+  },
+  {
+    slug: "top-5-anime-villains-kenya-loves",
+    title: "Top 5 Anime Villains Kenyans Love More Than Heroes!",
+    intro: "Madara, Sukuna, Muzan, Aizen, Frieza - we love villains!",
+    body: "1. Madara - Aura king 2. Sukuna - King of Curses 3. Muzan - Coldest villain 4. Aizen - Smartest villain 5. Frieza - Funniest villain. Be honest - sometimes villains are cooler than heroes! Who is YOUR favorite villain?",
+    tags: ["Top 10", "Villains"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Top Anime Villains",
+    videoUrl: "https://www.youtube.com/embed/pkKu9h5e6zE"
+  },
+  {
+    slug: "how-to-start-watching-anime-beginner-guide",
+    title: "New To Anime? Start Here! Beginner Guide For Kenyans!",
+    intro: "Never watched anime? This guide is for you!",
+    body: "Start with these 5 easy anime: 1. Naruto 2. Demon Slayer 3. Death Note 4. One Piece 5. Solo Leveling. Watch 3 episodes - if you don't like it, try another. Don't start with 1000 episodes of One Piece alone! Send this to a friend who says 'anime is boring'!",
+    tags: ["Beginner Guide"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Beginner Guide Anime",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
+  {
+    slug: "100-posts-thank-you-kenya",
+    title: "WE HIT 100 POSTS! Thank You Kenya - This Is Just The Beginning!",
+    intro: "100 posts! From Eldoret to the world - thank you!",
+    body: "We started with 0 posts. Now we have 100 POSTS! Thank you to every Kenyan anime fan who reads, shares, and supports this site. This is just the beginning - next stop 200 posts, then 1000 followers, then our own domain! If you read this, you are part of history! Share this post!",
+    tags: ["Kenya", "Community", "Milestone"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "100 Posts Celebration",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
 ];
 
 export function getPost(slug: string) {
