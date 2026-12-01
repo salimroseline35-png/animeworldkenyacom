@@ -5,7 +5,7 @@ import { getPost, latestPosts, posts } from "@/lib/posts";
 /** Videos that must never appear on the site (not anime). */
 const BANNED_VIDEO_IDS = ["dQw4w9WgXcQ", "9bZkp7q19f0"];
 
-const videoIdOf = (url: string) => url.match(/^https:\/\/www\.youtube\.com\/embed\/([A-Za-z0-9_-]{11})$/)?.[1];
+const videoIdOf = (url: string | undefined = "") => url.match(/^https:\/\/www\.youtube\.com\/embed\/([A-Za-z0-9_-]{11})$/)?.[1];
 
 describe("Latest Posts from Kenya", () => {
   it("has posts to show", () => {
@@ -21,7 +21,7 @@ describe("Latest Posts from Kenya", () => {
   });
 
   it("shows the newest post first", () => {
-    const sorted = [...posts].sort((a, b) => b.date.localeCompare(a.date));
+    const sorted = [...posts].sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));
     expect(latestPosts(1)[0]?.slug).toBe(sorted[0]?.slug);
   });
 

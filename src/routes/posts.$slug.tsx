@@ -56,7 +56,7 @@ function PostPage() {
             <CalendarDays className="size-4" />
             {formatPostDate(post.date)}
           </span>
-          <span>by {post.author}</span>
+          <span>by {post.author ?? "Anime World Kenya"}</span>
         </div>
         <h1 className="animate-float-up mt-4 text-3xl leading-tight sm:text-5xl">{post.title}</h1>
       </header>

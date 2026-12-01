@@ -7,6 +7,8 @@ export interface Post {
   image: string;
   imageAlt: string;
   videoUrl?: string;
+  date?: string;
+  author?: string;
 }
 
 export const posts: Post[] = [
@@ -618,7 +620,9 @@ export const posts: Post[] = [
     imageAlt: "Best Anime 2026",
     videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
   },
-];export function getPost(slug: string) {
+];
+
+export function getPost(slug: string) {
   return posts.find((p) => p.slug === slug);
 }
 
@@ -637,4 +641,8 @@ export function formatPostDate(date?: string) {
   } catch {
     return date;
   }
-}export const latestPosts = posts.slice(0, 6);
+}
+export function latestPosts(count = 6): Post[] {
+  return posts.slice(0, count);
+}
+
