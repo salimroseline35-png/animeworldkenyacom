@@ -620,7 +620,106 @@ export const posts: Post[] = [
     imageAlt: "Best Anime 2026",
     videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
   },
-];
+  {
+    slug: "bleach-thousand-year-blood-war",
+    title: "Bleach Thousand Year Blood War - Ichigo Is Finally THAT Guy",
+    intro: "Bankai! Bleach came back and it's better than ever!",
+    body: "Ichigo vs Yhwach, Kenpachi's Bankai, Rukia's ice powers - Thousand Year Blood War gave us everything we waited 10 years for. Bleach is back on top and nobody can deny it now.",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Bleach Ichigo",
+    videoUrl: "https://www.youtube.com/embed/78xL0Q1k0bE"
+  },
+  {
+    slug: "hunter-x-hunter-gon-vs-pitou",
+    title: "Hunter x Hunter - Gon vs Pitou Is The Darkest Fight Ever",
+    intro: "Gon sacrificed everything for revenge!",
+    body: "Gon gave up his Nen, his future, everything to beat Pitou. It was scary, sad, and powerful. Hunter x Hunter is not a kids anime - it's one of the deepest stories ever made. If you slept on it, wake up now!",
+    tags: ["Hunter x Hunter"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Hunter x Hunter",
+    videoUrl: "https://www.youtube.com/embed/d6kBeJj9zCs"
+  },
+  {
+    slug: "black-clover-asta-wizard-king",
+    title: "Black Clover - Asta Has NO Magic But Never Gives Up",
+    intro: "A boy with zero magic wants to be Wizard King!",
+    body: "Asta was bullied for having no magic. But he trained harder than anyone. His story is for every Kenyan who was told 'you can't make it'. Hard work beats talent when talent doesn't work hard.",
+    tags: ["Black Clover"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Black Clover Asta",
+    videoUrl: "https://www.youtube.com/embed/6kZ-1tZ5e2k"
+  },
+  {
+    slug: "spy-x-family-anya-forger",
+    title: "Spy x Family - Anya Is The Cutest Character In Anime",
+    intro: "Waku Waku! Anya stole all our hearts!",
+    body: "Anya's funny faces, her love for peanuts, her mind-reading - Spy x Family is pure happiness. It's the perfect anime to watch with your family in Kenya. You will laugh every single episode.",
+    tags: ["Spy x Family"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Spy x Family Anya",
+    videoUrl: "https://www.youtube.com/embed/C8d5QvJ1y7Y"
+  },
+  {
+    slug: "haikyuu-hinata-fly",
+    title: "Haikyuu - The Anime That Made Kenyans Love Volleyball",
+    intro: "Small guy, BIG jumps! Hinata is a beast!",
+    body: "Hinata is short but he jumps like a monster. Haikyuu teaches teamwork, believing in yourself, and never giving up. Even if you hate sports, you will love this anime. It's that good.",
+    tags: ["Haikyuu", "Sports"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Haikyuu Hinata",
+    videoUrl: "https://www.youtube.com/embed/JOGp2c7K4aU"
+  },
+  {
+    slug: "death-note-light-vs-L",
+    title: "Death Note - Light vs L, Who Was Smarter?",
+    intro: "The greatest mind game in anime history!",
+    body: "Light Yagami vs L is like chess but with lives. Every episode makes you think 10 steps ahead. Light wanted justice, L wanted truth. Who was right? Kenyans are still debating this today!",
+    tags: ["Death Note"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Death Note",
+    videoUrl: "https://www.youtube.com/embed/9r7J9j5VJ7k"
+  },
+  {
+    slug: "frieren-elf-magic",
+    title: "Frieren - The Saddest And Most Beautiful Anime Ever",
+    intro: "An elf who lives 1000 years learns what love means!",
+    body: "Frieren watched her friends grow old and die. Now she travels to understand humans. It's slow, beautiful, and it will make you cry. Frieren is not action, it's feelings. And it's a masterpiece.",
+    tags: ["Frieren"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Frieren",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
+  {
+    slug: "kaiju-no-8-kafka",
+    title: "Kaiju No.8 - Kafka Turns Into The Monster He Hunts!",
+    intro: "A 32-year-old cleaner becomes a Kaiju!",
+    body: "Kafka wanted to join the Defense Force but failed. Then he became a Kaiju himself! Kaiju No.8 is funny, action-packed, and perfect for Kenyans who feel like it's too late to chase their dream. It's never too late!",
+    tags: ["Kaiju No.8"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Kaiju No 8",
+    videoUrl: "https://www.youtube.com/embed/So8ZITpWcXk"
+  },
+  {
+    slug: "one-piece-zoro-vs-mihawk",
+    title: "One Piece - Zoro vs Mihawk, The Fight We All Want",
+    intro: "Zoro's dream is to beat the World's Strongest Swordsman!",
+    body: "Zoro promised Luffy and Kuina he would become the strongest swordsman. Mihawk is the final boss. When they fight again, it will be the greatest sword fight in anime history. Are you ready?",
+    tags: ["One Piece"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Zoro vs Mihawk",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "anime-in-kenya-growing",
+    title: "Anime In Kenya Is Growing FAST - And We Are Proud!",
+    intro: "From Nairobi to Nakuru, anime fans are everywhere!",
+    body: "Anime conventions, cosplay, watch parties, TikTok - Kenya's anime community is growing every day. We are not alone anymore. We are Anime World Kenya! Tag a Kenyan anime fan in the comments!",
+    tags: ["Kenya", "Community"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Anime in Kenya",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
 
 export function getPost(slug: string) {
   return posts.find((p) => p.slug === slug);
