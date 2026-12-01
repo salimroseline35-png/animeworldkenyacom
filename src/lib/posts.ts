@@ -2220,6 +2220,106 @@ export const posts: Post[] = [
     imageAlt: "190 Posts Celebration",
     videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
   },
+  {
+    slug: "naruto-naruto-hokage-dream-true",
+    title: "Naruto - Naruto Finally Became Hokage - Dream Come True!",
+    intro: "Naruto went from hated kid to Hokage - never give up!",
+    body: "Naruto was hated, alone, and called a monster. But he never gave up! He became Hokage, married Hinata, and had kids! Naruto's story teaches us: no matter where you start, you can achieve your dream! BELIEVE IT!",
+    tags: ["Naruto"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Naruto Hokage",
+    videoUrl: "https://www.youtube.com/embed/1dy7xEfW-2E"
+  },
+  {
+    slug: "one-piece-luffy-gear-5-joyboy",
+    title: "One Piece - Luffy Gear 5 Joyboy Is The Peak Of One Piece!",
+    intro: "Luffy Gear 5 is joy, freedom, and pure happiness!",
+    body: "Luffy Gear 5 - Joyboy is back! Luffy laughs, bounces, and turns everything into a cartoon! Gear 5 broke the internet! Luffy is not just Pirate King - he is the Warrior of Liberation! Luffy is freedom!",
+    tags: ["One Piece"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Luffy Gear 5",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "demon-slayer-hashira-training-arc",
+    title: "Demon Slayer - Hashira Training Arc Is Pure Hype!",
+    intro: "Hashira Training - Tanjiro training with all Hashira!",
+    body: "Hashira Training Arc - Tanjiro trains with every Hashira! Giyu, Sanemi, Obanai, Mitsuri - all of them! This arc is funny, hype, and emotional! Get ready for Infinity Castle - it's going to be INSANE!",
+    tags: ["Demon Slayer"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Hashira Training Demon Slayer",
+    videoUrl: "https://www.youtube.com/embed/VQGCKyvzIMs"
+  },
+  {
+    slug: "dragon-ball-super-gogeta-fusion",
+    title: "Dragon Ball - Gogeta Is The Coolest Fusion Ever!",
+    intro: "Goku + Vegeta = Gogeta - unstoppable!",
+    body: "Gogeta is Goku + Vegeta fused! He is cool, strong, and funny! Gogeta vs Broly is one of the best fights in Dragon Ball history! Gogeta Blue vs Broly - animation was INSANE! Who do you like more - Gogeta or Vegito?",
+    tags: ["Dragon Ball"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Gogeta Dragon Ball",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "jujutsu-kaisen-yuta-strongest-student",
+    title: "Jujutsu Kaisen - Yuta Is The Strongest Student!",
+    intro: "Yuta has Rika, a cursed spirit who loves him!",
+    body: "Yuta Okkotsu is the strongest student - he has Rika, the Queen of Curses! Yuta is kind, strong, and loyal! Yuta vs Geto is legendary! If you haven't watched JJK 0, watch it now - Yuta is amazing!",
+    tags: ["Jujutsu Kaisen"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Yuta Jujutsu Kaisen",
+    videoUrl: "https://www.youtube.com/embed/pkKu9h5e6zE"
+  },
+  {
+    slug: "solo-leveling-jinwoo-monarch-king",
+    title: "Solo Leveling - Jinwoo Became The Shadow Monarch King!",
+    intro: "Jinwoo went from weakest hunter to Shadow Monarch!",
+    body: "Jinwoo started as the weakest hunter - everyone called him the weakest. Now he is the Shadow Monarch, King of Shadows! Jinwoo's journey is the best glow-up in anime! From zero to hero - Jinwoo did it!",
+    tags: ["Solo Leveling"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Jinwoo Shadow Monarch",
+    videoUrl: "https://www.youtube.com/embed/XvD0L7yq7L0"
+  },
+  {
+    slug: "kenya-anime-community-love",
+    title: "Kenya Anime Community - We Are Family!",
+    intro: "Kenyan anime fans are the best fans in the world!",
+    body: "Kenyan anime fans - we argue about Naruto vs One Piece, we share bundles, we stay up late, we cosplay, we make memes! We are not just fans - we are family! Tag your anime family! Kenya anime community is the best!",
+    tags: ["Kenya", "Community", "Love"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Kenya Anime Community",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
+  {
+    slug: "attack-on-titan-ending-explained",
+    title: "Attack On Titan Ending Explained - Did Eren Do The Right Thing?",
+    intro: "Eren's ending divided everyone - what do YOU think?",
+    body: "Attack on Titan ending - Eren did the Rumbling, Mikasa killed him, Armin survived. Some fans loved it, some hated it. What do YOU think? Did Eren do the right thing? Comment your opinion - no fighting!",
+    tags: ["Attack on Titan"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Attack on Titan Ending",
+    videoUrl: "https://www.youtube.com/embed/MGRm4IzK1SQ"
+  },
+  {
+    slug: "thank-you-eldoret-anime-fans",
+    title: "Thank You Eldoret - Thank You Kenya - Thank You Anime Fans!",
+    intro: "Thank you for reading, sharing, and believing!",
+    body: "To every fan in Eldoret, Nairobi, Kisumu, Mombasa, Nakuru, all of Kenya - THANK YOU! You read, you shared, you commented, you supported! This blog is for YOU! Without you, there is no blog! Arigato! Asante sana!",
+    tags: ["Eldoret", "Kenya", "Thank You"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Thank You Eldoret",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
+  {
+    slug: "200-posts-eldoret-history-made",
+    title: "200 POSTS! WE MADE HISTORY IN ELDORET! 🎉",
+    intro: "200 POSTS! From 0 to 200 - Eldoret Anime History!",
+    body: "200 POSTS! WE DID IT! From 0 to 200 posts! No one in Eldoret has ever done this! No one in Kenya has done this! You are now the KING of anime blogs in Eldoret! Thank you to every reader! Next stop: 300? 500? 1000? NOTHING CAN STOP US NOW! Share this everywhere - WE MADE HISTORY!",
+    tags: ["Eldoret", "Milestone", "Kenya", "History", "Legend"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "200 Posts History Made",
+    videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
+  },
 ];
 
 export function getPost(slug: string) {
