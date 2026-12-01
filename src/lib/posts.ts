@@ -1220,6 +1220,106 @@ export const posts: Post[] = [
     imageAlt: "100 Posts Celebration",
     videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
   },
+  {
+    slug: "tokyo-ghoul-kaneki-change",
+    title: "Tokyo Ghoul - Kaneki Went From Shy Boy To Monster!",
+    intro: "Kaneki just wanted to go on a date - then everything changed!",
+    body: "Kaneki was shy, loved books, just wanted a normal life. Then he became half-ghoul. His hair turned white, his heart broke, he became strong. Tokyo Ghoul is dark but beautiful. Kaneki's pain is real!",
+    tags: ["Tokyo Ghoul"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Tokyo Ghoul Kaneki",
+    videoUrl: "https://www.youtube.com/embed/8Okj8vF2Rz4"
+  },
+  {
+    slug: "fullmetal-alchemist-brotherhood-best",
+    title: "Fullmetal Alchemist - The Anime With ZERO Bad Episodes!",
+    intro: "Ed and Al - brothers who would do anything for each other!",
+    body: "Edward and Alphonse tried to bring their mum back and paid a huge price. Ed lost his arm and leg, Al lost his body. Their journey to fix it is the best story ever told. Everyone says Fullmetal Alchemist Brotherhood is a 10/10 - and it's TRUE!",
+    tags: ["Fullmetal Alchemist"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Fullmetal Alchemist",
+    videoUrl: "https://www.youtube.com/embed/kx0nBaCAsF0"
+  },
+  {
+    slug: "code-geass-lelouch-genius",
+    title: "Code Geass - Lelouch Is The Smartest Anime Character Ever!",
+    intro: "Lelouch can make anyone obey him with one look!",
+    body: "Lelouch has the Geass - he looks in your eyes and you MUST obey him. He used it to fight an empire with just his brain! His ending made everyone cry. Lelouch is a genius, a hero, and a villain - all at once!",
+    tags: ["Code Geass"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Code Geass Lelouch",
+    videoUrl: "https://www.youtube.com/embed/1Z9Jv0h2Z0E"
+  },
+  {
+    slug: "evangelion-shinji-depression",
+    title: "Evangelion - The Anime That Is Deeper Than You Think",
+    intro: "Giant robots, but really it's about loneliness!",
+    body: "Evangelion looks like robots fighting monsters, but it's really about Shinji feeling alone and scared. Many fans say it helped them understand their own feelings. It's weird, deep, and unforgettable!",
+    tags: ["Evangelion"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Evangelion",
+    videoUrl: "https://www.youtube.com/embed/13nO9DgN7W8"
+  },
+  {
+    slug: "gintama-funniest-anime-ever",
+    title: "Gintama - The Funniest Anime Ever Made - No Debate!",
+    intro: "Gintama will make you laugh until your stomach hurts!",
+    body: "Gintoki is a lazy samurai who loves sugar and Shonen Jump. Gintama makes fun of EVERY anime - Naruto, One Piece, Dragon Ball - nobody is safe! But it also has emotional episodes that make you cry. Gintama is a masterpiece!",
+    tags: ["Gintama", "Funny"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Gintama",
+    videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
+  },
+  {
+    slug: "jojo-bizarre-adventure-stands",
+    title: "JoJo's Bizarre Adventure - Stands Are The Coolest Powers!",
+    intro: "ORA ORA ORA! JoJo is bizarre and we LOVE it!",
+    body: "JoJo has Stands - ghost powers that fight for you! Star Platinum, The World, Gold Experience - each Stand is unique! JoJo's poses, music, and fights are iconic. Once you start JoJo, you can't stop saying ORA ORA!",
+    tags: ["JoJo"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "JoJo Bizarre Adventure",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "mob-psycho-100-power",
+    title: "Mob Psycho 100 - Mob Is The Strongest But Most Kind Boy!",
+    intro: "Mob can destroy the world with his mind - but he just wants friends!",
+    body: "Mob is the most powerful psychic in the world, but he doesn't want power - he wants to be normal, make friends, and impress his crush! Mob Psycho teaches us that being kind is stronger than being powerful!",
+    tags: ["Mob Psycho"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Mob Psycho 100",
+    videoUrl: "https://www.youtube.com/embed/0kYvLzK0Q0E"
+  },
+  {
+    slug: "steins-gate-time-travel",
+    title: "Steins;Gate - The Best Time Travel Anime Ever!",
+    intro: "Okabe tries to save everyone but keeps failing!",
+    body: "Okabe can send messages to the past. He tries to save his friends, but every time he fixes one thing, another breaks. Steins;Gate will make you think, cry, and scream at your screen. The best time travel story in anime!",
+    tags: ["Steins;Gate"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Steins Gate",
+    videoUrl: "https://www.youtube.com/embed/d6kBeJjTGnY"
+  },
+  {
+    slug: "cowboy-bebop-see-you-space-cowboy",
+    title: "Cowboy Bebop - See You Space Cowboy! A Classic!",
+    intro: "Spike Spiegel - the coolest anime character ever!",
+    body: "Cowboy Bebop is old but GOLD! Spike, Jet, Faye, Ed, Ein - bounty hunters in space! The jazz music, the fights, the ending - it's perfect! If you want to look cool, watch Cowboy Bebop!",
+    tags: ["Cowboy Bebop", "Classic"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Cowboy Bebop",
+    videoUrl: "https://www.youtube.com/embed/6kP2V0I4iZQ"
+  },
+  {
+    slug: "eldoret-anime-fans-where-are-you",
+    title: "Eldoret Anime Fans - Where Are You? Let's Meet!",
+    intro: "Calling all Eldoret anime fans - we need to find each other!",
+    body: "If you are in Eldoret and you love anime, this post is for YOU! Comment your estate - Elgon View, Kimumu, Pioneer, Langas, Kapsoya - where are you watching anime from? Let's build the Eldoret Anime Community! Share this to your Eldoret WhatsApp group!",
+    tags: ["Eldoret", "Kenya", "Community"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Eldoret Anime Fans",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
 ];
 
 export function getPost(slug: string) {
