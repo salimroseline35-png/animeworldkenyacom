@@ -12,7 +12,17 @@ export interface Post {
 }
 
 export const posts: Post[] = [
-      {
+    {
+    slug: "dragon-ball-goku-vs-jiren-ultra-instinct",
+    title: "Dragon Ball Super - Goku vs Jiren Is The Best Fight Ever!",
+    intro: "Goku vs Jiren in Tournament of Power - Ultra Instinct was born!",
+    body: "Goku vs Jiren is the best fight in Dragon Ball history! Jiren was too strong - he beat Goku Blue, Vegeta Blue, everyone! Then Goku fell into the Spirit Bomb and woke up with ULTRA INSTINCT! Silver hair, silver eyes, dodging without thinking! Goku vs Jiren broke the internet, broke Crunchyroll, broke YouTube! Everyone in Kenya was watching! Jiren pushed Goku to his limit, and Goku pushed Jiren to his limit! This fight is why Dragon Ball is the GOAT!",
+    tags: ["Dragon Ball Super", "Goku"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Goku vs Jiren Ultra Instinct",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
     slug: "strongest-anime-characters-kenya",
     title: "Top 10 Strongest Anime Characters Of All Time",
     intro: "Goku vs Saitama vs Naruto - who REALLY wins? Kenyans are fighting over this.",
