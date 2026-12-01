@@ -1020,6 +1020,106 @@ export const posts: Post[] = [
     imageAlt: "Anime vs Cartoons",
     videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
   },
+  {
+    slug: "solo-leveling-season-2-jinwoo-army",
+    title: "Solo Leveling Season 2 - Jinwoo's Shadow Army Is Unstoppable!",
+    intro: "Jinwoo now has an army of shadows - who can stop him?",
+    body: "In Season 2, Jinwoo is not alone anymore. He has Igris, Beru, Tusk - an army of shadows that obey him! The Jeju Island arc is the most hyped fight ever! Jinwoo went from weakest to king!",
+    tags: ["Solo Leveling"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Solo Leveling Jinwoo Shadow Army",
+    videoUrl: "https://www.youtube.com/embed/XvD0L7yq7L0"
+  },
+  {
+    slug: "jujutsu-kaisen-gojo-sealed",
+    title: "Jujutsu Kaisen - Why Everyone Cried When Gojo Was Sealed",
+    intro: "Gojo is the strongest - so how did they seal him?",
+    body: "Gojo Satoru is the strongest sorcerer. No one can touch him. But Geto tricked him with the Prison Realm. When Gojo got sealed, the whole anime world went silent. Gojo is coming back - believe it!",
+    tags: ["Jujutsu Kaisen"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Gojo Sealed",
+    videoUrl: "https://www.youtube.com/embed/pkKu9h5e6zE"
+  },
+  {
+    slug: "naruto-sasuke-rivalry",
+    title: "Naruto vs Sasuke - The Greatest Rivalry In Anime History!",
+    intro: "Best friends. Brothers. Rivals. Naruto and Sasuke!",
+    body: "Naruto and Sasuke fought as kids, fought as teens, fought as adults. But they never stopped caring about each other. Their final fight at the Valley of the End is legendary. Naruto never gave up on Sasuke - that's true brotherhood!",
+    tags: ["Naruto"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Naruto vs Sasuke",
+    videoUrl: "https://www.youtube.com/embed/1dy7xEfW-2E"
+  },
+  {
+    slug: "demon-slayer-muzan-final-battle",
+    title: "Demon Slayer - Muzan Is The Most Evil Villain Ever!",
+    intro: "Muzan killed Tanjiro's family - now it's payback time!",
+    body: "Muzan Kibutsuji is cold, cruel, and has no heart. He killed Tanjiro's family and turned Nezuko into a demon. But Tanjiro never became like him. Tanjiro stayed kind even while fighting evil - that's why we love him!",
+    tags: ["Demon Slayer"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Muzan Demon Slayer",
+    videoUrl: "https://www.youtube.com/embed/VQGCKyvzIMs"
+  },
+  {
+    slug: "attack-on-titan-eren-yeager-truth",
+    title: "Attack On Titan - Was Eren Right Or Wrong? Kenyans Debate!",
+    intro: "Eren did the Rumbling - was he a hero or a villain?",
+    body: "Eren Yeager started as a boy who wanted freedom. He ended as the man who destroyed the world to save his friends. Some say he was right, some say he was wrong. What do YOU think? Comment below - let's debate!",
+    tags: ["Attack on Titan"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Eren Yeager",
+    videoUrl: "https://www.youtube.com/embed/MGRm4IzK1SQ"
+  },
+  {
+    slug: "my-hero-academia-deku-all-might",
+    title: "My Hero Academia - Deku Went From Quirkless To Number 1!",
+    intro: "Deku had no power, but All Might chose HIM!",
+    body: "Deku was born quirkless, bullied, told he could never be a hero. But All Might saw his heart and gave him One For All! Deku proved that a hero is not born - a hero is made! If Deku can do it, you can do it!",
+    tags: ["My Hero Academia"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Deku My Hero Academia",
+    videoUrl: "https://www.youtube.com/embed/DkFJEuE5Q1U"
+  },
+  {
+    slug: "one-piece-zoro-loyalty",
+    title: "One Piece - Zoro Would Die For Luffy Without Thinking!",
+    intro: "Nothing... happened. Zoro took all of Luffy's pain!",
+    body: "Zoro took all of Luffy's pain and suffering at Thriller Bark and said 'Nothing happened'. That is loyalty! Zoro wants to be the world's strongest swordsman, but he will always protect his captain first. Zoro is the GOAT!",
+    tags: ["One Piece"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Zoro Loyalty",
+    videoUrl: "https://www.youtube.com/embed/6tRzZkXh0E0"
+  },
+  {
+    slug: "anime-moms-strongest",
+    title: "Anime Moms Are The Strongest Characters - Don't Argue!",
+    intro: "Don't mess with an anime mum - she will destroy you!",
+    body: "Anime mums are built different! From Naruto's mum Kushina, to Goku's mum Gine, to Eren's mum Carla - they love with their whole heart and fight for their kids. Shout out to all Kenyan mums who let us watch anime!",
+    tags: ["Anime Facts", "Funny"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Anime Moms",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
+  {
+    slug: "best-anime-openings-ever",
+    title: "Best Anime Openings Ever - You Know All The Words!",
+    intro: "Unravel, Blue Bird, Cruel Angel - you sang them all!",
+    body: "1. Unravel - Tokyo Ghoul 2. Blue Bird - Naruto 3. Cruel Angel's Thesis - Evangelion 4. Gurenge - Demon Slayer 5. Kaikai Kitan - Jujutsu Kaisen. Be honest - you sang these in the shower! Which opening is YOUR number 1?",
+    tags: ["Music", "Top 10"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Best Anime Openings",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
+  {
+    slug: "why-anime-fans-kenya-best",
+    title: "Why Kenyan Anime Fans Are The Best In The World!",
+    intro: "Kenyan anime fans are different - we are loud, loyal and funny!",
+    body: "Kenyan anime fans watch on small phones with bad network but still love anime more than anyone! We make TikToks, we cosplay, we debate Gojo vs Sukuna in class, we stay up till 3am watching One Piece! If you're Kenyan and you love anime, you are family! Share this to your anime group!",
+    tags: ["Kenya", "Community"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Kenyan Anime Fans",
+    videoUrl: "https://www.youtube.com/embed/5T1Z1o3L2Z0"
+  },
 ];
 
 export function getPost(slug: string) {
