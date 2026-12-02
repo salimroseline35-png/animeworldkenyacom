@@ -2730,6 +2730,106 @@ export const posts: Post[] = [
     imageAlt: "Why Bleach Is Best",
     videoUrl: "https://www.youtube.com/embed/YvGSK8mI0YQ"
   },
+  {
+    slug: "bleach-gin-ichimaru-tragic-hero",
+    title: "Bleach - Gin Ichimaru, The Villain Who Was Actually A Hero",
+    intro: "He smiled like a snake, but he was protecting Rangiku all along!",
+    body: "Gin followed Aizen for 100 years just to kill him and avenge Rangiku. He almost did it! He took the Hogyoku from Aizen. But Aizen survived. Gin died in Rangiku's arms. The most tragic character in Bleach. He was never evil!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Gin Ichimaru",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
+  {
+    slug: "bleach-kisuke-urahara-smartest",
+    title: "Bleach - Kisuke Urahara Is Smarter Than Aizen, Here Is Why",
+    intro: "The shopkeeper who invented everything!",
+    body: "Urahara created the Hogyoku, created the method to get Bankai in 3 days, and outsmarted Aizen at the end. He wears a hat and acts silly, but he is the smartest Shinigami ever. Even Aizen said Urahara is the only one who could beat him!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Kisuke Urahara",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
+  {
+    slug: "bleach-yoruichi-fastest",
+    title: "Bleach - Yoruichi, The Fastest Character In All Of Bleach",
+    intro: "The Goddess of Flash - No one can catch her!",
+    body: "Yoruichi is the former captain of Squad 2 and the fastest Shinigami ever. She taught Ichigo and Byakuya how to use Flash Step. She can turn into a cat! In Thousand Year Blood War, she fought Yhwach's guards alone. Yoruichi is speed itself!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Yoruichi Bleach",
+    videoUrl: "https://www.youtube.com/embed/MGRm4IzK1SQ"
+  },
+  {
+    slug: "bleach-ichigo-vs-kenpachi-first-fight",
+    title: "Bleach - Ichigo vs Kenpachi, The Fight Where Ichigo Almost Died",
+    intro: "Ichigo could not even cut Kenpachi's skin!",
+    body: "Kenpachi was so strong that Ichigo's sword could not cut him. Ichigo had to learn to talk to Zangetsu and use his full power. This fight taught Ichigo that power comes from the heart, not just the sword. The first time we saw Ichigo's true power!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Ichigo vs Kenpachi",
+    videoUrl: "https://www.youtube.com/embed/ATJYac_dORw"
+  },
+  {
+    slug: "bleach-isshin-kurosaki-secret",
+    title: "Bleach - Ichigo's Dad Is A Former Captain, The Biggest Plot Twist!",
+    intro: "Isshin was goofy and silly, but he was hiding a huge secret!",
+    body: "Isshin Kurosaki was actually Captain Isshin Shiba of Squad 10! He gave up his powers to save Masaki, Ichigo's mom, from a Hollow. That is why Ichigo is so strong - his dad was a captain and his mom was a Quincy! Best dad in Bleach!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Isshin Kurosaki",
+    videoUrl: "https://www.youtube.com/embed/D5fLx2v8yTU"
+  },
+  {
+    slug: "bleach-mayuri-kurotsuchi-crazy",
+    title: "Bleach - Mayuri Kurotsuchi Is The Craziest Captain Ever",
+    intro: "He experiments on his own people! But he always saves Soul Society!",
+    body: "Mayuri is creepy, crazy, and a genius scientist. He turned his own Bankai into a baby, created drugs that slow time, and beat the Sternritter with science. Everyone is scared of him, but without Mayuri, Soul Society would have lost the war!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Mayuri Kurotsuchi",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "bleach-soul-society-arc-best-arc",
+    title: "Bleach - Soul Society Arc Is The Best Arc In Anime History",
+    intro: "Ichigo invades Soul Society to save Rukia - Pure cinema!",
+    body: "Soul Society arc has everything: Ichigo vs Kenpachi, Ichigo vs Byakuya, Aizen's betrayal, Rukia's execution. It is perfect from start to finish. If you have not watched Bleach, watch Soul Society arc first - you will be hooked forever!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Soul Society Arc",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "bleach-kon-funniest-character",
+    title: "Bleach - Kon Is The Funniest Character In Bleach, Change My Mind",
+    intro: "A stuffed lion who loves big boobs and causes chaos!",
+    body: "Kon is a Mod Soul inside a lion plushie. He is perverted, funny, and always gets beaten up by Rukia. But when Ichigo is in danger, Kon fights in Ichigo's body to protect him. Kon is the comic relief we all need!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Kon Bleach",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "bleach-zangetsu-real-identity",
+    title: "Bleach - Zangetsu's Real Identity Will Shock You",
+    intro: "Old Man Zangetsu was NOT Ichigo's real Zanpakuto!",
+    body: "Spoiler! Old Man Zangetsu was actually Yhwach, the Quincy King, inside Ichigo. He was holding back Ichigo's true Hollow power to protect him. The real Zangetsu is the white Hollow Ichigo! This twist broke every Bleach fan's brain!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Zangetsu Bleach",
+    videoUrl: "https://www.youtube.com/embed/1dyV3pOQ5y0"
+  },
+  {
+    slug: "bleach-ichigo-vs-yhwach-final-battle",
+    title: "Bleach - Ichigo vs Yhwach, The Final Battle Explained",
+    intro: "Yhwach could see the future, so how did Ichigo beat him?",
+    body: "Yhwach used The Almighty to change the future and break Ichigo's sword. But Aizen used Kyoka Suigetsu to trick Yhwach, Uryu used the Still Silver arrow, and Ichigo cut him with his new Zangetsu. It took 3 heroes to beat the Quincy King! Epic ending!",
+    tags: ["Bleach", "Top 10"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Ichigo vs Yhwach",
+    videoUrl: "https://www.youtube.com/embed/YvGSK8mI0YQ"
+  },
 ];
 
 export function getPost(slug: string) {
