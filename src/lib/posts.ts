@@ -2530,6 +2530,106 @@ export const posts: Post[] = [
     imageAlt: "Anime vs Cartoons",
     videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
   },
+  {
+    slug: "bleach-ichigo-vs-aizen-final",
+    title: "Bleach - Ichigo vs Aizen, The Fight That Changed Everything",
+    intro: "Aizen planned everything for 100 years, but Ichigo ended it in one slash!",
+    body: "Aizen was the smartest villain ever. He planned Ichigo's whole life. But Ichigo trained in Dangai, learned Final Getsuga Tensho, and became stronger than any Shinigami. One Mugetsu and Aizen was done. The best plot twist in Bleach!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Ichigo vs Aizen",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
+  {
+    slug: "bleach-ichigo-bankai-explained",
+    title: "Bleach - Ichigo's Bankai Explained, Why It Is So Different",
+    intro: "Everyone has a huge Bankai, but Ichigo has a small black sword. Why?",
+    body: "Ichigo's Bankai Tensa Zangetsu is small because all his power is compressed into speed. While other captains have giant Bankai, Ichigo becomes super fast. That is why he could beat Byakuya. Small sword, crazy speed!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Ichigo Bankai",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
+  {
+    slug: "bleach-kenpachi-strongest-captain",
+    title: "Bleach - Kenpachi Zaraki Is The Most Terrifying Captain Ever",
+    intro: "He wears an eyepatch to make himself WEAKER!",
+    body: "Kenpachi is so strong he has to wear an eyepatch that eats his spiritual pressure, just to enjoy a fight. He loves fighting so much he smiles when he is bleeding. When he removes the eyepatch, it is over. Kenpachi is a monster!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Kenpachi Zaraki",
+    videoUrl: "https://www.youtube.com/embed/MGRm4IzK1SQ"
+  },
+  {
+    slug: "bleach-byakuya-vs-ichigo",
+    title: "Bleach - Byakuya vs Ichigo, The Fight That Made Ichigo A Legend",
+    intro: "Byakuya said Rukia must die. Ichigo said NO!",
+    body: "Byakuya is the noble captain with Senbonzakura - a thousand cherry blossom blades. Ichigo was just a kid with a big sword. But Ichigo's determination to save Rukia made him unlock Bankai in 3 days. This fight is why we love Bleach!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Byakuya vs Ichigo",
+    videoUrl: "https://www.youtube.com/embed/ATJYac_dORw"
+  },
+  {
+    slug: "bleach-rukia-best-character",
+    title: "Bleach - Why Rukia Is The Real Main Character",
+    intro: "Without Rukia, there is NO Bleach!",
+    body: "Rukia gave Ichigo his powers, saved his family, and started the whole story. She is kind, brave, and funny. She went to prison to save Ichigo. Rukia is not just a side character, she is the heart of Bleach!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Rukia Kuchiki",
+    videoUrl: "https://www.youtube.com/embed/D5fLx2v8yTU"
+  },
+  {
+    slug: "bleach-ulquiorra-vs-ichigo",
+    title: "Bleach - Ulquiorra vs Ichigo, The Darkest Fight In Bleach",
+    intro: "Ulquiorra killed Ichigo, then Ichigo became a Hollow monster!",
+    body: "Ulquiorra is the 4th Espada, cold and emotionless. He stabbed Ichigo in the chest. Then Ichigo transformed into Vasto Lorde and destroyed Ulquiorra. Ulquiorra finally understood what a heart is before he died. The saddest fight in Bleach!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Ulquiorra vs Ichigo",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "bleach-thousand-year-blood-war",
+    title: "Bleach Thousand Year Blood War - Yhwach Is Scarier Than Aizen",
+    intro: "The Quincy King came back after 1000 years for revenge!",
+    body: "Yhwach is the father of all Quincies. He can see the future and change it. He stole Yamamoto's Bankai and killed him. Thousand Year Blood War is Bleach at its best - darker, bloodier, and more epic than ever!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Yhwach Bleach",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "bleach-yamamoto-strongest-shinigami",
+    title: "Bleach - Yamamoto Is The Strongest Shinigami Ever, No Debate",
+    intro: "His Bankai is 15 MILLION degrees - hotter than the sun!",
+    body: "Yamamoto's Bankai Zanka no Tachi can burn everything to ash. He founded the Gotei 13 and trained Shunsui and Ukitake. Even Aizen was afraid to fight him 1v1. Yamamoto is the GOAT of Soul Society!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Yamamoto Bleach",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "bleach-toshiro-hitsugaya-prodigy",
+    title: "Bleach - Toshiro Hitsugaya, The Youngest Captain Ever",
+    intro: "He became a captain at 10 years old! A true prodigy!",
+    body: "Toshiro is short but his ice Bankai Daiguren Hyorinmaru is one of the strongest. He fought Aizen, Harribel, and Gerard. Everyone underestimates him because he looks young, but he is a genius. Toshiro is every Kenyan fan's favourite captain!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Toshiro Hitsugaya",
+    videoUrl: "https://www.youtube.com/embed/1dyV3pOQ5y0"
+  },
+  {
+    slug: "bleach-top-5-bankai-ranked",
+    title: "Bleach - Top 5 Bankai Ranked, Who Has The Strongest Bankai?",
+    intro: "Ichigo, Yamamoto, Kenpachi, Byakuya, Toshiro - Who is #1?",
+    body: "5. Byakuya - Senbonzakura Kageyoshi. 4. Toshiro - Adult Hitsugaya. 3. Kenpachi - Nozarashi. 2. Ichigo - Tensa Zangetsu. 1. Yamamoto - Zanka no Tachi. Who is your #1 Bankai? Comment below!",
+    tags: ["Bleach", "Top 5"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Top 5 Bankai Bleach",
+    videoUrl: "https://www.youtube.com/embed/YvGSK8mI0YQ"
+  },
 ];
 
 export function getPost(slug: string) {
