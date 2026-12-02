@@ -2630,6 +2630,106 @@ export const posts: Post[] = [
     imageAlt: "Top 5 Bankai Bleach",
     videoUrl: "https://www.youtube.com/embed/YvGSK8mI0YQ"
   },
+  {
+    slug: "bleach-ichigo-hollow-form",
+    title: "Bleach - Ichigo's Hollow Form Is The Scariest Power In Bleach",
+    intro: "When Ichigo's mask appears, his enemies start running!",
+    body: "Ichigo is not just a Shinigami, he is also a Hollow, Quincy, and Fullbringer! His Hollow mask gives him insane power. When he fought Grimmjow with the mask, he was unstoppable. Ichigo is 4 races in 1 body - no one else can do that!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Ichigo Hollow Form",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
+  {
+    slug: "bleach-grimmjow-best-espada",
+    title: "Bleach - Grimmjow Is The Best Espada, No One Can Change My Mind",
+    intro: "He is rude, wild, and loves to fight. Fans love him!",
+    body: "Grimmjow is the 6th Espada, a blue-haired panther. He fought Ichigo 3 times and never gave up. He hates losing. Even after Aizen fell, Grimmjow came back in Thousand Year Blood War to help Ichigo. Grimmjow is a real one!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Grimmjow Bleach",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
+  {
+    slug: "bleach-orihime-underrated",
+    title: "Bleach - Orihime Is WAY More Powerful Than People Think",
+    intro: "She can reject reality itself! That is god-level power!",
+    body: "People laugh at Orihime and say she only says Kurosaki-kun. But her power Shun Shun Rikka can reject any event - heal any wound, block any attack. She can even reject death! Aizen himself said her power is god-like. Orihime is OP!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Orihime Inoue",
+    videoUrl: "https://www.youtube.com/embed/MGRm4IzK1SQ"
+  },
+  {
+    slug: "bleach-shunsui-new-captain-commander",
+    title: "Bleach - Shunsui Kyoraku, The Laziest Captain Became The Boss",
+    intro: "He sleeps all day, drinks sake, but he is a genius!",
+    body: "Shunsui looks lazy and always wears a pink kimono, but his Bankai Katen Kyokotsu Karamatsu Shinju is one of the most terrifying Bankai ever - it forces you to play a death game. After Yamamoto died, Shunsui became Head Captain. Never judge a book by its cover!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Shunsui Kyoraku",
+    videoUrl: "https://www.youtube.com/embed/ATJYac_dORw"
+  },
+  {
+    slug: "bleach-uryu-ishida-quincy",
+    title: "Bleach - Uryu Ishida, The Last Quincy Who Betrayed Everyone",
+    intro: "Uryu joined Yhwach, but was it betrayal or a plan?",
+    body: "Uryu is Ichigo's rival and best friend. He is a Quincy, the enemy of Shinigami. In Thousand Year Blood War, he joined Yhwach to spy on him from inside. Uryu sacrificed his reputation to save his friends. True loyalty!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Uryu Ishida",
+    videoUrl: "https://www.youtube.com/embed/D5fLx2v8yTU"
+  },
+  {
+    slug: "bleach-renji-vs-byakuya",
+    title: "Bleach - Renji vs Byakuya, Renji's Most Emotional Fight",
+    intro: "Renji fought his own captain to save Rukia!",
+    body: "Renji loved Rukia since they were kids in Rukongai. When Byakuya wanted to let Rukia die, Renji stood up to him. He lost, but his courage inspired Ichigo. Later Renji unlocked his true Bankai Soo Zabimaru and became a beast!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Renji vs Byakuya",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "bleach-sosuke-aizen-smartest-villain",
+    title: "Bleach - Aizen Is The Smartest Anime Villain Ever, Here Is Proof",
+    intro: "Since when were you under the impression I was not using Kyoka Suigetsu?",
+    body: "Aizen planned everything: Ichigo's birth, Rukia's execution, the Hogyoku, even his own defeat. His Shikai can control all 5 senses. He tricked the whole Soul Society. Even in prison, he was still planning. Aizen is the GOAT villain!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Aizen Bleach",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "bleach-chad-sado-strong",
+    title: "Bleach - Chad Is The Most Loyal Friend In All Anime",
+    intro: "Chad never leaves Ichigo. Ever!",
+    body: "Chad is quiet, huge, and super strong. His Fullbring arms - Brazo Derecha de Gigante and Brazo Izquierda del Diablo - can punch through anything. He fought for Ichigo in Soul Society, Hueco Mundo, and everywhere. Chad is the best friend anyone can have!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Chad Sado",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "bleach-espada-ranked",
+    title: "Bleach - All 10 Espada Ranked From Weakest To Strongest",
+    intro: "Starrk, Barragan, Harribel, Ulquiorra - Who is the strongest?",
+    body: "10. Yammy 9. Aaroniero 8. Szayelaporro 7. Zommari 6. Grimmjow 5. Nnoitra 4. Ulquiorra 3. Harribel 2. Barragan 1. Starrk. But Ulquiorra has Segunda Etapa - so is he actually #1? Fans fight about this every day! Who is your #1 Espada?",
+    tags: ["Bleach", "Top 10"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Espada Ranked",
+    videoUrl: "https://www.youtube.com/embed/1dyV3pOQ5y0"
+  },
+  {
+    slug: "bleach-why-bleach-best-anime",
+    title: "Bleach - Why Bleach Is Better Than Naruto And One Piece",
+    intro: "Bleach has the best fights, best music, and best villains!",
+    body: "Bleach has the coolest swords, the best openings, and the most stylish characters. Ichigo's drip, Kenpachi's aura, Aizen's brain - no other anime has this style. If you have not watched Bleach yet, start today! You are missing out!",
+    tags: ["Bleach", "Kenya"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Why Bleach Is Best",
+    videoUrl: "https://www.youtube.com/embed/YvGSK8mI0YQ"
+  },
 ];
 
 export function getPost(slug: string) {
