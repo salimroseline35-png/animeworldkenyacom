@@ -2430,6 +2430,106 @@ export const posts: Post[] = [
     imageAlt: "Jiren Dragon Ball Super",
     videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
   },
+  {
+    slug: "one-piece-gear-5-luffy-joyboy",
+    title: "One Piece Gear 5 - Why Luffy's Awakening Broke The Internet",
+    intro: "Luffy turned into a cartoon god and the whole world stopped!",
+    body: "Gear 5 is not just a power-up, it's freedom. Luffy can turn anything into rubber, laugh while fighting Kaido, and become Joy Boy. When Episode 1071 dropped, servers crashed in Kenya and everywhere. This is the greatest transformation in anime history!",
+    tags: ["One Piece"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Luffy Gear 5",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "naruto-itachi-truth",
+    title: "Itachi Uchiha - The Hero Everyone Hated For The Wrong Reason",
+    intro: "He killed his clan to save the village. He was a hero all along!",
+    body: "Itachi was called a villain, but he sacrificed everything to protect Konoha and Sasuke. He lived in pain, hated by his own brother, just to keep peace. When the truth came out, every fan cried. Itachi is the most selfless shinobi ever!",
+    tags: ["Naruto"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Itachi Uchiha",
+    videoUrl: "https://www.youtube.com/embed/1dyV3pOQ5y0"
+  },
+  {
+    slug: "dragon-ball-goku-vs-jiren-rematch",
+    title: "Goku vs Jiren - Who REALLY Won The Tournament Of Power?",
+    intro: "Most people get this WRONG! Full breakdown here!",
+    body: "Goku unlocked Ultra Instinct and almost beat Jiren alone. But he ran out of energy. In the end, it took Goku, Frieza and Android 17 together to beat Jiren. So who really won? Jiren was stronger 1v1, but Goku had better friends. That is the real lesson!",
+    tags: ["Dragon Ball"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Goku vs Jiren",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "demon-slayer-muzan-final-battle",
+    title: "Demon Slayer - How Tanjiro Finally Beat Muzan",
+    intro: "The Demon King fell after 1000 years!",
+    body: "Muzan was the strongest demon ever, but Tanjiro, Nezuko, and all the Hashira never gave up. They fought all night until sunrise. Muzan was afraid of the sun, and that was his weakness. Teamwork and courage beat pure evil!",
+    tags: ["Demon Slayer"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Tanjiro vs Muzan",
+    videoUrl: "https://www.youtube.com/embed/ATJYac_dORw"
+  },
+  {
+    slug: "jujutsu-kaisen-gojo-vs-sukuna",
+    title: "Gojo vs Sukuna - The Fight That Divided All Anime Fans",
+    intro: "The Strongest Sorcerer vs The King Of Curses!",
+    body: "Gojo with Six Eyes and Infinity vs Sukuna with 10 Shadows and Malevolent Shrine. This fight broke Jujutsu Kaisen fandom. Gojo was winning, then Sukuna cut the world itself. Who do you think should have won? Comment GOJO or SUKUNA!",
+    tags: ["Jujutsu Kaisen"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Gojo vs Sukuna",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "attack-on-titan-eren-yeager-hero-villain",
+    title: "Attack On Titan - Was Eren A Hero Or A Villain?",
+    intro: "Eren destroyed 80% of the world to save his friends!",
+    body: "Eren started as a boy who wanted freedom. He ended up doing the Rumbling to protect Paradis. Some fans say he is a hero, some say villain. What do you think? Was Eren right to sacrifice the world for his friends? This is the deepest anime ending ever!",
+    tags: ["Attack on Titan"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Eren Yeager",
+    videoUrl: "https://www.youtube.com/embed/MGRm4IzK1SQ"
+  },
+  {
+    slug: "solo-leveling-jinwoo-vs-ant-king-beru",
+    title: "Solo Leveling - Jinwoo vs Ant King Beru Was Insane!",
+    intro: "Beru killed everyone, then Jinwoo said ARISE!",
+    body: "The Ant King Beru killed Cha Hae-In, Ma Dongwook, and even Min Byung-Gyu. Jinwoo was furious. He came back, beat Beru, then turned him into his shadow. Now Beru is Jinwoo's funniest and most loyal shadow. Best fight in Solo Leveling!",
+    tags: ["Solo Leveling"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Jinwoo vs Beru",
+    videoUrl: "https://www.youtube.com/embed/YvGSK8mI0YQ"
+  },
+  {
+    slug: "my-hero-academia-deku-vs-shigaraki",
+    title: "My Hero Academia - Deku vs Shigaraki Final Battle Explained",
+    intro: "One For All vs All For One - The final fight!",
+    body: "Deku gave up One For All to save Shigaraki's heart. He did not just want to beat him, he wanted to save him. That is what makes Deku a true hero. He fights with his heart, not just his fists. Plus Ultra forever!",
+    tags: ["My Hero Academia"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Deku vs Shigaraki",
+    videoUrl: "https://www.youtube.com/embed/D5fLx2v8yTU"
+  },
+  {
+    slug: "best-anime-to-watch-in-kenya-2026",
+    title: "Best Anime To Watch In Kenya Right Now - Top 10 List",
+    intro: "If you are new to anime, start with these 10!",
+    body: "1. Naruto 2. One Piece 3. Demon Slayer 4. Jujutsu Kaisen 5. Solo Leveling 6. Attack on Titan 7. Dragon Ball 8. My Hero Academia 9. Death Note 10. Vinland Saga. These are perfect for beginners in Kenya. Which one will you watch first? Save this list!",
+    tags: ["Top 10", "Kenya"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Best Anime Kenya",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
+  {
+    slug: "anime-vs-cartoons-difference",
+    title: "Anime vs Cartoons - Why Anime Is NOT For Kids Only",
+    intro: "People say anime is for kids. They are WRONG!",
+    body: "Anime has death, sacrifice, war, love, and deep lessons. Attack on Titan, Naruto, and Vinland Saga are not for kids. Anime is for everyone who loves good stories. Next time someone says anime is cartoons, show them this post!",
+    tags: ["Anime", "Kenya"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Anime vs Cartoons",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
 ];
 
 export function getPost(slug: string) {
