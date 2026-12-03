@@ -226,6 +226,31 @@ function Home() {
         </div>
       </div>
     </section>
+    <section className="px-4 py-6">
+      <h2 className="text-2xl font-extrabold mb-4">Horror Anime - Watch With Lights On</h2>
+      <div className="grid gap-6">
+        <div>
+          <h3 className="font-bold mb-2">Uzumaki</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/2ivmweJQaco" allowFullScreen></iframe>
+        </div>
+        <div>
+          <h3 className="font-bold mb-2">Tokyo Ghoul</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/vGuQeQsoRgU" allowFullScreen></iframe>
+        </div>
+        <div>
+          <h3 className="font-bold mb-2">Parasyte: The Maxim</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/2ilVWE9uw88" allowFullScreen></iframe>
+        </div>
+        <div>
+          <h3 className="font-bold mb-2">Higurashi: When They Cry</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/XCcf-VlezFg" allowFullScreen></iframe>
+        </div>
+        <div>
+          <h3 className="font-bold mb-2">Junji Ito Maniac</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/A6dZKab7mRU" allowFullScreen></iframe>
+        </div>
+      </div>
+    </section>
     
       
     </>
