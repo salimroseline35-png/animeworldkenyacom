@@ -122,4 +122,48 @@ export function getAllPosts() {
   return posts;
 }
 
+// --- ALIASES - DO NOT DELETE ---
+export function getPost(slug: string) {
+  return posts.find((p) => p.slug === slug);
+}
+
+export function getPosts() {
+  return posts;
+}
+
+export function getPostById(id: string) {
+  return posts.find((p: any) => p.id === id || p.slug === id);
+}
+
+export function getRelatedPosts(slug: string, count = 3) {
+  const post = posts.find((p) => p.slug === slug);
+  if (!post) return posts.slice(0, count);
+  return posts.filter((p) => p.slug !== slug && p.category === post.category).slice(0, count);
+}
+
+export function getPostsByCategory(category: string) {
+  return posts.filter((p) => p.category === category);
+}
+
+export function getPostsByTag(tag: string) {
+  return posts.filter((p: any) => p.tags?.includes(tag));
+}
+
+export function getCategories() {
+  return [...new Set(posts.map((p) => p.category))];
+}
+
+export function getTags() {
+  return [...new Set(posts.flatMap((p: any) => p.tags || []))];
+}
+
+export function getFeaturedPosts(count = 3) {
+  return posts.slice(0, count);
+}
+
+export function searchPosts(query: string) {
+  const q = query.toLowerCase();
+  return posts.filter((p) => p.title.toLowerCase().includes(q));
+}
+
 
