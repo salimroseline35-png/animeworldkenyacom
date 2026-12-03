@@ -180,6 +180,24 @@ function Home() {
           ))}
         </ol>
       </section>
+    <section className="px-4 py-6">
+      <h2 className="text-2xl font-extrabold mb-4">🔥 Trending Videos</h2>
+      <div className="grid gap-6">
+        <div>
+          <h3 className="font-bold mb-2">Dragon Ball Super: Beerus</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/CFgEL7ei8VE" allowFullScreen></iframe>
+        </div>
+        <div>
+          <h3 className="font-bold mb-2">Solo Leveling Season 2</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/byJ7pxxhaDY" allowFullScreen></iframe>
+        </div>
+        <div>
+          <h3 className="font-bold mb-2">Sakamoto Days Season 2</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/EwWkyHaSmkE" allowFullScreen></iframe>
+        </div>
+      </div>
+    </section>
+      
     </>
   );
 }
