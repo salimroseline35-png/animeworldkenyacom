@@ -198,63 +198,35 @@ function Home() {
       </div>
     </section>
     <section className="px-4 py-6">
-      <h2 className="text-2xl font-extrabold mb-4">⚔️ Action Anime - Must Watch</h2>
+      <h2 className="text-2xl font-extrabold mb-4">Action Anime - Must Watch</h2>
       <div className="grid gap-6">
         <div>
           <h3 className="font-bold mb-2">Attack on Titan: The Last Attack</h3>
-          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/MGRm8nR8ZxQ" allowFullScreen></iframe>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/3xNH23QkNpk" allowFullScreen></iframe>
         </div>
         <div>
           <h3 className="font-bold mb-2">My Hero Academia Final Season</h3>
-          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/6oeGq5Kz2oA" allowFullScreen></iframe>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/wQgQij8Ry4g" allowFullScreen></iframe>
         </div>
         <div>
           <h3 className="font-bold mb-2">Bleach: Thousand-Year Blood War</h3>
-          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/EowpC9s3NfA" allowFullScreen></iframe>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/g2iWIWqJ39s" allowFullScreen></iframe>
         </div>
         <div>
           <h3 className="font-bold mb-2">Fire Force Season 3</h3>
-          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/3LxRBLp1z-s" allowFullScreen></iframe>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/Mid0UPj8H6E" allowFullScreen></iframe>
         </div>
         <div>
           <h3 className="font-bold mb-2">Vinland Saga Season 2</h3>
-          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/7Y5U6i2dMpc" allowFullScreen></iframe>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/9qptlmKLVt4" allowFullScreen></iframe>
         </div>
         <div>
           <h3 className="font-bold mb-2">Black Clover: Sword of the Wizard King</h3>
-          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/1I0yX4y9fGg" allowFullScreen></iframe>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/PrgxJ1_sUcs" allowFullScreen></iframe>
         </div>
       </div>
     </section>
-    <section className="px-4 py-6">
-      <h2 className="text-2xl font-extrabold mb-4">👻 Horror Anime - Watch At Your Own Risk</h2>
-      <div className="grid gap-6">
-        <div>
-          <h3 className="font-bold mb-2">Uzumaki: Spiral Into Horror</h3>
-          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/1HhK8i1e9_8" allowFullScreen></iframe>
-        </div>
-        <div>
-          <h3 className="font-bold mb-2">Tokyo Ghoul</h3>
-          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/vGuQXe0jF_8" allowFullScreen></iframe>
-        </div>
-        <div>
-          <h3 className="font-bold mb-2">Another</h3>
-          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/Sr8f8j8p0eA" allowFullScreen></iframe>
-        </div>
-        <div>
-          <h3 className="font-bold mb-2">Parasyte: The Maxim</h3>
-          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/3yCbnV0xQ8Y" allowFullScreen></iframe>
-        </div>
-        <div>
-          <h3 className="font-bold mb-2">Higurashi: When They Cry</h3>
-          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/6j9xZ4r2h2w" allowFullScreen></iframe>
-        </div>
-        <div>
-          <h3 className="font-bold mb-2">Junji Ito Collection</h3>
-          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/8t9xN7j3kQk" allowFullScreen></iframe>
-        </div>
-      </div>
-    </section>   
+    
       
     </>
   );
