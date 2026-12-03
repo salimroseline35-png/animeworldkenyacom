@@ -2830,6 +2830,106 @@ export const posts: Post[] = [
     imageAlt: "Ichigo vs Yhwach",
     videoUrl: "https://www.youtube.com/embed/YvGSK8mI0YQ"
   },
+  {
+    slug: "bleach-thousand-year-blood-war-part-4-release-date",
+    title: "Bleach Thousand Year Blood War Part 4 Release Date, Everything We Know",
+    intro: "When is Bleach TYBW Part 4 coming out? Here is the latest update!",
+    body: "Bleach Thousand Year Blood War Part 4 is called The Calamity. Fans are waiting for the final battle between Ichigo and Yhwach. The new season will show Ichigo's true Bankai, Aizen's return, and the final fight. Stay tuned for the official release date announcement. This is the most anticipated anime return!",
+    tags: ["Bleach", "Release Date"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Bleach TYBW Part 4",
+    videoUrl: "https://www.youtube.com/embed/S8_YwFLCh4U"
+  },
+  {
+    slug: "where-to-watch-bleach-in-kenya",
+    title: "Where To Watch Bleach In Kenya, Free And Legal Options",
+    intro: "Want to watch Bleach in Kenya? Here is where to watch all episodes!",
+    body: "You can watch Bleach in Kenya on Disney Plus, Hulu, and Netflix. Bleach Thousand Year Blood War is on Disney Plus. The original Bleach with 366 episodes is also available. For Kenyan fans, Disney Plus is the best option to watch Bleach TYBW in HD with subtitles!",
+    tags: ["Bleach", "Kenya"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Watch Bleach in Kenya",
+    videoUrl: "https://www.youtube.com/embed/YvGSK8mI0YQ"
+  },
+  {
+    slug: "bleach-watch-order-complete-guide",
+    title: "Bleach Watch Order, Complete Guide For New Fans 2026",
+    intro: "New to Bleach? Here is the exact order to watch Bleach without filler!",
+    body: "Watch Bleach in this order: 1. Bleach Episodes 1-167, skip filler. 2. Soul Society Arc. 3. Arrancar Arc. 4. Bleach Thousand Year Blood War Part 1, 2, 3. Skip the Bount Arc and other fillers. This is the fastest way to watch Bleach and enjoy the full story!",
+    tags: ["Bleach", "Watch Order"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Bleach Watch Order",
+    videoUrl: "https://www.youtube.com/embed/ATJYac_dORw"
+  },
+  {
+    slug: "is-bleach-better-than-naruto",
+    title: "Is Bleach Better Than Naruto? Honest Comparison",
+    intro: "Bleach vs Naruto - Which anime is actually better?",
+    body: "Bleach has better fights, better music, and better villains like Aizen. Naruto has better world building and longer story. Bleach fights are more stylish, Naruto fights are more emotional. Both are legendary Big 3 anime. Which one do you prefer? Most Kenyan fans say Bleach has the best fights!",
+    tags: ["Bleach", "Naruto"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Bleach vs Naruto",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "strongest-bleach-characters-ranked-2026",
+    title: "Strongest Bleach Characters Ranked, Top 10 In 2026",
+    intro: "Who is the strongest character in Bleach? The answer will surprise you!",
+    body: "10. Kenpachi Zaraki 9. Byakuya Kuchiki 8. Shunsui Kyoraku 7. Toshiro Hitsugaya 6. Uryu Ishida 5. Aizen Sosuke 4. Yamamoto Genryusai 3. Yhwach 2. Ichigo Kurosaki 1. Soul King. Ichigo and Yhwach are on another level. Who is your strongest Bleach character?",
+    tags: ["Bleach", "Top 10"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Strongest Bleach Characters",
+    videoUrl: "https://www.youtube.com/embed/1dyV3pOQ5y0"
+  },
+  {
+    slug: "bleach-ichigo-true-bankai-explained",
+    title: "What Is Ichigo's True Bankai? Explained For Beginners",
+    intro: "Ichigo has TWO Zangetsu! Here is what his true Bankai really is!",
+    body: "Ichigo's true Bankai is not Tensa Zangetsu. His true Zanpakuto has two blades - one is his Hollow power, one is his Quincy power. When they combine, Ichigo becomes the strongest Shinigami ever. Yhwach was so scared of it, he broke it before Ichigo could use it!",
+    tags: ["Bleach"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Ichigo True Bankai",
+    videoUrl: "https://www.youtube.com/embed/yWgWhu5W9Lk"
+  },
+  {
+    slug: "best-anime-to-watch-after-bleach",
+    title: "Best Anime To Watch After Bleach, 10 Anime Like Bleach",
+    intro: "Finished Bleach? Here are 10 anime you will love next!",
+    body: "If you loved Bleach, watch these: 1. Jujutsu Kaisen 2. Demon Slayer 3. Black Clover 4. Fire Force 5. Soul Eater 6. Yu Yu Hakusho 7. Naruto 8. One Piece 9. Chainsaw Man 10. Solo Leveling. All have amazing fights like Bleach. Which one will you watch first?",
+    tags: ["Bleach", "Anime Recommendations"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Anime Like Bleach",
+    videoUrl: "https://www.youtube.com/embed/D5fLx2v8yTU"
+  },
+  {
+    slug: "bleach-filler-list-which-episodes-to-skip",
+    title: "Bleach Filler List, Which Episodes To Skip And Watch",
+    intro: "Bleach has 163 filler episodes! Here is what to skip!",
+    body: "Bleach has a lot of filler. Skip these: Episodes 33, 50, 64-108, 128-137, 147-149, 168-189, 204-205, 213-214, 227-266, 287, 298-299, 303-305, 311-316, 325, 328-329, 331-366. Watch only canon episodes to finish Bleach fast. Save this guide!",
+    tags: ["Bleach", "Filler List"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Bleach Filler List",
+    videoUrl: "https://www.youtube.com/embed/MGRm4IzK1SQ"
+  },
+  {
+    slug: "who-is-strongest-captain-in-bleach",
+    title: "Who Is The Strongest Captain In Bleach? Ranked",
+    intro: "Yamamoto, Kenpachi, Byakuya, Shunsui - Who wins?",
+    body: "The strongest captain in Bleach is Yamamoto. His Bankai is 15 million degrees. Second is Kenpachi with his insane raw power. Third is Shunsui with his death game Bankai. Fourth is Byakuya. Fifth is Toshiro in adult form. Yamamoto is the GOAT captain!",
+    tags: ["Bleach", "Top 5"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Strongest Captain Bleach",
+    videoUrl: "https://www.youtube.com/embed/9B1X9v7J5L8"
+  },
+  {
+    slug: "bleach-hell-arc-new-movie",
+    title: "Bleach Hell Arc - Is There A New Bleach Movie Coming?",
+    intro: "Bleach Hell Arc was teased - Is it real?",
+    body: "Bleach creator Tite Kubo teased a new Hell Arc in the Bleach 20th anniversary chapter. Fans saw Kazui Kurosaki, Ichigo's son, open a portal to Hell. Will there be a Bleach Hell Arc anime? Everyone is waiting for the announcement. This could be the next big Bleach story!",
+    tags: ["Bleach", "Hell Arc"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Bleach Hell Arc",
+    videoUrl: "https://www.youtube.com/embed/OvLx2I09eXk"
+  },
 ];
 
 export function getPost(slug: string) {
