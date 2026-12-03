@@ -12,7 +12,107 @@ export interface Post {
 }
 
 export const posts: Post[] = [
-    {
+  {
+    slug: "one-piece-elbaf-arc-explained-2026",
+    title: "One Piece Elbaf Arc Explained, What Is Happening Now",
+    intro: "Luffy is in Elbaf! Here is what is happening in One Piece right now!",
+    body: "One Piece Elbaf Arc is the land of giants! Luffy and the Straw Hats meet Prince Loki, who is chained up. Elbaf has the secrets of the Void Century and the ancient giants. Fans think this arc will reveal the truth about Joy Boy and the One Piece. Elbaf is one of the most hyped arcs ever!",
+    tags: ["One Piece", "Anime News"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "One Piece Elbaf Arc",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "jujutsu-kaisen-season-3-release-date",
+    title: "Jujutsu Kaisen Season 3 Release Date And Culling Game Arc",
+    intro: "JJK Season 3 is coming! Here is everything about the Culling Game!",
+    body: "Jujutsu Kaisen Season 3 will cover the Culling Game Arc. After Shibuya, Yuji and Megumi must enter a deadly game to save Tsumiki. Yuta returns, Maki becomes a monster, and Gojo is still sealed. Season 3 will be the darkest JJK season yet. Are you ready?",
+    tags: ["Jujutsu Kaisen", "Release Date"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Jujutsu Kaisen Season 3",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "solo-leveling-season-3-release-date",
+    title: "Solo Leveling Season 3 Release Date, Is It Coming?",
+    intro: "When is Solo Leveling Season 3 coming? Jinwoo is back!",
+    body: "Solo Leveling Season 3 will cover the Jeju Island Arc and Jinwoo becoming the Shadow Monarch. Fans are waiting for Jinwoo vs Beru and the Ant King fight. This is the most anticipated fight in Solo Leveling history. Season 3 will be insane!",
+    tags: ["Solo Leveling", "Release Date"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Solo Leveling Season 3",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "demon-slayer-infinity-castle-part-2",
+    title: "Demon Slayer Infinity Castle Part 2 Release Date",
+    intro: "Infinity Castle Part 1 broke records! When is Part 2 coming?",
+    body: "Demon Slayer Infinity Castle Part 2 will show Tanjiro vs Akaza rematch, Zenitsu vs Kaigaku, and the final battle against Muzan. Part 1 was the highest grossing anime movie ever. Part 2 will be even bigger. Demon Slayer fans are not ready for the tears!",
+    tags: ["Demon Slayer", "Release Date"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Demon Slayer Infinity Castle",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "chainsaw-man-season-2-release-date",
+    title: "Chainsaw Man Season 2 - Will It Ever Happen?",
+    intro: "Chainsaw Man fans have been waiting 3 years! Here is the update!",
+    body: "Chainsaw Man Season 2 has not been officially announced, but the Reze Arc movie was a huge success. Fans want to see Denji vs the Bomb Devil and the International Assassins Arc. Chainsaw Man is one of the most popular anime in Kenya. Do you think Season 2 is coming?",
+    tags: ["Chainsaw Man", "Anime News"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Chainsaw Man Season 2",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "kaiju-no-8-season-2-recap",
+    title: "Kaiju No 8 Season 2 Recap, What Happened To Kafka?",
+    intro: "Kafka is back! Here is what happened in Kaiju No 8 Season 2!",
+    body: "Kaiju No 8 Season 2 shows Kafka trying to control his Kaiju power while the Defense Force fights stronger Kaiju. Kafka vs Kaiju No 9 is coming. Mina Ashiro is stronger than ever. This season has the best fights in the series. Have you watched it?",
+    tags: ["Kaiju No 8", "Anime News"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Kaiju No 8 Season 2",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "my-hero-academia-final-season-explained",
+    title: "My Hero Academia Final Season Explained, Deku vs Shigaraki",
+    intro: "MHA is ending! Here is how the final season ends!",
+    body: "My Hero Academia Final Season shows Deku vs Shigaraki final battle. Deku loses One For All but saves everyone. Bakugo returns, All Might fights All For One one last time. The ending is emotional and perfect for MHA fans. Did you cry at the ending?",
+    tags: ["My Hero Academia", "Anime News"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "My Hero Academia Final Season",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "frieren-season-2-release-date",
+    title: "Frieren Season 2 Release Date, What To Expect",
+    intro: "Frieren is the best anime of the decade! Season 2 is coming!",
+    body: "Frieren Season 2 will continue Frieren, Fern, and Stark's journey to the north. The anime won Anime of the Year. Season 2 will have more magic, more emotions, and more Himmel flashbacks. Frieren is a masterpiece that every anime fan in Kenya must watch!",
+    tags: ["Frieren", "Release Date"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Frieren Season 2",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "black-clover-final-arc-anime-return",
+    title: "Black Clover Anime Return, Final Arc Release Date",
+    intro: "Black Clover anime is coming back! Here is when!",
+    body: "Black Clover anime stopped in 2021, but the manga continued. The final arc has Asta vs Lucius, Yuno vs Lucius, and the final battle for the Clover Kingdom. Fans have been waiting 4 years for Black Clover to return. The return announcement is coming soon!",
+    tags: ["Black Clover", "Anime News"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Black Clover Return",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "best-anime-of-2026-so-far",
+    title: "Best Anime Of 2026 So Far, Top 10 You Must Watch",
+    intro: "These are the 10 best anime of 2026 - Have you watched them all?",
+    body: "Top 10 Anime of 2026: 1. Frieren Season 2 2. Solo Leveling Season 3 3. One Piece Elbaf 4. Jujutsu Kaisen Season 3 5. Bleach TYBW Part 4 6. Kaiju No 8 Season 2 7. Demon Slayer Infinity Castle 8. Chainsaw Man Reze Arc 9. My Hero Academia Final Season 10. Black Clover Final Arc. Which one is your number 1?",
+    tags: ["Top 10", "Anime News"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Best Anime 2026",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+   {
     slug: "dragon-ball-goku-vs-jiren-ultra-instinct",
     title: "Dragon Ball Super - Goku vs Jiren Is The Best Fight Ever!",
     intro: "Goku vs Jiren in Tournament of Power - Ultra Instinct was born!",
