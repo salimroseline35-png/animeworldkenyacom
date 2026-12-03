@@ -107,3 +107,19 @@ export function postExcerpt(post: any) {
   if (post?.body) return post.body.slice(0, 160) + '...';
   return '';
 }
+
+export const latestPosts = posts.slice(0, 6);
+
+export function getLatestPosts(count = 6) {
+  return posts.slice(0, count);
+}
+
+export function getPostBySlug(slug: string) {
+  return posts.find((p) => p.slug === slug);
+}
+
+export function getAllPosts() {
+  return posts;
+}
+
+
