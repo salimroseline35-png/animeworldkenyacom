@@ -251,6 +251,35 @@ function Home() {
         </div>
       </div>
     </section>
+    <section className="px-4 py-6">
+      <h2 className="text-2xl font-extrabold mb-4">Romance Anime - Get Your Tissues Ready</h2>
+      <div className="grid gap-6">
+        <div>
+          <h3 className="font-bold mb-2">Your Name (Kimi no Na wa)</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/xU47nhruN-Q" allowFullScreen></iframe>
+        </div>
+        <div>
+          <h3 className="font-bold mb-2">Horimiya: The Missing Pieces</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/b7ZYm_LEJ6Y" allowFullScreen></iframe>
+        </div>
+        <div>
+          <h3 className="font-bold mb-2">Kaguya-sama: Love is War</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/IwpJJiQkZzI" allowFullScreen></iframe>
+        </div>
+        <div>
+          <h3 className="font-bold mb-2">A Silent Voice</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/TQK9By9qQiw" allowFullScreen></iframe>
+        </div>
+        <div>
+          <h3 className="font-bold mb-2">Fruits Basket</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/yImLCDyxZjM" allowFullScreen></iframe>
+        </div>
+        <div>
+          <h3 className="font-bold mb-2">My Dress-Up Darling</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/8oveGY6h6T8" allowFullScreen></iframe>
+        </div>
+      </div>
+    </section>
     
       
     </>
