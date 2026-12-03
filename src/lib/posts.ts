@@ -13,6 +13,106 @@ export interface Post {
 
 export const posts: Post[] = [
     {
+    slug: "sakamoto-days-season-2-release-date-jan-2027",
+    title: "Sakamoto Days Season 2 Release Date, January 18 2027 On Netflix",
+    intro: "Sakamoto Days Season 2 is coming January 18, 2027! The JCC Arc is here!",
+    body: "Sakamoto Days Season 2 premieres January 18, 2027 on Netflix. Sakamoto and Shin go to JCC assassin school. The manga just ended with chapter 284, and Season 2 will be the biggest Netflix anime of Winter 2027. The new opening is by Creepy Nuts. Are you ready for Sakamoto to fight again?",
+    tags: ["Sakamoto Days", "Release Date", "Netflix"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Sakamoto Days Season 2",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "the-one-piece-remake-release-date-feb-2027",
+    title: "THE ONE PIECE Remake Release Date, February 2027 On Netflix",
+    intro: "WIT Studio is remaking One Piece from scratch! All 7 episodes at once!",
+    body: "THE ONE PIECE remake arrives February 2027 on Netflix, with all 7 episodes released at once. WIT Studio is remaking One Piece from the beginning with new animation. This is the biggest anime remake ever. Luffy's journey starts again, but better than ever!",
+    tags: ["One Piece", "Release Date", "Netflix"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "THE ONE PIECE Remake",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "one-punch-man-season-3-part-2-release-date",
+    title: "One Punch Man Season 3 Part 2 Release Date January 2027",
+    intro: "Saitama vs Garou continues! One Punch Man Part 2 is coming!",
+    body: "One Punch Man Season 3 Part 2 premieres January 9, 2027. Saitama vs Garou continues, Psykos returns, and the Hero Association faces its biggest threat. New trailer shows Yoko Hikasa as Psykos. This is the fight fans have waited years for!",
+    tags: ["One Punch Man", "Release Date"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "One Punch Man Season 3 Part 2",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "mashle-season-3-release-date-jan-2027",
+    title: "Mashle Season 3 Release Date January 9 2027, Final Exam Arc",
+    intro: "Mashle is back! Season 3 is the Divine Visionary Final Exam Arc!",
+    body: "Mashle Season 3 premieres January 9, 2027. Mash Burnedead faces the Tri-Magicathlon Divine Visionary Final Exam. A-1 Pictures is back. Mashle is one of the funniest and most loved anime in Kenya. Get ready for more cream puffs and muscles!",
+    tags: ["Mashle", "Release Date"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Mashle Season 3",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "shangri-la-frontier-season-3-release-date",
+    title: "Shangri-La Frontier Season 3 Release Date January 10 2027",
+    intro: "Sunraku is back! Shangri-La Frontier Season 3 is here!",
+    body: "Shangri-La Frontier Season 3 arrives January 10, 2027 on Crunchyroll. Sunraku continues his quest to beat the Seven Colossi. C2C is back with amazing animation. If you love gaming anime, this is the best one to watch in 2027!",
+    tags: ["Shangri-La Frontier", "Release Date"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Shangri-La Frontier Season 3",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "kagurabachi-anime-2027-release-date",
+    title: "Kagurabachi Anime Coming 2027, The Next Big Shonen",
+    intro: "Kagurabachi is getting an anime in 2027! The next JJK is here!",
+    body: "Kagurabachi anime is confirmed for 2027. Chihiro Rokuhira wields the Enchanted Blades to avenge his father. Kagurabachi manga became the most hyped manga in Shonen Jump. Fans say it will be the next Jujutsu Kaisen. Are you ready for Kagurabachi?",
+    tags: ["Kagurabachi", "Anime News"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Kagurabachi Anime",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "dandadan-season-3-release-date",
+    title: "Dandadan Season 3 - Is It Coming? What To Expect",
+    intro: "Dandadan Season 3 is confirmed! Okarun and Momo return!",
+    body: "Dandadan Season 3 is coming! After Season 2, Okarun and Momo face even crazier aliens and ghosts. Dandadan is one of the most popular anime on Netflix and Crunchyroll in Kenya. Season 3 will have more romance, more fights, and more Turbo Granny!",
+    tags: ["Dandadan", "Anime News"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Dandadan Season 3",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "frieren-season-3-confirmed-2027",
+    title: "Frieren Season 3 Confirmed For 2027, What To Expect",
+    intro: "Frieren Season 3 is already confirmed! The masterpiece continues!",
+    body: "Frieren Season 3 is confirmed for 2027. Frieren, Fern, and Stark continue their journey north. Frieren won Anime of the Year and is the highest rated anime ever. Season 3 will have more magic, more emotions, and more Himmel flashbacks. This is a must-watch!",
+    tags: ["Frieren", "Release Date"],
+    image: "https://images.unsplash.com/photo-1613376263469-0b2f2c3a6b0a?w=1200",
+    imageAlt: "Frieren Season 3",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "solo-leveling-beyond-the-system-movie",
+    title: "Solo Leveling Beyond The System Movie Announced",
+    intro: "Solo Leveling is getting a MOVIE! Beyond The System is coming!",
+    body: "Solo Leveling: Beyond The System movie is announced! Jinwoo returns in a new movie after Season 2. This will cover what happens after Jinwoo becomes the Shadow Monarch. Solo Leveling fans in Kenya are going crazy for this movie!",
+    tags: ["Solo Leveling", "Anime News"],
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200",
+    imageAlt: "Solo Leveling Movie",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
+    slug: "winter-2027-anime-season-top-10-to-watch",
+    title: "Winter 2027 Anime Season Top 10 You Must Watch",
+    intro: "Winter 2027 is the BEST anime season in years! Top 10 list!",
+    body: "Top 10 Winter 2027 Anime: 1. Sakamoto Days Season 2 2. THE ONE PIECE Remake 3. One Punch Man Season 3 Part 2 4. Mashle Season 3 5. Shangri-La Frontier Season 3 6. Spice and Wolf Season 2 7. Blue Eye Samurai Season 2 8. Sekiro No Defeat 9. Kagurabachi 10. Dandadan Season 3. Which one will you watch first?",
+    tags: ["Top 10", "Winter 2027"],
+    image: "https://images.unsplash.com/photo-1541562232579-512a21360020?w=1200",
+    imageAlt: "Winter 2027 Anime",
+    videoUrl: "https://www.youtube.com/embed/UPR5w3-4z-o"
+  },
+  {
     slug: "one-piece-elbaf-arc-explained-2026",
     title: "One Piece Elbaf Arc Explained, What Is Happening Now",
     intro: "Luffy is in Elbaf! Here is what is happening in One Piece right now!",
