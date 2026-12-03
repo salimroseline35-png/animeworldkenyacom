@@ -39,7 +39,7 @@ export const Route = createFileRoute("/")({
 const seasonName = { WINTER: "Winter", SPRING: "Spring", SUMMER: "Summer", FALL: "Fall" } as const;
 
 function Home() {
-  const { data, isFetching, isError, refetch } = useSuspenseQuery(homeQuery());
+  const { data, isFetching, isError, refetch } = useQuery(homeQuery());
   const { season, year } = getSeason(new Date());
 
   return (
@@ -110,7 +110,7 @@ function Home() {
       </section>
 
       <div className="mx-auto max-w-6xl px-4">
-        <AnimeLoadStatus fetching={isFetching} fallback={Boolean(data.fallback)} failed={isError} retry={() => { void refetch(); }} />
+        <AnimeLoadStatus fetching={isFetching} fallback={Boolean(data.fallback)} failed={isError && !data.fallback} retry={() => { void refetch(); }} />
       </div>
       <AnimeRow
         title="Trending right now"
