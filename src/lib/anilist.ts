@@ -155,8 +155,9 @@ export const homeQuery = () => {
     initialData: fallbackHome,
     initialDataUpdatedAt: 0,
     staleTime: 5 * 60_000,
-    queryFn: ({ signal }) =>
-      anilist<HomeData>(
+    queryFn: async ({ signal }) => {
+      try {
+        const data = await anilist<HomeData>(
         `query ($season: MediaSeason, $year: Int) {
           trending: Page(perPage: 12) { media(type: ANIME, sort: TRENDING_DESC, isAdult: false) { ${CARD_FIELDS} } }
           season: Page(perPage: 12) { media(type: ANIME, season: $season, seasonYear: $year, sort: POPULARITY_DESC, isAdult: false) { ${CARD_FIELDS} } }
@@ -164,7 +165,18 @@ export const homeQuery = () => {
         }`,
         { season, year },
         signal,
-      ),
+        );
+        // A partial or malformed response must not break homepage rendering.
+        if (![data.trending?.media, data.season?.media, data.top?.media].every((items) =>
+          Array.isArray(items) && items.every((item) => item && typeof item.id === "number" &&
+            item.title && item.coverImage && Array.isArray(item.genres)))) {
+          return fallbackHome();
+        }
+        return data;
+      } catch {
+        return fallbackHome();
+      }
+    },
   });
 };
 

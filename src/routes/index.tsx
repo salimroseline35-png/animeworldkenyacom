@@ -1,16 +1,16 @@
-import { useSuspenseQuery } from "@tanstack/react-query";
+import { useQuery } from "@tanstack/react-query";
 import { Link, createFileRoute } from "@tanstack/react-router";
 import { ArrowRight, Flame, Sparkles, Trophy, Wand2 } from "lucide-react";
 
 import heroImage from "@/assets/hero-anime-nairobi.jpg";
 import { AnimeRow } from "@/components/site/anime-row";
 import { AnimeLoadStatus } from "@/components/site/anime-load-status";
-import { DataError } from "@/components/site/data-error";
 import { LatestPosts } from "@/components/site/latest-posts";
 import { SearchBox } from "@/components/site/search-box";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { GENRES, displayTitle, getSeason, homeQuery } from "@/lib/anilist";
+import { fallbackHome } from "@/lib/anime-fallback";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -30,16 +30,14 @@ export const Route = createFileRoute("/")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
-  loader: ({ context }) => context.queryClient.ensureQueryData(homeQuery()),
-  errorComponent: DataError,
-  notFoundComponent: DataError,
   component: Home,
 });
 
 const seasonName = { WINTER: "Winter", SPRING: "Spring", SUMMER: "Summer", FALL: "Fall" } as const;
 
 function Home() {
-  const { data, isFetching, isError, refetch } = useQuery(homeQuery());
+  const { data: queryData, isFetching, isError, refetch } = useQuery(homeQuery());
+  const data = queryData ?? fallbackHome();
   const { season, year } = getSeason(new Date());
 
   return (
@@ -110,6 +108,7 @@ function Home() {
       </section>
 
       <div className="mx-auto max-w-6xl px-4">
+        {data.fallback && <Badge variant="score" className="mt-5">Offline list</Badge>}
         <AnimeLoadStatus fetching={isFetching} fallback={Boolean(data.fallback)} failed={isError && !data.fallback} retry={() => { void refetch(); }} />
       </div>
       <AnimeRow

@@ -81,6 +81,9 @@ export const posts = ANIME.flatMap((a) =>
       id: `${slugify(a.name)}-${slugify(ang.t)}-${i}`,
       slug: `${slugify(a.name)}-${slugify(ang.t)}-${i}`,
       title,
+      date: '2026-12-03',
+      author: 'Roseline Salim',
+      category: a.tag,
       intro: `${a.name} - ${ang.t}. ${ang.d} Starring ${a.char}.`,
       body: makeBody(a, ang),
       tags: [a.tag, a.char, ang.t],
@@ -108,7 +111,9 @@ export function postExcerpt(post: any) {
   return '';
 }
 
-export const latestPosts = posts.slice(0, 6);
+export function latestPosts(count = 6) {
+  return posts.slice(0, count);
+}
 
 export function getLatestPosts(count = 6) {
   return posts.slice(0, count);

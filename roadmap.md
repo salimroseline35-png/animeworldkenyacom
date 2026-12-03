@@ -1,4 +1,4 @@
 # Anime loading reliability
-- [ ] Prevent blocked hosting-server anime requests from breaking pages.
-- [ ] Add bounded retries, loading feedback, and popular anime backups.
-- [ ] Verify mobile slow-network, failure, retry, and live-data flows without changing the theme.
+- [x] Prevent homepage API failures from replacing content with an error screen.
+- [x] Keep saved popular anime, loading feedback, and manual retry without changing the theme.
+- [x] Verify homepage offline, server-error, slow-network, and recovery flows on mobile and desktop.
