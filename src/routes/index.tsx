@@ -226,7 +226,35 @@ function Home() {
         </div>
       </div>
     </section>
-      
+    <section className="px-4 py-6">
+      <h2 className="text-2xl font-extrabold mb-4">👻 Horror Anime - Watch At Your Own Risk</h2>
+      <div className="grid gap-6">
+        <div>
+          <h3 className="font-bold mb-2">Uzumaki: Spiral Into Horror</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/1HhK8i1e9_8" allowFullScreen></iframe>
+        </div>
+        <div>
+          <h3 className="font-bold mb-2">Tokyo Ghoul</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/vGuQXe0jF_8" allowFullScreen></iframe>
+        </div>
+        <div>
+          <h3 className="font-bold mb-2">Another</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/Sr8f8j8p0eA" allowFullScreen></iframe>
+        </div>
+        <div>
+          <h3 className="font-bold mb-2">Parasyte: The Maxim</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/3yCbnV0xQ8Y" allowFullScreen></iframe>
+        </div>
+        <div>
+          <h3 className="font-bold mb-2">Higurashi: When They Cry</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/6j9xZ4r2h2w" allowFullScreen></iframe>
+        </div>
+        <div>
+          <h3 className="font-bold mb-2">Junji Ito Collection</h3>
+          <iframe className="w-full h-[300px] rounded-lg" src="https://www.youtube.com/embed/8t9xN7j3kQk" allowFullScreen></iframe>
+        </div>
+      </div>
+    </section>   
       
     </>
   );
