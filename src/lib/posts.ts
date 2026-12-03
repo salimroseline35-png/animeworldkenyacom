@@ -90,3 +90,20 @@ export const posts = ANIME.flatMap((a) =>
     };
   })
 );
+
+// --- HELPERS - DO NOT DELETE ---
+export function formatPostDate(date?: string) {
+  if (!date) return 'Dec 3, 2026';
+  try {
+    return new Date(date).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
+  } catch {
+    return 'Dec 3, 2026';
+  }
+}
+
+export function postExcerpt(post: any) {
+  if (post?.intro) return post.intro;
+  if (post?.excerpt) return post.excerpt;
+  if (post?.body) return post.body.slice(0, 160) + '...';
+  return '';
+}
