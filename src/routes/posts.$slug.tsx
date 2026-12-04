@@ -4,7 +4,7 @@ import { ArrowLeft, CalendarDays, MessageCircleHeart } from "lucide-react";
 import { PostComments } from "@/components/site/post-comments";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { formatPostDate, getPost, postExcerpt } from "@/lib/posts";
+import { formatPostDate, getPost, postExcerpt } from "@/lib/blog-posts";
 
 export const Route = createFileRoute("/posts/$slug")({
   loader: ({ params }) => {

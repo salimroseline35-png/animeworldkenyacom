@@ -34,6 +34,8 @@
   --color-foreground: var(--foreground);
   --color-ink: var(--ink);
   --color-paper: var(--paper);
+  --color-post-action: var(--post-action);
+  --color-post-action-foreground: var(--post-action-foreground);
   --color-card: var(--card);
   --color-card-foreground: var(--card-foreground);
   --color-popover: var(--popover);
@@ -70,6 +72,8 @@
 }
 
 :root {
+  --post-action: oklch(0 0 0);
+  --post-action-foreground: oklch(1 0 0);
   --radius: 0.875rem;
   --ink: oklch(0.2 0.025 285);
   --paper: oklch(0.995 0.008 90);
@@ -115,6 +119,22 @@
     color-mix(in oklab, var(--ink) 88%, transparent) 100%
   );
   --halftone: radial-gradient(color-mix(in oklab, var(--ink) 14%, transparent) 1.2px, transparent 1.4px);
+}
+
+.community-posts.dark {
+  --background: oklch(0.18 0.015 285);
+  background-color: var(--background);
+  --paper: oklch(0.23 0.015 285);
+  --foreground: oklch(0.96 0.015 90);
+  --ink: oklch(0.76 0.03 90);
+  --muted-foreground: oklch(0.77 0.02 90);
+  --input: oklch(0.6 0.02 285);
+  --accent-foreground: oklch(0.2 0.025 285);
+  --secondary-foreground: oklch(0.2 0.025 285);
+}
+
+.community-posts h1 {
+  letter-spacing: 0;
 }
 
 @layer base {

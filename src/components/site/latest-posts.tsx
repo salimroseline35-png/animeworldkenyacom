@@ -3,7 +3,7 @@ import { ArrowRight, CalendarDays, Newspaper, Play } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { formatPostDate, latestPosts, postExcerpt } from "@/lib/posts";
+import { formatPostDate, latestPosts, postExcerpt } from "@/lib/blog-posts";
 
 export function LatestPosts() {
   const [featured, ...rest] = latestPosts(3);
@@ -21,7 +21,7 @@ export function LatestPosts() {
           </h2>
         </div>
         <Link
-          to="/posts"
+          to="/blog"
           className="inline-flex shrink-0 items-center gap-1 text-sm font-extrabold text-primary hover:underline"
         >
           See all posts <ArrowRight className="size-4" />

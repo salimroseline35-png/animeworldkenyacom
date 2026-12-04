@@ -10,7 +10,7 @@ export function SiteHeader() {
           <div className="animate-loading-bar h-full w-1/3 rounded-full bg-primary" />
         </div>
       )}
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4">
+      <div className="mx-auto flex min-h-16 max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
         <Link to="/" className="group flex items-center gap-2" aria-label="Anime World Kenya home">
           <span className="sticker grid size-10 place-items-center rounded-xl bg-primary font-display text-sm text-primary-foreground transition-transform group-hover:-rotate-6">
             AW
@@ -43,11 +43,11 @@ export function SiteHeader() {
           </Link>
           <Link
             to="/posts"
-            aria-label="Blog"
+            aria-label="Posts"
             className="sticker pop-hover inline-flex items-center gap-1.5 rounded-full bg-accent px-3 py-2 sm:px-4"
           >
             <Newspaper className="size-4" />
-            <span className="hidden sm:inline">Blog</span>
+            <span>Posts</span>
           </Link>
           <Link
             to="/browse"

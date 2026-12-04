@@ -21,8 +21,12 @@ describe("App routing", () => {
     expect(router.matchRoutes("/match").at(-1)?.routeId).toBe("/match");
   });
 
-  it("matches the blog page", () => {
+  it("matches the community posts page", () => {
     expect(router.matchRoutes("/posts").at(-1)?.routeId).toBe("/posts/");
+  });
+
+  it("preserves the editorial blog index", () => {
+    expect(router.matchRoutes("/blog").at(-1)?.routeId).toBe("/blog");
   });
 
   it("matches a blog post page", () => {

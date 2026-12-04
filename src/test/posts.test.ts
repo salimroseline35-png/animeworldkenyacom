@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { getPost, latestPosts, posts } from "@/lib/posts";
+import { getPost, latestPosts, posts } from "@/lib/blog-posts";
 
 /** Videos that must never appear on the site (not anime). */
 const BANNED_VIDEO_IDS = ["dQw4w9WgXcQ", "9bZkp7q19f0"];
