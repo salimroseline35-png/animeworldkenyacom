@@ -202,23 +202,25 @@ const initialPosts: Post[] = [
     saved: false,
   },
 ];
-// Helper functions needed by blog.tsx
+// Helper functions needed by posts.index.tsx
+export function formatLikes(n: number) {
+  if (n >= 1000) return (n / 1000).toFixed(1).replace(".0", "") + "k";
+  return n.toString();
+}
+
 export function formatPostDate(date: string) {
   return date;
 }
 
-export function postExcerpt(post: BlogPost, length: number = 150) {
-  if (post.excerpt) return post.excerpt;
+export function postExcerpt(post: Post, length: number = 150) {
   if (post.content.length <= length) return post.content;
   return post.content.slice(0, length) + "...";
 }
 
-export function getBlogPostById(id: string) {
-  return blogPosts.find((p) => p.id === id);
-}
+export const savePost = savePosts;
 
-export function getAllBlogPosts() {
-  return blogPosts;
+export function getPostById(id: string) {
+  return getPosts().find((p) => p.id === id);
 }
 
 export function getPosts(): Post[] {
