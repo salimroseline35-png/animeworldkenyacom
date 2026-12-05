@@ -1,4 +1,4 @@
-export type Post = {
+export type SeedPost = {
   id: string;
   author: string;
   handle: string;
@@ -20,7 +20,7 @@ export type Post = {
 
 const STORAGE_KEY = "anime-posts";
 
-const initialPosts: Post[] = [
+const seedPosts: SeedPost[] = [
   {
     id: "1",
     author: "Anime World Kenya",
@@ -202,48 +202,86 @@ const initialPosts: Post[] = [
     saved: false,
   },
 ];
-// Helper functions needed by posts.index.tsx
+export type Post = {
+  id: string;
+  username: string;
+  text: string;
+  anime: string;
+  media: string;
+  mediaType: "image" | "video" | "";
+  likes: number;
+  createdAt: number;
+};
+
+export type NewPost = Pick<Post, "username" | "text" | "anime" | "media" | "mediaType">;
+
+const SAVED_KEY = "saved-posts";
+
+const initialPosts: Post[] = seedPosts.map((p, i) => ({
+  id: `seed-${p.id}`,
+  username: p.author,
+  text: `${p.title}\n\n${p.content}`,
+  anime: p.anime,
+  media: p.image ?? "",
+  mediaType: p.image ? "image" : "",
+  likes: p.likes,
+  createdAt: Date.UTC(2026, 11, 5) - i * 60_000,
+}));
+
+const hasStorage = () => typeof window !== "undefined" && typeof localStorage !== "undefined";
+
 export function formatLikes(n: number) {
-  if (n >= 1000) return (n / 1000).toFixed(1).replace(".0", "") + "k";
+  if (n >= 1_000_000) return (n / 1_000_000).toFixed(1).replace(".0", "") + "M";
+  if (n >= 1000) return (n / 1000).toFixed(1).replace(".0", "") + "K";
   return n.toString();
 }
 
-export function formatPostDate(date: string) {
-  return date;
+export function formatPostDate(createdAt: number) {
+  return new Date(createdAt).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
 }
 
-export function postExcerpt(post: Post, length: number = 150) {
-  if (post.content.length <= length) return post.content;
-  return post.content.slice(0, length) + "...";
+export function postExcerpt(post: Post, length = 150) {
+  return post.text.length <= length ? post.text : post.text.slice(0, length) + "...";
 }
 
-export const savePost = savePosts;
+export function getPosts(): Post[] {
+  if (!hasStorage()) return initialPosts;
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved === null) return initialPosts;
+  const parsed: unknown = JSON.parse(saved);
+  return Array.isArray(parsed) ? (parsed as Post[]) : initialPosts;
+}
+
+export function savePosts(posts: Post[]) {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(posts));
+  } catch {
+    throw new Error("Your post is too big to save on this device. Try a smaller file.");
+  }
+}
 
 export function getPostById(id: string) {
   return getPosts().find((p) => p.id === id);
 }
 
-export function getPosts(): Post[] {
-  try {
-    const saved = localStorage.getItem(STORAGE_KEY);
-    if (saved) {
-      const parsed = JSON.parse(saved);
-      if (parsed.length > 0) return parsed;
-    }
-  } catch {}
-  return initialPosts;
+export function createPost(data: NewPost): Post {
+  const text = data.text.trim();
+  if (!text && !data.media) throw new Error("Write something or add a picture or video first.");
+  const post: Post = {
+    id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
+    username: data.username.trim() || "Anonymous",
+    text,
+    anime: data.anime.trim(),
+    media: data.media,
+    mediaType: data.media ? data.mediaType : "",
+    likes: 0,
+    createdAt: Date.now(),
+  };
+  savePosts([post, ...getPosts()]);
+  return post;
 }
 
-export function savePosts(posts: Post[]) {
-  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(posts)); } catch {}
-}
-
-export function createPost(data: Omit<Post, "id" | "time" | "likes" | "comments" | "shares">): Post {
-  const newPost: Post = { ...data, id: Date.now().toString(), time: "Just now", likes: 0, comments: 0, shares: 0, liked: false, saved: false, isOwn: true };
-  const posts = [newPost, ...getPosts()];
-  savePosts(posts);
-  return newPost;
-}
+export const savePost = createPost;
 
 export function deletePost(id: string) {
   const posts = getPosts().filter((p) => p.id !== id);
@@ -252,18 +290,29 @@ export function deletePost(id: string) {
 }
 
 export function toggleLike(id: string) {
-  const posts = getPosts().map((p) => p.id === id ? { ...p, liked: !p.liked, likes: p.liked ? p.likes - 1 : p.likes + 1 } : p);
+  const posts = getPosts().map((p) => (p.id === id ? { ...p, likes: p.likes + 1 } : p));
   savePosts(posts);
   return posts;
+}
+
+export function getSavedIds(): string[] {
+  if (!hasStorage()) return [];
+  try {
+    const parsed: unknown = JSON.parse(localStorage.getItem(SAVED_KEY) ?? "[]");
+    return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === "string") : [];
+  } catch {
+    return [];
+  }
 }
 
 export function toggleSave(id: string) {
-  const posts = getPosts().map((p) => (p.id === id ? { ...p, saved: !p.saved } : p));
-  savePosts(posts);
-  return posts;
+  const ids = getSavedIds();
+  const next = ids.includes(id) ? ids.filter((x) => x !== id) : [...ids, id];
+  localStorage.setItem(SAVED_KEY, JSON.stringify(next));
+  return next;
 }
 
 export function clearAllPosts() {
-  localStorage.removeItem(STORAGE_KEY);
+  if (hasStorage()) localStorage.setItem(STORAGE_KEY, "[]");
   return [];
 }

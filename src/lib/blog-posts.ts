@@ -155,3 +155,35 @@ export const blogPosts: BlogPost[] = [
     likes: 512,
   },
 ];
+
+const embed = (url = "") => {
+  const id = url.match(/(?:v=|embed\/|youtu\.be\/)([A-Za-z0-9_-]{11})/)?.[1];
+  return id ? `https://www.youtube.com/embed/${id}` : undefined;
+};
+
+const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+export type BlogArticle = BlogPost & {
+  slug: string;
+  imageAlt: string;
+  videoUrl?: string;
+  intro: string;
+  body: string;
+};
+
+export const posts: BlogArticle[] = blogPosts.map((p) => ({
+  ...p,
+  slug: `${p.id}-${slugify(p.anime)}`,
+  imageAlt: `${p.anime} — ${p.title}`,
+  videoUrl: embed(p.video),
+  intro: p.excerpt,
+  body: p.content,
+}));
+
+export const getAllBlogPosts = () => posts;
+export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
+export const getBlogPostById = (id: string) => posts.find((p) => p.id === id);
+export const latestPosts = (count = posts.length) => posts.slice(0, count);
+export const formatPostDate = (date: string) => date;
+export const postExcerpt = (post: BlogPost, length = 160) =>
+  post.excerpt.length <= length ? post.excerpt : post.excerpt.slice(0, length) + "…";

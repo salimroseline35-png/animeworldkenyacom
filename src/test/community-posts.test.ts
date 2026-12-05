@@ -7,7 +7,7 @@ const draft: NewPost = { username: "Roseline", anime: "Naruto", text: "My favour
 beforeEach(() => { localStorage.clear(); vi.restoreAllMocks(); });
 
 describe("Community posts", () => {
-  it("starts with an empty feed", () => { expect(getPosts()).toEqual([]); });
+  it("starts with the 10 seed posts", () => { expect(getPosts()).toHaveLength(10); });
   it("uses Anonymous for an empty username", () => {
     expect(savePost({ ...draft, username: "  " }).username).toBe("Anonymous");
   });
