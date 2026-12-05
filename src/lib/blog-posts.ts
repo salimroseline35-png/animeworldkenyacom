@@ -166,7 +166,7 @@ const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").repla
 export type BlogArticle = BlogPost & {
   slug: string;
   imageAlt: string;
-  videoUrl?: string;
+  videoUrl?: string | undefined;
   intro: string;
   body: string;
 };
