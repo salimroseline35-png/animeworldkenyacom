@@ -1,5 +1,5 @@
 import { Link, useRouterState } from "@tanstack/react-router";
-import { Newspaper, Search, Sparkles } from "lucide-react";
+import { Newspaper, Search } from "lucide-react";
 
 export function SiteHeader() {
   const loading = useRouterState({ select: (s) => s.status === "pending" });
@@ -33,13 +33,6 @@ export function SiteHeader() {
             className="sticker pop-hover inline-flex items-center gap-1.5 rounded-full bg-kenya px-3 py-2 text-kenya-foreground sm:px-4"
           >
             ▶️ <span className="hidden sm:inline">Watch Anime</span>
-          </Link>
-          <Link
-            to="/match"
-            className="sticker pop-hover inline-flex items-center gap-1.5 rounded-full bg-primary px-3 py-2 text-primary-foreground sm:px-4"
-          >
-            <Sparkles className="size-4" />
-            <span className="hidden sm:inline">AI</span> Match
           </Link>
           <Link
             to="/posts"

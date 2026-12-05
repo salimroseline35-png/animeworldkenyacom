@@ -116,7 +116,7 @@ function CommunityPosts() {
   const visible = showSavedOnly ? feed.filter((post) => savedIds.includes(post.id)) : feed;
 
   return (
-    <main className={`community-posts mx-auto max-w-xl px-4 py-8 text-foreground ${dark ? "dark" : ""}`}>
+    <main className={`community-posts mx-auto max-w-xl px-4 pt-8 pb-28 text-foreground ${dark ? "dark" : ""}`}>
       <header className="mb-7 flex items-start justify-between gap-3">
         <div className="min-w-0">
           <span className="mb-3 inline-flex items-center gap-2 rounded-full border-2 border-ink bg-accent px-3 py-1 text-xs font-extrabold text-accent-foreground"><MessageCircle className="size-4" /> Kenya's anime corner</span>

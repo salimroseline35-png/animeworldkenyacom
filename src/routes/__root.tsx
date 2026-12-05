@@ -11,6 +11,7 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
+import { FloatingAiButtons } from "../components/site/floating-ai-buttons";
 import { SiteFooter } from "../components/site/site-footer";
 import { SiteHeader } from "../components/site/site-header";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -166,6 +167,7 @@ function RootComponent() {
         </main>
         <SiteFooter />
       </div>
+      <FloatingAiButtons />
     </QueryClientProvider>
   );
 }
