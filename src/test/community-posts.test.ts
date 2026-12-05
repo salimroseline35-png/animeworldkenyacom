@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { getPosts, likePost, savePost, type NewPost } from "@/lib/posts";
+import { formatLikes, getPosts, getSavedIds, savePost, toggleLike, toggleSave, type NewPost } from "@/lib/posts";
 import { readPostMedia } from "@/lib/community-media";
 
 const draft: NewPost = { username: "Roseline", anime: "Naruto", text: "My favourite anime!", media: "", mediaType: "" };
@@ -31,8 +31,47 @@ describe("Community posts", () => {
   it("starts at zero likes and persists a heart click", () => {
     const post = savePost(draft);
     expect(post.likes).toBe(0);
-    likePost(post.id);
+    toggleLike(post.id);
     expect(getPosts()[0]?.likes).toBe(1);
+  });
+  it("keeps other posts untouched when liking one", () => {
+    vi.spyOn(Date, "now").mockReturnValueOnce(1000).mockReturnValueOnce(2000);
+    const first = savePost(draft);
+    const second = savePost({ ...draft, text: "Another thought" });
+    const updated = toggleLike(second.id);
+    expect(updated.find((post) => post.id === first.id)?.likes).toBe(0);
+    expect(updated.find((post) => post.id === second.id)?.likes).toBe(1);
+  });
+  it("formats like counts as plain, K and M", () => {
+    expect(formatLikes(0)).toBe("0");
+    expect(formatLikes(42)).toBe("42");
+    expect(formatLikes(999)).toBe("999");
+    expect(formatLikes(1000)).toBe("1K");
+    expect(formatLikes(1500)).toBe("1.5K");
+    expect(formatLikes(2_000_000)).toBe("2M");
+    expect(formatLikes(2_400_000)).toBe("2.4M");
+  });
+  it("saves a post under saved-posts and un-saves it on the second tap", () => {
+    const post = savePost(draft);
+    expect(getSavedIds()).toEqual([]);
+    expect(toggleSave(post.id)).toEqual([post.id]);
+    expect(JSON.parse(localStorage.getItem("saved-posts") ?? "[]")).toEqual([post.id]);
+    expect(getSavedIds()).toEqual([post.id]);
+    expect(toggleSave(post.id)).toEqual([]);
+    expect(getSavedIds()).toEqual([]);
+  });
+  it("keeps saved posts in the order they were saved", () => {
+    vi.spyOn(Date, "now").mockReturnValueOnce(1000).mockReturnValueOnce(2000);
+    const first = savePost(draft);
+    const second = savePost({ ...draft, text: "Another thought" });
+    toggleSave(second.id);
+    expect(toggleSave(first.id)).toEqual([second.id, first.id]);
+  });
+  it("handles corrupt saved-post data without crashing", () => {
+    localStorage.setItem("saved-posts", "not json");
+    expect(getSavedIds()).toEqual([]);
+    localStorage.setItem("saved-posts", JSON.stringify([1, "ok", null]));
+    expect(getSavedIds()).toEqual(["ok"]);
   });
   it("reports full storage without losing existing posts", () => {
     const post = savePost(draft);

@@ -137,6 +137,21 @@
   letter-spacing: 0;
 }
 
+/* Like / Share / Save row: keep the pastel hovers readable on the dark feed. */
+.community-posts.dark .post-action {
+  border-color: var(--ink);
+  background-color: var(--paper);
+}
+
+.community-posts.dark .post-action:hover {
+  background-color: oklch(0.32 0.06 285);
+}
+
+.community-posts.dark .post-action[data-saved="true"] {
+  background-color: oklch(0.32 0.11 95);
+  border-color: oklch(0.72 0.15 95);
+}
+
 @layer base {
   * {
     border-color: var(--color-border);

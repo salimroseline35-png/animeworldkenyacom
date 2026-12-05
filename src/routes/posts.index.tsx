@@ -4,7 +4,7 @@ import { ImagePlus, LoaderCircle, MessageCircle, Moon, Newspaper, Send, Sun, X }
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { getPosts, likePost, savePost, type Post } from "@/lib/posts";
+import { formatLikes, getPosts, getSavedIds, savePost, toggleLike, toggleSave, type Post } from "@/lib/posts";
 import { readPostMedia } from "@/lib/community-media";
 
 export const Route = createFileRoute("/posts/")({
@@ -25,6 +25,8 @@ function Media({ media, mediaType, alt }: Pick<Post, "media" | "mediaType"> & { 
   return null;
 }
 
+const actionBase = "post-action flex-1 rounded-lg border-2 border-ink px-2 py-2 text-sm font-bold text-foreground transition-colors";
+
 function CommunityPosts() {
   const [feed, setFeed] = useState<Post[]>([]);
   const [ready, setReady] = useState(false);
@@ -36,17 +38,21 @@ function CommunityPosts() {
   const [reading, setReading] = useState(false);
   const [error, setError] = useState("");
   const [dark, setDark] = useState(false);
+  const [savedIds, setSavedIds] = useState<string[]>(getSavedIds());
+  const [showSavedOnly, setShowSavedOnly] = useState(false);
   const fileInput = useRef<HTMLInputElement>(null);
   const fileVersion = useRef(0);
 
   useEffect(() => {
     try { setFeed(getPosts()); } catch { setError("Saved posts could not be opened. Please allow storage on this device."); }
+    setSavedIds(getSavedIds());
     setDark(window.matchMedia("(prefers-color-scheme: dark)").matches);
     setReady(true);
     const onStorage = (event: StorageEvent) => {
       if (event.key === "anime-posts" || event.key === null) {
         try { setFeed(getPosts()); } catch { setError("Saved posts could not be opened."); }
       }
+      if (event.key === "saved-posts" || event.key === null) setSavedIds(getSavedIds());
     };
     window.addEventListener("storage", onStorage);
     return () => window.removeEventListener("storage", onStorage);
@@ -81,9 +87,33 @@ function CommunityPosts() {
   }
 
   function like(id: string) {
-    try { setFeed(likePost(id)); setError(""); }
+    try { setFeed(toggleLike(id)); setError(""); }
     catch (err) { setError(err instanceof Error ? err.message : "Your like could not be saved."); }
   }
+
+  function save(id: string) {
+    try { setSavedIds(toggleSave(id)); setError(""); }
+    catch (err) { setError(err instanceof Error ? err.message : "Your saved list could not be saved."); }
+  }
+
+  async function share(post: Post) {
+    const shareText = `${post.username} posted: ${post.text} | Anime: ${post.anime || "Anime"}`;
+    const url = window.location.href;
+    if (typeof navigator.share === "function") {
+      try { await navigator.share({ title: "Check this Anime Post!", text: shareText, url }); }
+      catch (err) {
+        if (err instanceof DOMException && err.name === "AbortError") return;
+        setError("Your device could not share this post.");
+      }
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(`${shareText} ${url}`);
+      window.alert("Link copied! Share it anywhere!");
+    } catch { setError("Your device could not copy the link. Please copy it from the address bar."); }
+  }
+
+  const visible = showSavedOnly ? feed.filter((post) => savedIds.includes(post.id)) : feed;
 
   return (
     <main className={`community-posts mx-auto max-w-xl px-4 py-8 text-foreground ${dark ? "dark" : ""}`}>
@@ -112,20 +142,31 @@ function CommunityPosts() {
         {error && <p role="alert" className="font-bold text-destructive">{error}</p>}
         <Button type="submit" variant="post" size="xl" className="w-full" disabled={!ready || reading || (!text.trim() && !media)}><Send /> Post</Button>
       </form>
-      <section aria-label="Community feed" aria-live="polite" className="mt-8 space-y-5">
-        {!ready ? <p role="status" className="text-center font-bold">Loading posts…</p> : feed.length === 0 ? (
-          <div className="py-8 text-center"><MessageCircle className="mx-auto mb-4 size-9 text-primary" /><p className="text-lg font-extrabold">No posts yet. Be the first!</p></div>
-        ) : feed.map((post) => (
-          <article key={post.id} className="sticker overflow-hidden rounded-xl bg-paper p-5">
-            <header className="mb-4 flex items-center gap-3">
-              <span className="grid size-10 shrink-0 place-items-center rounded-full bg-secondary font-extrabold text-secondary-foreground" aria-hidden>{post.username.slice(0, 1).toUpperCase()}</span>
-              <div className="min-w-0"><p className="break-words font-extrabold">{post.username}</p>{post.anime && <p className="break-words text-sm font-bold text-kenya">{post.anime}</p>}<time dateTime={new Date(post.createdAt).toISOString()} className="text-xs text-muted-foreground">{new Date(post.createdAt).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}</time></div>
-            </header>
-            {post.text && <p className="mb-4 whitespace-pre-wrap break-words font-semibold">{post.text}</p>}
-            <Media media={post.media} mediaType={post.mediaType} alt={`${post.anime || "Anime"} media by ${post.username}`} />
-            <Button type="button" variant="ghost" className="mt-3 font-extrabold" onClick={() => like(post.id)} aria-label={`Like post by ${post.username}; ${post.likes} likes`}><span aria-hidden>❤️</span> {post.likes}</Button>
-          </article>
-        ))}
+      <div className="mt-8 flex gap-2">
+        <button type="button" onClick={() => setShowSavedOnly(false)} aria-pressed={!showSavedOnly} className={`${actionBase} ${!showSavedOnly ? "bg-accent text-accent-foreground" : "bg-paper hover:bg-muted"}`}>All Posts</button>
+        <button type="button" onClick={() => setShowSavedOnly(!showSavedOnly)} aria-pressed={showSavedOnly} className={`${actionBase} ${showSavedOnly ? "bg-accent text-accent-foreground" : "bg-paper hover:bg-muted"}`}>Saved 🔖</button>
+      </div>
+      <section aria-label="Community feed" aria-live="polite" className="mt-5 space-y-5">
+        {!ready ? <p role="status" className="text-center font-bold">Loading posts…</p> : visible.length === 0 ? (
+          <div className="py-8 text-center"><MessageCircle className="mx-auto mb-4 size-9 text-primary" /><p className="text-lg font-extrabold">{showSavedOnly ? "No saved posts yet. Tap 🔖 to save!" : "No posts yet. Be the first!"}</p></div>
+        ) : visible.map((post) => {
+          const saved = savedIds.includes(post.id);
+          return (
+            <article key={post.id} className="sticker overflow-hidden rounded-xl bg-paper p-5">
+              <header className="mb-4 flex items-center gap-3">
+                <span className="grid size-10 shrink-0 place-items-center rounded-full bg-secondary font-extrabold text-secondary-foreground" aria-hidden>{post.username.slice(0, 1).toUpperCase()}</span>
+                <div className="min-w-0"><p className="break-words font-extrabold">{post.username}</p>{post.anime && <p className="break-words text-sm font-bold text-kenya">{post.anime}</p>}<time dateTime={new Date(post.createdAt).toISOString()} className="text-xs text-muted-foreground">{new Date(post.createdAt).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}</time></div>
+              </header>
+              {post.text && <p className="mb-4 whitespace-pre-wrap break-words font-semibold">{post.text}</p>}
+              <Media media={post.media} mediaType={post.mediaType} alt={`${post.anime || "Anime"} media by ${post.username}`} />
+              <div className="mt-4 flex gap-2">
+                <button type="button" onClick={() => like(post.id)} aria-label={`Like post by ${post.username}; ${post.likes} likes`} className={`${actionBase} bg-paper hover:bg-red-50`}>❤️ {formatLikes(post.likes)} Like</button>
+                <button type="button" onClick={() => share(post)} aria-label={`Share post by ${post.username}`} className={`${actionBase} bg-paper hover:bg-blue-50`}>🔗 Share</button>
+                <button type="button" onClick={() => save(post.id)} aria-pressed={saved} data-saved={saved} aria-label={saved ? `Unsave post by ${post.username}` : `Save post by ${post.username}`} className={`${actionBase} ${saved ? "border-yellow-400 bg-yellow-100" : "bg-paper hover:bg-yellow-50"}`}>🔖 {saved ? "Saved" : "Save"}</button>
+              </div>
+            </article>
+          );
+        })}
       </section>
       <Link to="/blog" className="mt-7 inline-flex items-center gap-2 text-sm font-extrabold text-primary hover:underline"><Newspaper className="size-4" /> Latest Blog Posts from Kenya</Link>
     </main>
