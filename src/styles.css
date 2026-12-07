@@ -49,6 +49,14 @@
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
   --color-kenya: var(--kenya);
+  --color-fab: var(--fab);
+  --color-fab-translate: var(--fab-translate);
+  --color-fab-ask: var(--fab-ask);
+  --color-fab-meet: var(--fab-meet);
+  --color-fab-global: var(--fab-global);
+  --color-fab-dm: var(--fab-dm);
+  --color-bubble-me: var(--bubble-me);
+  --color-bubble-them: var(--bubble-them);
   --color-kenya-foreground: var(--kenya-foreground);
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
@@ -72,6 +80,14 @@
 }
 
 :root {
+  --fab: oklch(0.55 0.22 300);
+  --fab-translate: oklch(0.62 0.17 150);
+  --fab-ask: oklch(0.6 0.17 250);
+  --fab-meet: oklch(0.72 0.17 55);
+  --fab-global: oklch(0.63 0.21 10);
+  --fab-dm: oklch(0.5 0.2 295);
+  --bubble-me: oklch(0.88 0.08 240);
+  --bubble-them: oklch(0.93 0.01 270);
   --post-action: oklch(0 0 0);
   --post-action-foreground: oklch(1 0 0);
   --radius: 0.875rem;

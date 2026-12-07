@@ -155,7 +155,8 @@ function CommunityPosts() {
             <article key={post.id} className="sticker overflow-hidden rounded-xl bg-paper p-5">
               <header className="mb-4 flex items-center gap-3">
                 <span className="grid size-10 shrink-0 place-items-center rounded-full bg-secondary font-extrabold text-secondary-foreground" aria-hidden>{post.username.slice(0, 1).toUpperCase()}</span>
-                <div className="min-w-0"><p className="break-words font-extrabold">{post.username}</p>{post.anime && <p className="break-words text-sm font-bold text-kenya">{post.anime}</p>}<time dateTime={new Date(post.createdAt).toISOString()} className="text-xs text-muted-foreground">{new Date(post.createdAt).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}</time></div>
+                <div className="min-w-0 flex-1"><p className="break-words font-extrabold">{post.username}</p>{post.anime && <p className="break-words text-sm font-bold text-kenya">{post.anime}</p>}<time dateTime={new Date(post.createdAt).toISOString()} className="text-xs text-muted-foreground">{new Date(post.createdAt).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}</time></div>
+                <Link to="/messages" search={{ user: post.username }} className="shrink-0 rounded-lg border-2 border-ink bg-paper px-2 py-1 text-xs font-bold hover:bg-muted" aria-label={`Message ${post.username}`}>✉️ Message</Link>
               </header>
               {post.text && <p className="mb-4 whitespace-pre-wrap break-words font-semibold">{post.text}</p>}
               <Media media={post.media} mediaType={post.mediaType} alt={`${post.anime || "Anime"} media by ${post.username}`} />

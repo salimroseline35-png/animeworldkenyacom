@@ -11,11 +11,16 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
+import { Route as AskAiRouteImport } from './routes/ask-ai'
 import { Route as BlogRouteImport } from './routes/blog'
 import { Route as BrowseRouteImport } from './routes/browse'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as GlobalChatRouteImport } from './routes/global-chat'
 import { Route as MatchRouteImport } from './routes/match'
+import { Route as MeetupsRouteImport } from './routes/meetups'
+import { Route as MessagesRouteImport } from './routes/messages'
 import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as TranslateRouteImport } from './routes/translate'
 import { Route as WatchRouteImport } from './routes/watch'
 import { Route as AnimeIdRouteImport } from './routes/anime.$id'
 import { Route as PostsIndexRouteImport } from './routes/posts.index'
@@ -29,6 +34,11 @@ const IndexRoute = IndexRouteImport.update({
 const AboutRoute = AboutRouteImport.update({
   id: '/about',
   path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AskAiRoute = AskAiRouteImport.update({
+  id: '/ask-ai',
+  path: '/ask-ai',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogRoute = BlogRouteImport.update({
@@ -46,14 +56,34 @@ const ContactRoute = ContactRouteImport.update({
   path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GlobalChatRoute = GlobalChatRouteImport.update({
+  id: '/global-chat',
+  path: '/global-chat',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const MatchRoute = MatchRouteImport.update({
   id: '/match',
   path: '/match',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MeetupsRoute = MeetupsRouteImport.update({
+  id: '/meetups',
+  path: '/meetups',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MessagesRoute = MessagesRouteImport.update({
+  id: '/messages',
+  path: '/messages',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PrivacyRoute = PrivacyRouteImport.update({
   id: '/privacy',
   path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TranslateRoute = TranslateRouteImport.update({
+  id: '/translate',
+  path: '/translate',
   getParentRoute: () => rootRouteImport,
 } as any)
 const WatchRoute = WatchRouteImport.update({
@@ -80,11 +110,16 @@ const PostsSlugRoute = PostsSlugRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/ask-ai': typeof AskAiRoute
   '/blog': typeof BlogRoute
   '/browse': typeof BrowseRoute
   '/contact': typeof ContactRoute
+  '/global-chat': typeof GlobalChatRoute
   '/match': typeof MatchRoute
+  '/meetups': typeof MeetupsRoute
+  '/messages': typeof MessagesRoute
   '/privacy': typeof PrivacyRoute
+  '/translate': typeof TranslateRoute
   '/watch': typeof WatchRoute
   '/anime/$id': typeof AnimeIdRoute
   '/posts/$slug': typeof PostsSlugRoute
@@ -93,11 +128,16 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/ask-ai': typeof AskAiRoute
   '/blog': typeof BlogRoute
   '/browse': typeof BrowseRoute
   '/contact': typeof ContactRoute
+  '/global-chat': typeof GlobalChatRoute
   '/match': typeof MatchRoute
+  '/meetups': typeof MeetupsRoute
+  '/messages': typeof MessagesRoute
   '/privacy': typeof PrivacyRoute
+  '/translate': typeof TranslateRoute
   '/watch': typeof WatchRoute
   '/anime/$id': typeof AnimeIdRoute
   '/posts/$slug': typeof PostsSlugRoute
@@ -107,11 +147,16 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/ask-ai': typeof AskAiRoute
   '/blog': typeof BlogRoute
   '/browse': typeof BrowseRoute
   '/contact': typeof ContactRoute
+  '/global-chat': typeof GlobalChatRoute
   '/match': typeof MatchRoute
+  '/meetups': typeof MeetupsRoute
+  '/messages': typeof MessagesRoute
   '/privacy': typeof PrivacyRoute
+  '/translate': typeof TranslateRoute
   '/watch': typeof WatchRoute
   '/anime/$id': typeof AnimeIdRoute
   '/posts/$slug': typeof PostsSlugRoute
@@ -122,11 +167,16 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/about'
+    | '/ask-ai'
     | '/blog'
     | '/browse'
     | '/contact'
+    | '/global-chat'
     | '/match'
+    | '/meetups'
+    | '/messages'
     | '/privacy'
+    | '/translate'
     | '/watch'
     | '/anime/$id'
     | '/posts/$slug'
@@ -135,11 +185,16 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/about'
+    | '/ask-ai'
     | '/blog'
     | '/browse'
     | '/contact'
+    | '/global-chat'
     | '/match'
+    | '/meetups'
+    | '/messages'
     | '/privacy'
+    | '/translate'
     | '/watch'
     | '/anime/$id'
     | '/posts/$slug'
@@ -148,11 +203,16 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/about'
+    | '/ask-ai'
     | '/blog'
     | '/browse'
     | '/contact'
+    | '/global-chat'
     | '/match'
+    | '/meetups'
+    | '/messages'
     | '/privacy'
+    | '/translate'
     | '/watch'
     | '/anime/$id'
     | '/posts/$slug'
@@ -162,11 +222,16 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
+  AskAiRoute: typeof AskAiRoute
   BlogRoute: typeof BlogRoute
   BrowseRoute: typeof BrowseRoute
   ContactRoute: typeof ContactRoute
+  GlobalChatRoute: typeof GlobalChatRoute
   MatchRoute: typeof MatchRoute
+  MeetupsRoute: typeof MeetupsRoute
+  MessagesRoute: typeof MessagesRoute
   PrivacyRoute: typeof PrivacyRoute
+  TranslateRoute: typeof TranslateRoute
   WatchRoute: typeof WatchRoute
   AnimeIdRoute: typeof AnimeIdRoute
   PostsSlugRoute: typeof PostsSlugRoute
@@ -187,6 +252,13 @@ declare module '@tanstack/react-router' {
       path: '/about'
       fullPath: '/about'
       preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ask-ai': {
+      id: '/ask-ai'
+      path: '/ask-ai'
+      fullPath: '/ask-ai'
+      preLoaderRoute: typeof AskAiRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog': {
@@ -210,6 +282,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/global-chat': {
+      id: '/global-chat'
+      path: '/global-chat'
+      fullPath: '/global-chat'
+      preLoaderRoute: typeof GlobalChatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/match': {
       id: '/match'
       path: '/match'
@@ -217,11 +296,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MatchRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/meetups': {
+      id: '/meetups'
+      path: '/meetups'
+      fullPath: '/meetups'
+      preLoaderRoute: typeof MeetupsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/messages': {
+      id: '/messages'
+      path: '/messages'
+      fullPath: '/messages'
+      preLoaderRoute: typeof MessagesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/privacy': {
       id: '/privacy'
       path: '/privacy'
       fullPath: '/privacy'
       preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate': {
+      id: '/translate'
+      path: '/translate'
+      fullPath: '/translate'
+      preLoaderRoute: typeof TranslateRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/watch': {
@@ -258,11 +358,16 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
+  AskAiRoute: AskAiRoute,
   BlogRoute: BlogRoute,
   BrowseRoute: BrowseRoute,
   ContactRoute: ContactRoute,
+  GlobalChatRoute: GlobalChatRoute,
   MatchRoute: MatchRoute,
+  MeetupsRoute: MeetupsRoute,
+  MessagesRoute: MessagesRoute,
   PrivacyRoute: PrivacyRoute,
+  TranslateRoute: TranslateRoute,
   WatchRoute: WatchRoute,
   AnimeIdRoute: AnimeIdRoute,
   PostsSlugRoute: PostsSlugRoute,
