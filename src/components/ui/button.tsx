@@ -22,6 +22,7 @@ const buttonVariants = cva(
         chip: "rounded-full border-2 border-ink bg-paper font-bold text-foreground transition-colors hover:bg-secondary",
         chipActive: "rounded-full border-2 border-ink bg-ink font-bold text-paper shadow-pop-sm",
         post: "rounded-xl bg-post-action font-extrabold text-post-action-foreground hover:bg-post-action/90",
+        app: "bg-app text-app-foreground font-extrabold hover:bg-app/90",
       },
       size: {
         default: "h-9 px-4 py-2",

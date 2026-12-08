@@ -13,6 +13,7 @@ export const Route = createFileRoute("/watch")({
       { property: "og:title", content: "Watch Anime FREE - Legal | Anime World Kenya" },
       { property: "og:description", content: "Official YouTube trailers and legal Crunchyroll links for your favourite anime." },
       { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: WatchPage,

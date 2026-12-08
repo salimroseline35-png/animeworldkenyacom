@@ -1,6 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { getUnread } from "@/lib/social";
+import { InstallButton } from "./app-install";
+import { Button } from "@/components/ui/button";
 
 const items = [
   { to: "/translate", icon: "🌐", label: "Translator", cls: "bg-fab-translate" },
@@ -21,7 +23,8 @@ export function FloatingMenu() {
     return () => { window.removeEventListener("social-change", sync); window.removeEventListener("storage", sync); };
   }, []);
   return (
-    <div className="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-3">
+    <div className="app-floating-menu fixed z-50 flex flex-col items-end gap-3">
+      {open && <InstallButton floating />}
       {items.map((it, i) => (
         <Link key={it.to} to={it.to} onClick={() => setOpen(false)} tabIndex={open ? 0 : -1} aria-hidden={!open}
           style={{ transitionDelay: open ? `${(items.length - i) * 30}ms` : "0ms" }}
@@ -33,11 +36,11 @@ export function FloatingMenu() {
           </span>
         </Link>
       ))}
-      <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} aria-label={open ? "Close menu" : "Open AI & chats menu"}
+      <Button variant="ghost" type="button" onClick={() => setOpen(!open)} aria-expanded={open} aria-label={open ? "Close menu" : "Open AI & chats menu"}
         className={`relative grid size-[60px] place-items-center rounded-full border-2 border-ink bg-fab text-3xl shadow-xl transition-transform ${open ? "rotate-12" : ""}`}>
         🤖
         {!open && unread > 0 && <span className="absolute right-0 top-0 size-3.5 rounded-full border-2 border-white bg-red-600" />}
-      </button>
+      </Button>
     </div>
   );
 }

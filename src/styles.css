@@ -31,6 +31,8 @@
   --shadow-pop-lg: 7px 7px 0 0 var(--ink);
 
   --color-background: var(--background);
+  --color-app: var(--app);
+  --color-app-foreground: var(--app-foreground);
   --color-foreground: var(--foreground);
   --color-ink: var(--ink);
   --color-paper: var(--paper);
@@ -80,6 +82,8 @@
 }
 
 :root {
+  --app: #7c3aed;
+  --app-foreground: oklch(1 0 0);
   --fab: oklch(0.55 0.22 300);
   --fab-translate: oklch(0.62 0.17 150);
   --fab-ask: oklch(0.6 0.17 250);
@@ -175,9 +179,14 @@
 
   html {
     scroll-behavior: smooth;
+    overflow-x: clip;
   }
 
   body {
+    overflow-x: clip;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-left: env(safe-area-inset-left, 0px);
+    padding-right: env(safe-area-inset-right, 0px);
     background-color: var(--color-background);
     background-image: var(--halftone);
     background-size: 18px 18px;
@@ -272,4 +281,18 @@
 
 @utility animate-loading-bar {
   animation: loading-bar 900ms ease-in-out infinite;
+}
+
+.app-floating-menu {
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  right: calc(20px + env(safe-area-inset-right, 0px));
+  max-height: calc(100dvh - 100px);
+  overflow-y: auto;
+}
+.app-install-banner { padding-bottom: env(safe-area-inset-bottom, 0px); }
+@media (display-mode: standalone) {
+  body { min-height: 100dvh; padding-bottom: env(safe-area-inset-bottom, 0px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .app-floating-menu * { transition: none; }
 }

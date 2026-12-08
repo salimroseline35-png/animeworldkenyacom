@@ -1,0 +1,4 @@
+Crossed flags emoji artwork: Twemoji, Copyright Twitter, Inc. and contributors.
+Graphics licensed under CC-BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Source: https://github.com/twitter/twemoji
+Modified: scaled and placed on a purple background for Anime Social app icons.

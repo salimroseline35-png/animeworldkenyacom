@@ -40,3 +40,5 @@ use the editor.
 - Editorial articles live in `src/lib/blog-posts.ts` and are listed at `/blog`; preserve `/posts/$slug` article URLs so existing links keep working.
 - Community posts use `src/lib/posts.ts` and the browser's `anime-posts` localStorage key; read storage after hydration and persist media as data URLs so uploads survive reloads without a backend.
 - Every post carries an anime-only, playable `https://www.youtube.com/embed/<id>` video, and its cover picture is that same video's `i.ytimg.com/vi/<id>/maxresdefault.jpg` thumbnail, so a post never shows a picture or clip from another video.
+- App installation state is shared by AppInstallProvider; the sole app-shell registrar is src/lib/pwa.ts with preview/iframe/dev guards, so installation controls agree and editor previews never cache stale app shells.
+- Offline support uses vite-plugin-pwa generateSW in dist/client, NetworkFirst navigations excluding OAuth/API calls, and CacheFirst only hashed same-origin assets; never cache private API responses or external AI/video services.

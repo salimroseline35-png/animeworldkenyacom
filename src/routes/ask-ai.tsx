@@ -5,7 +5,7 @@ import { Input } from "@/components/ui/input";
 import { load, store } from "@/lib/social";
 
 export const Route = createFileRoute("/ask-ai")({
-  head: () => ({ meta: [{ title: "Ask AI — Anime World Kenya" }, { name: "description", content: "Ask the anime expert AI anything." }] }),
+  head: () => ({ meta: [{ title: "Ask AI — Anime World Kenya" }, { name: "description", content: "Ask the anime expert AI anything." }, { property: "og:title", content: "Ask AI — Anime World Kenya" }, { property: "og:description", content: "Ask the anime expert AI anything." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   component: AskAI,
 });
 

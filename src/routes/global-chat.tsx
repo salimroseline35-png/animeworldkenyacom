@@ -6,7 +6,7 @@ import { ChatRoom } from "@/components/social/chat-room";
 import { getChatName, load, setChatName, store, type ChatMsg } from "@/lib/social";
 
 export const Route = createFileRoute("/global-chat")({
-  head: () => ({ meta: [{ title: "Global Chat — Anime World Kenya" }, { name: "description", content: "Chat with anime fans everywhere." }] }),
+  head: () => ({ meta: [{ title: "Global Chat — Anime World Kenya" }, { name: "description", content: "Chat with anime fans everywhere." }, { property: "og:title", content: "Global Chat — Anime World Kenya" }, { property: "og:description", content: "Chat with anime fans everywhere." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   component: GlobalChat,
 });
 

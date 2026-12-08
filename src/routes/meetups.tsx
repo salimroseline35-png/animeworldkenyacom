@@ -7,7 +7,7 @@ import { ChatRoom } from "@/components/social/chat-room";
 import { getChatName, load, store, type ChatMsg, type Meetup } from "@/lib/social";
 
 export const Route = createFileRoute("/meetups")({
-  head: () => ({ meta: [{ title: "Meetups — Anime World Kenya" }, { name: "description", content: "Create and join anime meetups in Kenya." }] }),
+  head: () => ({ meta: [{ title: "Meetups — Anime World Kenya" }, { name: "description", content: "Create and join anime meetups in Kenya." }, { property: "og:title", content: "Meetups — Anime World Kenya" }, { property: "og:description", content: "Create and join anime meetups in Kenya." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   component: Meetups,
 });
 

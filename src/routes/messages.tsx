@@ -8,7 +8,7 @@ import { DEMO_REPLIES, DEMO_USERS, clock, getChatName, getDMs, getUnread, load, 
 
 export const Route = createFileRoute("/messages")({
   validateSearch: (s: Record<string, unknown>): { user?: string } => (typeof s["user"] === "string" && s["user"] ? { user: s["user"] } : {}),
-  head: () => ({ meta: [{ title: "Messages — Anime World Kenya" }, { name: "description", content: "Private messages with anime fans." }] }),
+  head: () => ({ meta: [{ title: "Messages — Anime World Kenya" }, { name: "description", content: "Private messages with anime fans." }, { property: "og:title", content: "Messages — Anime World Kenya" }, { property: "og:description", content: "Private messages with anime fans." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   component: Messages,
 });
 

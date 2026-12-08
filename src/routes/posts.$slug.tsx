@@ -26,6 +26,10 @@ export const Route = createFileRoute("/posts/$slug")({
         { property: "og:description", content: description },
         { property: "og:type", content: "article" },
         { name: "twitter:card", content: "summary_large_image" },
+        ...(loaderData.image.startsWith("https://") ? [
+          { property: "og:image", content: loaderData.image },
+          { name: "twitter:image", content: loaderData.image },
+        ] : []),
       ],
     };
   },

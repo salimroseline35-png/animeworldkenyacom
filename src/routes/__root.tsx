@@ -14,6 +14,7 @@ import appCss from "../styles.css?url";
 import { SiteFooter } from "../components/site/site-footer";
 import { SiteHeader } from "../components/site/site-header";
 import { FloatingMenu } from "../components/site/floating-menu";
+import { AppInstallProvider } from "../components/site/app-install";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
@@ -83,7 +84,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     // twitter:image here: every page without its own would inherit the root's preview image.
     meta: [
       { charSet: "utf-8" },
-      { name: "viewport", content: "width=device-width, initial-scale=1" },
+      { name: "viewport", content: "width=device-width, initial-scale=1, viewport-fit=cover" },
+      { name: "theme-color", content: "#7c3aed" },
+      { name: "mobile-web-app-capable", content: "yes" },
+      { name: "apple-mobile-web-app-capable", content: "yes" },
+      { name: "apple-mobile-web-app-status-bar-style", content: "black-translucent" },
+      { name: "apple-mobile-web-app-title", content: "Anime Social" },
       { title: "Anime World Kenya" },
       { name: "description", content: "Discover trending, popular and top rated anime with Anime World Kenya." },
       { name: "author", content: "Anime World Kenya" },
@@ -105,6 +111,8 @@ gtag('config', 'G-QHML14DB94');`,
       },
     ],
     links: [
+      { rel: "manifest", href: "/manifest.json" },
+      { rel: "apple-touch-icon", href: "/icon-192.png" },
       {
         rel: "stylesheet",
         href: appCss,
@@ -159,6 +167,7 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
+      <AppInstallProvider>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <div className="flex min-h-screen flex-col">
         <SiteHeader />
@@ -168,6 +177,7 @@ function RootComponent() {
         <SiteFooter />
       </div>
       <FloatingMenu />
+      </AppInstallProvider>
     </QueryClientProvider>
   );
 }

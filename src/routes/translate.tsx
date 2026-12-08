@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 
 export const Route = createFileRoute("/translate")({
-  head: () => ({ meta: [{ title: "Translator — Anime World Kenya" }, { name: "description", content: "Translate anime words between English, Swahili, Japanese and more." }] }),
+  head: () => ({ meta: [{ title: "Translator — Anime World Kenya" }, { name: "description", content: "Translate anime words between English, Swahili, Japanese and more." }, { property: "og:title", content: "Translator — Anime World Kenya" }, { property: "og:description", content: "Translate anime words between English, Swahili, Japanese and more." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   component: Translator,
 });
 
